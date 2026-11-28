@@ -4205,6 +4205,19 @@ const exhibitData: Exhibit[] = [
     tags: ["Input", "Simulator", "Driving", "Physical Controls", "Training", "Scoring"],
     image: img("csr-fahrsimulator-at-80-1.jpg"),
   },
+  {
+    id: "votomatic-iii",
+    slug: "votomatic-iii",
+    wikiTitle: "Votomatic III Punched-Card Vote Recorder",
+    year: "1990",
+    sortYear: 1990,
+    title: "Votomatic III Punched-Card Vote Recorder",
+    subtitle: "A voting machine you operate with a metal stylus — you punch a paper chad out of a pre-scored card, and the card is the vote",
+    blurb:
+      "A folded aluminium briefcase standing on two legs, hinged open like a lectern. The voter slides a long, pre-scored IBM-style ballot card into a slot beneath a clear plastic cover printed with a grid of numbered holes, then pushes a metal stylus through the hole beside their chosen candidate, forcing a small paper chad out of the punched card underneath. Remove the card and the vote leaves with it, later tabulated by ordinary punched-card machinery. Sold by Computer Election Systems of Berkeley from the mid-1960s line and current in US precincts through the 1980s and '90s (this unit is catalogued ca. 1990), the Votomatic is the anti-DRE: no screen, no button, no memory chip in the marking device at all — the interface is a physical document you stipple with a pin. Its pre-scored chads and hanging-chad misreads made it the central object of the 2000 US presidential recount, turning an obscure mechanical-input ritual into front-page national news.",
+    tags: ["HCI", "Input", "Voting", "Punched Card", "Stylus", "Civic Technology", "Physical Token"],
+    image: img("votomatic-iii-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
