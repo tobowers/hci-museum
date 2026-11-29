@@ -1,0 +1,26 @@
+{
+  "id": "votomatic-iii",
+  "slug": "votomatic-iii",
+  "wikiTitle": "Votomatic III Punched-Card Vote Recorder",
+  "year": "1990",
+  "status": "PROMOTED 2026-11-28",
+  "summary": "Punched-card vote recorder; voter pushes a metal stylus through a pre-scored ballot card under a clear hole-grid cover, breaking out a chad. No electronics in the marking device — the card is the vote, read later by punched-card tabulators. Computer Election Systems (Berkeley) descends from Harris/IBM Votomatic; Smithsonian NMAAM catalogs a unit as ca. 1990. Central object of the 2000 US hanging-chad recount.",
+  "interaction_model": "Insert pre-scored card into slot; place stylus in numbered hole beside chosen candidate; push to tear chad; withdraw card. Haptic, manual, deferred-read.",
+  "why_museum_worthy": "Anti-DRE: the interface is a physical document you stipple with a pin. No screen/button/memory. Highly recognizable chad ritual.",
+  "sources": [
+    "https://nmaahc.si.edu/object/nmaahc_2013.181.1a-h",
+    "http://homepage.cs.uiowa.edu/~jones/voting/pictures/",
+    "https://commons.wikimedia.org/wiki/File:Votomatic_III_standing.jpg",
+    "https://verifiedvoting.org/"
+  ],
+  "image": {
+    "file": "assets/wiki/votomatic-iii-1.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Votomatic_III_standing.jpg",
+    "original_px": [4835, 6825],
+    "rendered_px": [1200, 1694],
+    "license": "CC0 1.0",
+    "credit": "Computer Election Systems, Inc. via Smithsonian",
+    "alt_image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Votomatic_III_detail.jpg (CC0, 5334x5747, punch-card close-up)"
+  },
+  "notes": "Year uncertainty: CES sold Votomatic through 1980s; Smithsonian catalogues this unit 'ca. 1990'. Used 1990 with 'catalogued ca. 1990' caveat in blurb."
+}

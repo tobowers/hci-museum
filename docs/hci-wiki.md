@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-four projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-five projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -342,6 +342,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 328. [2-XL (1978)](#2-xl-1978)
 329. [Suncom Joy Sensor (1983)](#suncom-joy-sensor-1983)
 330. [Surf Champ (1985)](#surf-champ-1985)
+331. [Votomatic III Punched-Card Vote Recorder (1990)](#votomatic-iii-punched-card-vote-recorder-1990)
     
 ---
 
@@ -10102,6 +10103,35 @@ Microvote remained in production through the 1990s and into the early 2000s, wit
 2. Douglas W. Jones Illustrated Voting Machine History — http://homepage.cs.uiowa.edu/~jones/voting/pictures/
 3. Verified Voting — Microvote MV-464 — https://verifiedvoting.org/election-system/microvote-mv-464/
 4. US Patent 4,649,264: Electronic Voting Machine (Carson, 1987) — https://patents.google.com/patent/US4649264
+
+## Votomatic III Punched-Card Vote Recorder (1990)
+
+**By:** Computer Election Systems, Inc. (Berkeley, California) — descended from the 1960s Votomatic system by Joseph P. Harris / IBM
+**Tags:** `HCI` `Input` `Voting` `Punched Card` `Stylus` `Civic Technology` `Physical Token`
+
+### Overview
+
+The Votomatic is a punched-card vote recorder: the voter does not press a button or touch a screen, but physically punches a small rectangle of paper out of a ballot card using a metal stylus. The device is a folded aluminium briefcase that opens on two legs into a lectern. A long, pre-scored card is slid into a slot beneath a clear plastic cover printed with a grid of numbered holes; the voter places the stylus in the hole beside their chosen candidate and pushes down, forcing a "chad" out of the underlying card. The marked card is then removed and counted by ordinary punched-card tabulation equipment. No screen, button, or memory chip exists in the marking device itself — the vote *is* the card.
+
+The lineage begins with Joseph P. Harris's Votomatic of the mid-1960s, manufactured by IBM and later sold by Computer Election Systems (Berkeley, California; later Fidlar). The Votomatic III, a more compact aluminium-briefcase version, was in US precinct service through the 1980s and 1990s; the Smithsonian's National Museum of African American History and Culture catalogues an example as "ca. 1990." It is the conceptual opposite of the electronic voting machines beside it — the interface is a tactile document, not a display.
+
+### Deep dive
+
+* **The stylus-and-chad mechanic.** The interaction is entirely manual and haptic: locate the printed hole label, seat the stylus tip, and push until the pre-scored chad tears free. Ballot cards are pre-scored against tearing, so a clean punch must break exactly on the scored outline; a partially detached "hanging chad" or a "pregnant chad" is a punch that failed to separate. The voter cannot see the resulting pattern — the record is latent inside the card until read.
+* **The card as the program and the record.** Votomatic's data medium is the card itself, inserted into and removed from the machine by the human hand. Reading is deferred to a separate punched-card tabulator, so the marking ritual and the counting are entirely decoupled — a design that made the system simple and cheap but moved error and ambiguity to the punch step.
+* **The 2000 recount.** Pre-scored punch-card ballots and their chads became the central objects of the disputed 2000 US presidential election in Florida, where ambiguously punched cards were interpreted by inspecting chads and punch patterns. The controversy ended the dominance of punched-card voting in the United States; the Help America Vote Act of 2002 pushed jurisdictions toward other systems.
+
+### Media
+
+![Votomatic III Punched-Card Vote Recorder](../assets/wiki/votomatic-iii-1.jpg)
+*Votomatic III punched-card vote recorder, folded briefcase on legs, with the clear plastic ballot-cover on top. Computer Election Systems, ca. 1990. Photo: Computer Election Systems, Inc. via Smithsonian — CC0 1.0.*
+
+### Sources
+
+1. Smithsonian National Museum of African American History and Culture — Votomatic III vote recorder (catalog 2013.181.1a-h) — https://nmaahc.si.edu/object/nmaahc_2013.181.1a-h
+2. Douglas W. Jones, Illustrated Voting Machine History (University of Iowa) — http://homepage.cs.uiowa.edu/~jones/voting/pictures/
+3. Wikimedia Commons — File:Votomatic III standing.jpg, CC0 1.0 — https://commons.wikimedia.org/wiki/File:Votomatic_III_standing.jpg
+4. Verified Voting Foundation — voting equipment database — https://verifiedvoting.org/
 
 ## Valiant Turtle / Valiant Logo Turtle (1983)
 
