@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-five projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-six projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -343,6 +343,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 329. [Suncom Joy Sensor (1983)](#suncom-joy-sensor-1983)
 330. [Surf Champ (1985)](#surf-champ-1985)
 331. [Votomatic III Punched-Card Vote Recorder (1990)](#votomatic-iii-punched-card-vote-recorder-1990)
+332. [Humphrey Field Analyzer (c.1984)](#humphrey-field-analyzer-c1984)
     
 ---
 
@@ -14578,3 +14579,36 @@ It is the mirror image of the arcade simulator: no spectacle, no immersion graft
 
 1. Wikimedia Commons — "Fahrsimulator AT 80" — https://commons.wikimedia.org/wiki/File:Fahrsimulator_AT_80.jpg
 2. Wikimedia Commons — Driving simulator category — https://commons.wikimedia.org/wiki/Category:Driving_simulators
+
+## Humphrey Field Analyzer (c.1984)
+
+**By:** Humphrey Instruments (later acquired by Carl Zeiss), co-developed by Mike Patella and Anders Heijl
+**Tags:** `HCI` `Input` `Medical` `Perimetry` `Single-Button` `Psychophysics` `Adaptive Testing` `Visual`
+
+The Humphrey Field Analyzer — the "HFA," and the device most of the world simply calls a *visual field machine* — is the instrument that made glaucoma screening routine. It is also one of the purest examples in the collection of an interface whose entire input surface is a single button pressed by a person who is not really operating a computer at all. The patient is the sensor; the human hand is the switch; the white bowl is the display.
+
+### The interface is a bowl and a buzzer
+
+A headrest holds the patient's face into the open front of a large, softly lit white hemisphere — the *perimeter bowl*. One eye is patched. The patient fixes their gaze on a small central target, because any glance away corrupts the measurement. Across the bowl's inner surface a test light is projected at a series of chosen points, at brightnesses and speeds the software picks on the fly. The patient holds a small handheld **response button** and presses it **only when they perceive the light**. That press — timed, counted, and compared against where the stimulus actually was — is the entire output channel of the interaction. There is no cursor, no keyboard, no menu the patient ever touches.
+
+![The Humphrey Field Analyzer's white perimeter bowl](../assets/wiki/humphrey-field-analyzer-1.jpg)
+*A Humphrey Field Analyzer of the established bowl-and-button form factor. Photograph by Sej994, 2015, CC BY-SA 4.0, Wikimedia Commons. Representative device; the early-1980s clinical units share this same bowl/perimeter configuration.*
+
+### A psychophysical game with an adaptive referee
+
+Underneath, the machine is a small adaptive-testing computer. If the patient reliably sees a stimulus, the software dims future stimuli in that region, converging on the faintest light they can detect; if they miss, it brightens. The point of the game is to find the *threshold* at every one of dozens of locations and assemble those thresholds into an island-shaped map of the patient's field of vision, where a glaucoma scotoma shows up as a dark bite out of the island.
+
+The computer also plays defence against its own unreliable user. It interleaves **blind-spot catch trials** — lights aimed where there are no photoreceptors, so a correct answer is *not* pressing — to catch a patient who is mashing the button. It watches **fixation** to catch a patient who has drifted their gaze. And it records **false positives and false negatives**, so the clinician knows how much to trust the map.
+
+### Why the dates matter
+
+Humphrey Instruments, a US firm later bought by Carl Zeiss, met Swedish glaucoma specialist Anders Heijl and optometrist-engineer Mike Patella at the International Perimetric Society meeting in Sacramento in October 1982, where the company showed breadboard prototypes of an automated perimeter. The HFA was demonstrated as a breadboard at the American Academy of Ophthalmology in San Francisco the same year, twelve clinical-grade prototypes were delivered the next, and the system went on to become the field's reference standard — its SITA adaptive-testing algorithms, added later, explicitly shaped around the fatigue of a patient who must sit still and press a button for minutes on end.
+
+* **Where it sits in the museum.** Most input exhibits here give a person an expressive channel — a glove, a stylus, a breath, a keyboard. The HFA inverts that: it asks the person to suppress almost all behaviour (don't move your eyes, don't press unless you truly saw it) and funnels the whole interaction into one binary, time-stamped signal. It is the deliberate opposite of the *expressive* interface, and a reminder that some of the strangest HCI lives in medicine, where the body is both sensor and switch.
+
+### Sources
+
+1. Carl Zeiss — "A life-changing invention" (story on the HFA's development, 2021) — https://www.zeiss.com/corporate/en/c/stories/insights/a-life-changing-invention.html
+2. Wikipedia — "Humphrey visual field analyser" — https://en.wikipedia.org/wiki/Humphrey_visual_field_analyser
+3. Wikimedia Commons — "Humphrey visual field.JPG" (Sej994, CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Humphrey_visual_field.JPG
+4. Springer / Documenta Ophthalmologica — "The Humphrey Field Analyzer, Construction and Concepts" (1985) — https://link.springer.com/chapter/10.1007/978-94-009-5512-7_10
