@@ -1,0 +1,24 @@
+{
+  "slug": "humphrey-field-analyzer",
+  "status": "promoted",
+  "promotedDate": "2026-11-30",
+  "name": "Humphrey Field Analyzer",
+  "maker": "Humphrey Instruments / Carl Zeiss (Mike Patella, Anders Heijl)",
+  "year": "c.1984",
+  "category": "Medical HCI / perimetry",
+  "interactionModel": "Patient fixes gaze on central target inside white hemisphere bowl, presses handheld buzzer only when a test light is perceived; adaptive thresholding computer maps field of vision and runs catch trials.",
+  "image": {
+    "file": "assets/wiki/humphrey-field-analyzer-1.jpg",
+    "commons": "File:Humphrey visual field.JPG",
+    "license": "CC BY-SA 4.0",
+    "author": "Sej994",
+    "date": "2015-08-27",
+    "note": "Representative later-model bowl of same form factor; early-1980s units share the configuration."
+  },
+  "sources": [
+    "https://www.zeiss.com/corporate/en/c/stories/insights/a-life-changing-invention.html",
+    "https://en.wikipedia.org/wiki/Humphrey_visual_field_analyser",
+    "https://commons.wikimedia.org/wiki/File:Humphrey_visual_field.JPG",
+    "https://link.springer.com/chapter/10.1007/978-94-009-5512-7_10"
+  ]
+}

@@ -4180,6 +4180,19 @@ const exhibitData: Exhibit[] = [
     image: img("sal-mar-construction-crane.jpg"),
   },
   {
+    id: "humphrey-field-analyzer",
+    slug: "humphrey-field-analyzer",
+    wikiTitle: "Humphrey Field Analyzer",
+    year: "c.1984",
+    sortYear: 1984,
+    title: "Humphrey Field Analyzer (c.1984)",
+    subtitle: "A computerized eye-test where the whole interface is a glowing white bowl and one buzzer — you stare at a fixed dot and press only when a light appears, and the machine maps your blind spots",
+    blurb:
+      "The Humphrey Field Analyzer, co-developed by US optometrist-engineer Mike Patella and Swedish glaucoma specialist Anders Heijl and demonstrated as a breadboard in 1982 before shipping as the field-testing standard from about 1984, turns visual-field testing into a patient-driven game of catch. The patient's head rests in a large white hemispherical bowl, one eye patched, gaze locked on a central fixation light; random points across the bowl flash briefly brighter or dimmer, and the patient presses a handheld buzzer each time they see one. The onboard computer runs adaptive thresholding, dimming or brightening future stimuli based on the patient's answers, and watches for cheating — false-positive button presses, fixation losses, and blind-spot catch trials — before printing its results as a probability map of the field of vision. It is a rare interface in which the 'user' is a patient whose only output channel is a single timed button press, and whose body position is itself harnessed as the input device.",
+    tags: ["HCI", "Input", "Medical", "Perimetry", "Single-Button", "Psychophysics", "Adaptive Testing", "Visual"],
+    image: img("humphrey-field-analyzer-1.jpg"),
+  },
+  {
     id: "zeiss-planicomp-p33",
     slug: "zeiss-planicomp-p33",
     wikiTitle: "Zeiss Planicomp P33",
