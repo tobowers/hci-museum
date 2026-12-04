@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-six projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-seven projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -247,103 +247,106 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 238. [Movement Systems (MCS) Drum Computer (1981)](#movement-systems-mcs-drum-computer-1981)
 239. [Brother WP1 Word Processor / Electronic Typewriter (c. 1985)](#brother-wp1-word-processor--electronic-typewriter-c-1985)
 240. [Mattel Intellivision Keyboard Component (1983)](#mattel-intellivision-keyboard-component-1983)
-240. [The Clapper (1984)](#the-clapper-1984)
-241. [Caere Hand-held OCR Wand with Visual Aligner (1980)](#caere-hand-held-ocr-wand-with-visual-aligner-1980)
-242. [Motorola DynaTAC 8000X (1984)](#motorola-dynatac-8000x-1984)
-243. [HP-75C / HP-75D Portable Computer (1982)](#hp-75c--hp-75d-portable-computer-1982)
-244. [Casio FX-7000G Graphing Calculator (1985)](#casio-fx-7000g-graphing-calculator-1985)
-245. [GE Talaria Light-Valve Video Projector (1983)](#ge-talaria-light-valve-video-projector-1983)
-246. [Ferranti-Packard Flip-Disc Display (1976)](#ferranti-packard-flip-disc-display-1976)
-247. [Linotype CRTronic (1979)](#linotype-crtronic-1979)
-248. [Space-Cadet Keyboard (1978)](#space-cadet-keyboard-1978)
-249. [Luma LU-1000 Lumaphone (1986)](#luma-lu-1000-lumaphone-1986)
-250. [Honeywell Visicorder (1980)](#honeywell-visicorder-1980)
-251. [Supermarket Checkout Laser Scanner (1974)](#supermarket-checkout-laser-scanner-1974)
-252. [Casio DG-20 Digital Guitar (1987)](#casio-dg-20-digital-guitar-1987)
-253. [National Easa-Phone Answering Machine (c. 1979)](#national-easa-phone-answering-machine-c-1979)
-254. [Coleco Super Action Controller (1983)](#coleco-super-action-controller-1983)
-255. [Milton Bradley Grandmaster (Phantom / Milton) (1983)](#milton-bradley-grandmaster--phantom--milton--1983)
-256. [Logitech 3D Mouse (Fly Mouse) (1990)](#logitech-3d-mouse-fly-mouse-1990)
-257. [VersaWriter (1981)](#versa-writer-1981)
-258. [Mephisto Modular Autosensory Chess Board (1983)](#mephisto-modular-autosensory-chess-board-1983)
-259. [Xerox PARC Gyricon Electronic Paper (1975)](#xerox-parc-gyricon-electronic-paper-1975)
-260. [NED Synclavier (1977)](#ned-synclavier-1977)
-261. [Questron Electronic Answer Wand (c. 1984)](#questron-electronic-answer-wand-c-1984)
-262. [McDonald's Brobeck Point-of-Sale Terminal (1974)](#mcdonalds-brobeck-point-of-sale-terminal-1974)
-263. [BSR/X10 Command Console (1978)](#bsr-x10-command-console-1978)
-264. [Linn LM-1 Drum Computer (1980)](#linn-lm-1-drum-computer-1980)
-264a. [Linn 9000 (1984)](#linn-9000-1984)
-264b. [E-mu Drumulator (1983)](#e-mu-drumulator-1983)
-264c. [Oberheim Prommer (1984)](#oberheim-prommer-1984)
-265. [Casio VDB-1000 Touchscreen Watch (1991)](#casio-vdb-1000-touchscreen-watch-1991)
-266. [Commodore CHESSmate (1978)](#commodore-chessmate-1978)
-267. [KAT MalletKAT MIDI Percussion Controller (1985)](#kat-malletkat-midi-percussion-controller-1985)
-268. [PPG Waveterm B (1984)](#ppg-waveterm-b-1984)
-269. [Kurzweil K250 (1984)](#kurzweil-k250-1984)
-270. [Epson HX-20 (1981)](#epson-hx-20-1981)
-271. [Xerox Cat (1980)](#xerox-cat-1980)
-272. [Quazon Quik-Link 100 (1984)](#quazon-quik-link-100-1984)
-273. [Mufax Courier (1975)](#mufax-courier-1975)
-274. [Buchla Touché (c.1978)](#buchla-touche-c1978)
-275. [Milton Bradley Dark Tower (1981)](#milton-bradley-dark-tower-1981)
-276. [Solari Split-Flap Display (1976)](#solari-split-flap-display-1976)
-241. [Yeoman Navigator / Sport Electronic Plotter (1985)](#yeoman-navigator--sport-electronic-plotter-1985)
-278. [Lyricon / Wind Synthesizer Driver (1977)](#lyricon--wind-synthesizer-driver-1977)
-278b. [Variophon Breath Controller (1981)](#variophon-breath-controller-1981)
-279. [Fidelity Bridge Challenger (1980)](#fidelity-bridge-challenger-1980)
-280. [Zeiss REC-100 Field Data Recorder (1980)](#zeiss-rec-100-field-data-recorder-1980)
-281. [Tamaya Planix Digital Planimeter (1985)](#tamaya-planix-digital-planimeter-1985)
-282. [Scanset XL (1982)](#scanset-xl-1982)
-283. [HP 64000 Logic Development System (1979)](#hp-64000-logic-development-system-1979)
-284. [Tektronix 11401 Digitizing Oscilloscope (1986)](#tektronix-11401-digitizing-oscilloscope-1986)
-285. [Motorola MicroTAC (1989)](#motorola-microtac-1989)
-286. [NASA Ames Virtual Reality Headset (1985)](#nasa-ames-virtual-reality-headset-1985)
-287. [Technophone Excell M1 / PC105T (Pocketphone) (1986)](#technophone-excell-m1--pc105t-pocketphone-1986)
-288. [Simmons SDSV Electronic Drum (1981)](#simmons-sdsv-electronic-drum-1981)
-289. [Moog Taurus I Foot-Operated Bass Synthesizer (1975)](#moog-taurus-i-foot-operated-bass-synthesizer-1975)
-290. [Brunswick "Karate" Reflex Testing Amusement Device (1974)](#brunswick-karate-reflex-testing-amusement-device-1974)
-291. [Sequential Circuits Prophet VS (1986)](#sequential-circuits-prophet-vs-1986)
-292. [Moog Liberation (1980)](#moog-liberation-1980)
-293. [CPT 8000/8100 Word Processor (1979)](#cpt-80008100-word-processor-1979)
-294. [Scantron 888P+ OMR Reader (c. 1985)](#scantron-888p-omr-reader-c-1985)
-295. [Ferranti MRT-100 / MRT-200 Market Research Terminal (1983)](#ferranti-mrt-100--mrt-200-market-research-terminal-1983)
-296. [AMS AudioFile (1984)](#ams-audiofile-1984)
-297. [Nikon QV-1000C Still Video Camera System (1988)](#nikon-qv-1000c-still-video-camera-system-1988)
-298. [HP 8450A Diode-Array Spectrophotometer (1979)](#hp-8450a-diode-array-spectrophotometer-1979)
-299. [SSL SL 4000 E — Total Recall (1979)](#ssl-sl-4000-e--total-recall-1979)
-300. [Harrison SeriesTEN (1988)](#harrison-seriesten-1988)
-301. [Brother Punch-Card Knitting Machine (KH-860) (1985)](#brother-punch-card-knitting-machine-kh-860-1985)
-302. [Bang & Olufsen Beocenter 9500 (1989)](#bang--olufsen-beocenter-9500-1989)
-303. [RCA SelectaVision CED Videodisc (1981)](#rca-selectavision-ced-videodisc-1981)
-304. [Vectrex (1982)](#vectrex-1982)
-305. [Petrofsky FES Bicycle Ergometer (1984)](#petrofsky-fes-bicycle-ergometer-1984)
-306. [Casio CMD-40 (1992)](#casio-cmd-40-1992)
-307. [Ponsse HS-15 Harvester (1988)](#ponsse-hs-15-harvester-1988)
-308. [Grass Valley 1600 Series Production Switcher (1979)](#grass-valley-1600-series-production-switcher-1979)
-309. [Hell Chromagraph DC 300 B (1975)](#hell-chromagraph-dc-300-b-1975)
-310. [Sony JumboTron JTS-1 (1985)](#sony-jumbotron-jts-1-1985)
-311. [Evans & Sutherland Digistar 1 (1983)](#evans--sutherland-digistar-1-1983)
-312. [Technics SL-1200MK2 (1979)](#technics-sl-1200mk2-1979)
-313. [Air Traffic Control Flight Progress Strips (1970s–1990s)](#air-traffic-control-flight-progress-strips-1970s1990s)
-314. [Ishiguro Electronic Storm Surge Model (1960–1983)](#ishiguro-electronic-storm-surge-model-19601983)
-315. [Houston Instruments HIPAD Digitizer (1976–1990s)](#houston-instruments-hipad-digitizer-19761990s)
-316. [Computervision CADDS3 Workstation (Late 1970s)](#computervision-cadds3-workstation-late-1970s)
-317. [Three Mile Island TMI-2 Control Room Console (1979)](#three-mile-island-tmi-2-control-room-console-1979)
-318. [ISG Viewing Wand Computer-Aided Surgery Arm (1988–1993)](#isg-viewing-wand-computer-aided-surgery-arm-1988-1993)
-319. [AVL Eagle / ShowPro Multi-Image Controller (1980)](#avl-eagle--showpro-multi-image-controller-1980)
-320. [Genigraphics 100 Presentation Graphics Console (1973)](#genigraphics-100-presentation-graphics-console-1973)
-321. [Wrigley Field Hand-Turned Scoreboard (1937–)](#wrigley-field-hand-turned-scoreboard-1937)
-322. [Addressograph Cassette Addressing System (1960s–1980s)](#addressograph-cassette-addressing-system-1960s1980s)
-323. [DASA Mark 18 Microfilm Reader-Printer (c.1968–78)](#dasa-mark-18-microfilm-reader-printer-c196878)
-324. [Kodak Komstar (1977)](#kodak-komstar-1977)
-325. [SAL-MAR Construction (1969–72, in performance into the 1980s)](#sal-mar-construction-196972-in-performance-into-the-1980s)
-326. [Zeiss Planicomp P33 (c.1980s)](#zeiss-planicomp-p33-c1980s)
-327. [CSR Fahrsimulator AT 80 (1980)](#csr-fahrsimulator-at-80-1980)
-328. [2-XL (1978)](#2-xl-1978)
-329. [Suncom Joy Sensor (1983)](#suncom-joy-sensor-1983)
-330. [Surf Champ (1985)](#surf-champ-1985)
-331. [Votomatic III Punched-Card Vote Recorder (1990)](#votomatic-iii-punched-card-vote-recorder-1990)
-332. [Humphrey Field Analyzer (c.1984)](#humphrey-field-analyzer-c1984)
+241. [The Clapper (1984)](#the-clapper-1984)
+242. [Caere Hand-held OCR Wand with Visual Aligner (1980)](#caere-hand-held-ocr-wand-with-visual-aligner-1980)
+243. [Motorola DynaTAC 8000X (1984)](#motorola-dynatac-8000x-1984)
+244. [HP-75C / HP-75D Portable Computer (1982)](#hp-75c--hp-75d-portable-computer-1982)
+245. [Casio FX-7000G Graphing Calculator (1985)](#casio-fx-7000g-graphing-calculator-1985)
+246. [GE Talaria Light-Valve Video Projector (1983)](#ge-talaria-light-valve-video-projector-1983)
+247. [Ferranti-Packard Flip-Disc Display (1976)](#ferranti-packard-flip-disc-display-1976)
+248. [Linotype CRTronic (1979)](#linotype-crtronic-1979)
+249. [Space-Cadet Keyboard (1978)](#space-cadet-keyboard-1978)
+250. [Luma LU-1000 Lumaphone (1986)](#luma-lu-1000-lumaphone-1986)
+251. [Honeywell Visicorder (1980)](#honeywell-visicorder-1980)
+252. [Supermarket Checkout Laser Scanner (1974)](#supermarket-checkout-laser-scanner-1974)
+253. [Casio DG-20 Digital Guitar (1987)](#casio-dg-20-digital-guitar-1987)
+254. [National Easa-Phone Answering Machine (c. 1979)](#national-easa-phone-answering-machine-c-1979)
+255. [Coleco Super Action Controller (1983)](#coleco-super-action-controller-1983)
+256. [Milton Bradley Grandmaster (Phantom / Milton) (1983)](#milton-bradley-grandmaster--phantom--milton--1983)
+257. [Logitech 3D Mouse (Fly Mouse) (1990)](#logitech-3d-mouse-fly-mouse-1990)
+258. [VersaWriter (1981)](#versa-writer-1981)
+259. [Mephisto Modular Autosensory Chess Board (1983)](#mephisto-modular-autosensory-chess-board-1983)
+260. [Xerox PARC Gyricon Electronic Paper (1975)](#xerox-parc-gyricon-electronic-paper-1975)
+261. [NED Synclavier (1977)](#ned-synclavier-1977)
+262. [Questron Electronic Answer Wand (c. 1984)](#questron-electronic-answer-wand-c-1984)
+263. [McDonald's Brobeck Point-of-Sale Terminal (1974)](#mcdonalds-brobeck-point-of-sale-terminal-1974)
+264. [BSR/X10 Command Console (1978)](#bsr-x10-command-console-1978)
+265. [Linn LM-1 Drum Computer (1980)](#linn-lm-1-drum-computer-1980)
+266. [Linn 9000 (1984)](#linn-9000-1984)
+267. [E-mu Drumulator (1983)](#e-mu-drumulator-1983)
+268. [Oberheim Prommer (1984)](#oberheim-prommer-1984)
+269. [Casio VDB-1000 Touchscreen Watch (1991)](#casio-vdb-1000-touchscreen-watch-1991)
+270. [Commodore CHESSmate (1978)](#commodore-chessmate-1978)
+271. [KAT MalletKAT MIDI Percussion Controller (1985)](#kat-malletkat-midi-percussion-controller-1985)
+272. [PPG Waveterm B (1984)](#ppg-waveterm-b-1984)
+273. [Kurzweil K250 (1984)](#kurzweil-k250-1984)
+274. [Epson HX-20 (1981)](#epson-hx-20-1981)
+275. [Xerox Cat (1980)](#xerox-cat-1980)
+276. [Quazon Quik-Link 100 (1984)](#quazon-quik-link-100-1984)
+277. [Mufax Courier (1975)](#mufax-courier-1975)
+278. [Buchla Touché (c.1978)](#buchla-touche-c1978)
+279. [Milton Bradley Dark Tower (1981)](#milton-bradley-dark-tower-1981)
+280. [Solari Split-Flap Display (1976)](#solari-split-flap-display-1976)
+281. [Yeoman Navigator / Sport Electronic Plotter (1985)](#yeoman-navigator--sport-electronic-plotter-1985)
+282. [Lyricon / Wind Synthesizer Driver (1977)](#lyricon--wind-synthesizer-driver-1977)
+283. [Variophon Breath Controller (1981)](#variophon-breath-controller-1981)
+284. [Fidelity Bridge Challenger (1980)](#fidelity-bridge-challenger-1980)
+285. [Zeiss REC-100 Field Data Recorder (1980)](#zeiss-rec-100-field-data-recorder-1980)
+286. [Tamaya Planix Digital Planimeter (1985)](#tamaya-planix-digital-planimeter-1985)
+287. [Scanset XL (1982)](#scanset-xl-1982)
+288. [HP 64000 Logic Development System (1979)](#hp-64000-logic-development-system-1979)
+289. [Tektronix 11401 Digitizing Oscilloscope (1986)](#tektronix-11401-digitizing-oscilloscope-1986)
+290. [Motorola MicroTAC (1989)](#motorola-microtac-1989)
+291. [NASA Ames Virtual Reality Headset (1985)](#nasa-ames-virtual-reality-headset-1985)
+292. [Technophone Excell M1 / PC105T (Pocketphone) (1986)](#technophone-excell-m1--pc105t-pocketphone-1986)
+293. [Simmons SDSV Electronic Drum (1981)](#simmons-sdsv-electronic-drum-1981)
+294. [Moog Taurus I Foot-Operated Bass Synthesizer (1975)](#moog-taurus-i-foot-operated-bass-synthesizer-1975)
+295. [Brunswick "Karate" Reflex Testing Amusement Device (1974)](#brunswick-karate-reflex-testing-amusement-device-1974)
+296. [Sequential Circuits Prophet VS (1986)](#sequential-circuits-prophet-vs-1986)
+297. [Moog Liberation (1980)](#moog-liberation-1980)
+298. [CPT 8000/8100 Word Processor (1979)](#cpt-80008100-word-processor-1979)
+299. [Scantron 888P+ OMR Reader (c. 1985)](#scantron-888p-omr-reader-c-1985)
+300. [Ferranti MRT-100 / MRT-200 Market Research Terminal (1983)](#ferranti-mrt-100--mrt-200-market-research-terminal-1983)
+301. [AMS AudioFile (1984)](#ams-audiofile-1984)
+302. [Nikon QV-1000C Still Video Camera System (1988)](#nikon-qv-1000c-still-video-camera-system-1988)
+303. [HP 8450A Diode-Array Spectrophotometer (1979)](#hp-8450a-diode-array-spectrophotometer-1979)
+304. [SSL SL 4000 E — Total Recall (1979)](#ssl-sl-4000-e--total-recall-1979)
+305. [Harrison SeriesTEN (1988)](#harrison-seriesten-1988)
+306. [Brother Punch-Card Knitting Machine (KH-860) (1985)](#brother-punch-card-knitting-machine-kh-860-1985)
+307. [Bang & Olufsen Beocenter 9500 (1989)](#bang--olufsen-beocenter-9500-1989)
+308. [RCA SelectaVision CED Videodisc (1981)](#rca-selectavision-ced-videodisc-1981)
+309. [Vectrex (1982)](#vectrex-1982)
+310. [Petrofsky FES Bicycle Ergometer (1984)](#petrofsky-fes-bicycle-ergometer-1984)
+311. [Casio CMD-40 (1992)](#casio-cmd-40-1992)
+312. [Ponsse HS-15 Harvester (1988)](#ponsse-hs-15-harvester-1988)
+313. [Grass Valley 1600 Series Production Switcher (1979)](#grass-valley-1600-series-production-switcher-1979)
+314. [Hell Chromagraph DC 300 B (1975)](#hell-chromagraph-dc-300-b-1975)
+315. [Sony JumboTron JTS-1 (1985)](#sony-jumbotron-jts-1-1985)
+316. [Evans & Sutherland Digistar 1 (1983)](#evans--sutherland-digistar-1-1983)
+317. [Technics SL-1200MK2 (1979)](#technics-sl-1200mk2-1979)
+318. [Air Traffic Control Flight Progress Strips (1970s–1990s)](#air-traffic-control-flight-progress-strips-1970s1990s)
+319. [Ishiguro Electronic Storm Surge Model (1960–1983)](#ishiguro-electronic-storm-surge-model-19601983)
+320. [Houston Instruments HIPAD Digitizer (1976–1990s)](#houston-instruments-hipad-digitizer-19761990s)
+321. [Computervision CADDS3 Workstation (Late 1970s)](#computervision-cadds3-workstation-late-1970s)
+322. [Three Mile Island TMI-2 Control Room Console (1979)](#three-mile-island-tmi-2-control-room-console-1979)
+323. [ISG Viewing Wand Computer-Aided Surgery Arm (1988–1993)](#isg-viewing-wand-computer-aided-surgery-arm-1988-1993)
+324. [AVL Eagle / ShowPro Multi-Image Controller (1980)](#avl-eagle--showpro-multi-image-controller-1980)
+325. [Genigraphics 100 Presentation Graphics Console (1973)](#genigraphics-100-presentation-graphics-console-1973)
+326. [Wrigley Field Hand-Turned Scoreboard (1937–)](#wrigley-field-hand-turned-scoreboard-1937)
+327. [Addressograph Cassette Addressing System (1960s–1980s)](#addressograph-cassette-addressing-system-1960s1980s)
+328. [DASA Mark 18 Microfilm Reader-Printer (c.1968–78)](#dasa-mark-18-microfilm-reader-printer-c196878)
+329. [Kodak Komstar (1977)](#kodak-komstar-1977)
+330. [SAL-MAR Construction (1969–72, in performance into the 1980s)](#sal-mar-construction-196972-in-performance-into-the-1980s)
+331. [Zeiss Planicomp P33 (c.1980s)](#zeiss-planicomp-p33-c1980s)
+332. [CSR Fahrsimulator AT 80 (1980)](#csr-fahrsimulator-at-80-1980)
+333. [2-XL (1978)](#2-xl-1978)
+334. [Suncom Joy Sensor (1983)](#suncom-joy-sensor-1983)
+335. [Surf Champ (1985)](#surf-champ-1985)
+336. [Votomatic III Punched-Card Vote Recorder (1990)](#votomatic-iii-punched-card-vote-recorder-1990)
+337. [Humphrey Field Analyzer (c.1984)](#humphrey-field-analyzer-c1984)
+338. [Iwata Desktop Force Display (1990)](#iwata-desktop-force-display-1990)
+339. [Optel Optical Phonecard (1977)](#optel-optical-phonecard-1977)
+340. [Tandata TD1400 / Homelink Keypad (1983)](#tandata-td1400--homelink-keypad-1983)
     
 ---
 
@@ -14612,3 +14615,44 @@ Humphrey Instruments, a US firm later bought by Carl Zeiss, met Swedish glaucoma
 2. Wikipedia — "Humphrey visual field analyser" — https://en.wikipedia.org/wiki/Humphrey_visual_field_analyser
 3. Wikimedia Commons — "Humphrey visual field.JPG" (Sej994, CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Humphrey_visual_field.JPG
 4. Springer / Documenta Ophthalmologica — "The Humphrey Field Analyzer, Construction and Concepts" (1985) — https://link.springer.com/chapter/10.1007/978-94-009-5512-7_10
+
+## Tandata TD1400 / Homelink Keypad (1983)
+
+**By:** Tandata Marketing Ltd (keypad/terminal), for the Nottingham Building Society, on British Telecom's Prestel network
+**Tags:** `Videotex` `Prestel` `Home Banking` `Infrared` `Remote Control` `Television` `Telecommunications`
+
+### Overview
+
+In 1982 the Nottingham Building Society quietly began letting members do their banking from the sofa. The service, **Homelink**, ran over British Telecom's **Prestel** viewdata network: the television displayed the pages, an ordinary telephone line carried them, and the keyboard was a **Tandata TD1400** — a slim hand-held keypad that spoke to its docking station by infrared so the user could sit back and operate the screen from across the room. It was, so far as the record allows us to tell, the first national home-banking service in the world, and it went national in 1983. What makes it a museum piece is the physical inversion it forced: the "computer" vanished into the television, the bank branch collapsed into a numbered page of Prestel, and the pointing device floated free of the machine — a wireless remote pressed into service as a banking terminal.
+
+### Deep dive
+
+* **Prestel and its keypad grammar.** Prestel was Britain's public viewdata service, conceived by Samuel Fedida of the Post Office Research Department in 1968, piloted as "Viewdata" in 1976, and launched commercially by British Telecom in September 1979. It was interactive, not broadcast: subscribers dialled a central database of numbered pages over the telephone network (1200 bit/s down, only 75 bit/s up) and the computer answered with a 40×24 character frame on the television. The navigation was brutally simple. To go somewhere the user keyed a page number then the ITU "sextile" key (`*`) — for example `*5052#` displayed page 5052a. The square key (`#`) stepped forward through lettered sub-frames; repeated `*` walked backwards through the sequence. Because each page could link to up to ten others mapped onto the digit keys 0–9, a whole inverted-tree database could be browsed with one finger: read a menu, tap a digit, get the linked screen. These two special keys were not ASCII asterisk and hash but the ITU sextile and square telephone symbols, later given dedicated Unicode codepoints (U+26B9 and U+2317) precisely because of this system. From 1987 users could also type a keyword, `*keyword#`.
+
+* **The TD1400 as hardware.** The Tandata TD1400, made by UK viewdata hardware house Tandata Ltd, embodied that interface in a domestic appliance. It was a set-top terminal and adaptor containing the 1200/75 V.23 modem, wired to the phone line and to a standard television through its aerial socket, and operated with a separate numeric keypad that docked into the base for storage. You did not type — you tapped digits and the sextile/square keys, the same economy of input Prestel's designers had assumed for domestic users. The Nottingham Building Society supplied TD1400 units to Homelink customers, so a bank transaction looked like changing channels: navigate to the banking frame, key in an account or PIN number on a protected Prestel form, and receive a confirmation page.
+
+* **A hybrid, half-digital transaction.** The loop was deliberately mixed. The user entered a payment instruction over the network, but establishing a *new* payee required a posted written instruction to the Society, who keyed the recipient's details in by hand, and funds often still left as a cheque in the mail. This screen-interface-grafted-onto-paper-money ritual is the exhibit: the moment an online service is real enough to be useful but not yet real enough to be complete. Beyond banking, Homelink let members compare prices, order from retailers, book holidays, bid in auctions, and send electronic mail — an entire commercial life routed through the television set.
+
+* **Prestel's content culture.** Information providers rented a three-digit master page (the Met Office's was 209), wrote to a strict 24-line, 40-column cell, and built deliberate link structures named "cartwheels", "ring-of-rings", "Chinese lanterns" and "lobster-pots" to keep the leaf-hopping legible. "Response frames" turned the same read-only pad into a two-way channel: a preformatted page pulled a user's name and address from their Prestel account so they could order goods, vote, or message an information provider with a few keystrokes — an early broadcast-response loop.
+
+* **Timeline and afterlife.** Homelink had a restricted launch in September 1982 with the Bank of Scotland and went national in 1983; it was withdrawn in April 1991 as Prestel itself shrank. Prestel peaked at roughly 90,000–95,000 terminals, declined into BT's business services, and closed in 1994. It preceded and outlived the better-remembered US service, Chemical Bank's Pronto (1983–89). The TD1400 — a bank-branded wireless pad that docked onto a set-top box — is the object where the era's assumption that anyone could operate a remote computer with a telephone keypad was most literal.
+
+* **Where it sits in the museum.** It belongs beside the collection's other videotex terminals — Minitel, Bildschirmtext, CAPTAIN, the Quazon Quik-Link — but differs in one design decision: it makes the *remote control* the terminal. It is a smartphone ancestor hiding inside a TV accessory, resting in the same physical posture as a person flipping channels.
+
+### Team
+
+* **Tandata Marketing Ltd** — UK maker of Prestel/viewdata hardware; produced the TD1400 set-top terminal and detachable infrared keypad.
+* **The Nottingham Building Society** — building society that operated the Homelink service from 1982 and supplied TD1400 units to members.
+* **British Telecom / Post Office Research Department** — developed and operated Prestel, the underlying viewdata network; Samuel Fedida conceived the system in 1968.
+
+### Media
+
+![Tandata TD1400 Prestel terminal with remote keypad beside its docking station](../assets/wiki/tandata-td1400.jpg)
+*A Tandata TD1400 as supplied by the Nottingham Building Society for its Homelink home-banking service: the infrared remote keypad sits beside the docking station that connected to the television and the telephone line. Photo: Wiffy, Wikimedia Commons (CC BY-SA 3.0).*
+
+### Sources
+
+1. Wikimedia Commons — "Prestel-Terminal.jpg" (Wiffy, CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Prestel-Terminal.jpg
+2. Wikipedia — "Prestel" — https://en.wikipedia.org/wiki/Prestel
+3. Wikipedia — "Viewdata" (sextile/square keypad symbols) — https://en.wikipedia.org/wiki/Viewdata
+4. Wikipedia — "Online banking" (Homelink history) — https://en.wikipedia.org/wiki/Online_banking
