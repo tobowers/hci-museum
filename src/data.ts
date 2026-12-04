@@ -4231,6 +4231,19 @@ const exhibitData: Exhibit[] = [
     tags: ["HCI", "Input", "Voting", "Punched Card", "Stylus", "Civic Technology", "Physical Token"],
     image: img("votomatic-iii-1.jpg"),
   },
+  {
+    id: "tandata-td1400",
+    slug: "tandata-td1400",
+    wikiTitle: "Tandata TD1400 / Homelink Keypad",
+    year: "1983",
+    sortYear: 1983,
+    title: "Tandata TD1400 / Homelink Keypad",
+    subtitle: "A cordless keypad and a television became a bank branch in the living room — the remote control pressed into service as a terminal",
+    blurb:
+      "In 1982 the Nottingham Building Society began letting members bank from the sofa. Homelink ran over British Telecom's Prestel viewdata network: the TV showed the 40×24 pages, the phone line carried them at 1200/75 baud, and the input device was a Tandata TD1400 — a slim keypad that spoke to its set-top docking station by infrared, so the user could operate the screen from across the room. It was, so far as we can tell, the first national home-banking service in the world, going national in 1983. What makes it a museum piece is the physical inversion: the 'computer' vanished into the television, the bank branch collapsed into numbered pages, and the pointing device floated free of the machine as a wireless remote. Navigation was pure keypad grammar — key a page number and * to jump, tap a single digit to follow a page's link list — the same economy of touch-tone input Prestel's designers had assumed for domestic users.",
+    tags: ["Videotex", "Prestel", "Home Banking", "Infrared", "Remote Control", "Television", "Telecommunications"],
+    image: img("tandata-td1400.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
