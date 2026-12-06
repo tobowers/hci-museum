@@ -4244,6 +4244,19 @@ const exhibitData: Exhibit[] = [
     tags: ["Videotex", "Prestel", "Home Banking", "Infrared", "Remote Control", "Television", "Telecommunications"],
     image: img("tandata-td1400.jpg"),
   },
+  {
+    id: "bear-ace-engine-analyzer",
+    slug: "bear-ace-engine-analyzer",
+    wikiTitle: "Bear ACE Engine Analyzer / Simulated Analog Meters",
+    year: "c.1982",
+    sortYear: 1982,
+    title: "Bear ACE Engine Analyzer",
+    subtitle: "A garage computer that drew its dials in pixels — a fake needle the mechanic could read like a real one",
+    blurb:
+      "In an early-1980s repair bay, the Bear Automotive 'ACE' (Automotive Computer Equipment) analyzer hung its screen from a swivelling boom and reached into the engine with a bundle of clip-on probes. Behind it, a microprocessor sampled RPM, vacuum, dwell and firing voltage — but instead of printing the numbers it drew *analog meters*. Bear's US Patent 4,467,323 (filed 1981) spells out the logic: a needle that jumps around is easier to read while tuning than a twitching digit, because 'it is far easier for the operator to visualize' an rpm peak or valley as a moving pointer. So the raster CRT synthesises the whole instrument — scale, needle and numerals — and updates it fast enough to look like a real dial. The software then does something no physical meter could: it silently rescales itself when the needle nears the edge, and shades a target 'window' on a second drawing plane that the needle can move through. Multiple meters — volts, ohms, amps, dwell, timing — appear at once on a single screen. The mechanic read a familiar analog face that had no moving parts at all.",
+    tags: ["HCI", "Output", "Automotive", "Instrumentation", "CRT", "Simulated Analog", "Professional Tool"],
+    image: img("bear-ace-meters.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
