@@ -1,0 +1,20 @@
+{
+  "id": "f16-side-stick",
+  "slug": "f16-side-stick",
+  "wikiTitle": "F-16 Side-Stick Controller",
+  "year": "1978",
+  "sortYear": 1978,
+  "title": "General Dynamics F-16 Side-Stick Controller (1978)",
+  "subtitle": "The first production aircraft you flew with one forearm resting on an armrest — a computer, not a cable, carried your hand's motion to the wings",
+  "blurb": "When the General Dynamics F-16 entered service in 1978 it was the first production aircraft to be flown with a side-stick: a short, stiff, self-centering lever mounted on the right console, under a resting forearm, instead of a long control column rising from the floor between the pilot's knees. The stick was also the first to command a digital fly-by-wire system — a 'relaxed static stability' design that was deliberately unstable in pitch and could only be flown by a computer reading the stick's deflection many times a second and translating it into surface commands under envelope protection. The pilot's hand no longer moved a surface through a rod; it stated an intention to a computer that decided how much surface motion the intention was allowed. Every Airbus side-stick, every fighter HOTAS grip, and the whole modern 'the computer is between you and the machine' model of control descends from this one lever.",
+  "tags": ["Input", "Fly-by-Wire", "Side-Stick", "Aviation", "Continuous Control", "Force Feedback", "Flight Control"],
+  "image": "f16-side-stick-1.jpg",
+  "images": ["f16-side-stick-1.jpg", "f16-side-stick-2.jpg"],
+  "sources": [
+    "Wikimedia Commons — File:F16 ohjaamo.jpg (cockpit of an F-16), author Edvard Majakari, CC BY 3.0 — https://commons.wikimedia.org/wiki/File:F16_ohjaamo.jpg",
+    "Wikimedia Commons — File:Airbus A320 glass cockpit - Smithsonian Air and Space Museum - 2012-05-15 (7276905282).jpg, CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Airbus_A320_glass_cockpit_-_Smithsonian_Air_and_Space_Museum_-_2012-05-15_(7276905282).jpg",
+    "Wikipedia — General Dynamics F-16 Fighting Falcon (introduced 1978; 'side-stick'; 'first use of a relaxed static stability/fly-by-wire flight control system') — https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+    "Wikipedia — Side-stick (mid-1970s fly-by-wire origin; one hand operation; A320 as the first airliner) — https://en.wikipedia.org/wiki/Side-stick"
+  ],
+  "notes": "Image 1 categories include BOTH 'F-16 Fighting Falcon cockpits' and 'Side-sticks'. Image 2 is a 2012 museum-display photograph of an Airbus A320 cockpit (the first side-stick airliner, 1988) used as a lineage contrast; non-period, so it is a secondary image only."
+}

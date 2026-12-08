@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-seven projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-eight projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -344,9 +344,10 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 335. [Surf Champ (1985)](#surf-champ-1985)
 336. [Votomatic III Punched-Card Vote Recorder (1990)](#votomatic-iii-punched-card-vote-recorder-1990)
 337. [Humphrey Field Analyzer (c.1984)](#humphrey-field-analyzer-c1984)
-338. [Iwata Desktop Force Display (1990)](#iwata-desktop-force-display-1990)
-339. [Optel Optical Phonecard (1977)](#optel-optical-phonecard-1977)
-340. [Tandata TD1400 / Homelink Keypad (1983)](#tandata-td1400--homelink-keypad-1983)
+338. [F-16 Side-Stick Controller (1978)](#f-16-side-stick-controller-1978)
+339. [Iwata Desktop Force Display (1990)](#iwata-desktop-force-display-1990)
+340. [Optel Optical Phonecard (1977)](#optel-optical-phonecard-1977)
+341. [Tandata TD1400 / Homelink Keypad (1983)](#tandata-td1400--homelink-keypad-1983)
     
 ---
 
@@ -14656,3 +14657,37 @@ In 1982 the Nottingham Building Society quietly began letting members do their b
 2. Wikipedia — "Prestel" — https://en.wikipedia.org/wiki/Prestel
 3. Wikipedia — "Viewdata" (sextile/square keypad symbols) — https://en.wikipedia.org/wiki/Viewdata
 4. Wikipedia — "Online banking" (Homelink history) — https://en.wikipedia.org/wiki/Online_banking
+
+## F-16 Side-Stick Controller (1978)
+
+**By:** General Dynamics, Fort Worth, Texas
+**Tags:** `Input` `Fly-by-Wire` `Side-Stick` `Aviation` `Continuous Control` `Force Feedback` `Flight Control`
+
+The General Dynamics F-16 Fighting Falcon entered service in 1978 and was the first production aircraft in the world to be flown with a side-stick controller: a short, stiff, self-centering lever mounted on the right-hand console rather than rising from the floor between the pilot's knees. The stick did not pull a cable or push a rod. It commanded a digital fly-by-wire flight control system, the first of its kind in a production fighter, reading the lever's deflection several times a second and translating it into the exact control-surface movements the aircraft made.
+
+### The hand that states an intention
+
+In a conventional aircraft the control column is a mechanical extension of the wing: move the stick, the aileron moves, and whatever the airframe does about it is the pilot's problem. The F-16 broke that chain in two places at once. First, the side-stick let the pilot fly with the forearm resting on an armrest, moving only the wrist and hand in small displacements — a posture built for a cockpit that would pull sustained high-g turns without the pilot blacking out, and for a stick that would not impale a pilot in a crash. Second, and far more consequentially, the aircraft was deliberately designed to be *aerodynamically unstable* in pitch ("relaxed static stability") so that it could turn harder and fly more efficiently than a stable airframe. Such an aircraft cannot be flown by hand at all; without a computer continuously nudging the surfaces, it would tumble. The stick input therefore becomes a *request*, and the flight control computer decides how much of that request the airframe is allowed to grant, keeping the machine inside its safe envelope regardless of what the pilot's hand does.
+
+### Why it is strange
+
+It looks like a joystick and it is not one. Every arcade stick in the museum maps hand motion directly to a game state; the F-16's maps hand motion to a *negotiation* between what the pilot wants and what the computer will permit. The interface is a conversation, not a transmission. The pilot's proprioception — the small wrist motions against a self-centering lever — is the only human channel into a loop that spends most of its time overriding the human. This is the moment the control column became a sensor and the pilot became one input to a feedback system, the ancestor of every electronic flight control and, by extension, of every modern driving simulator, force-feedback wheel, and fly-by-wire airliner.
+
+### Where it sits in the museum
+
+The museum already holds display-side glass-cockpit and EFIS artifacts, and a cabinet of embodied continuous-control machines — the Zeiss Planicomp stereoplotter's two hands and one foot, the CSR driving trainer's wheel and pedals, the Atari Star Wars yoke. The F-16 side-stick is the missing *input* artifact that closes that lineage: the first production control in which the medium between hand and machine is a computer running a model of the machine, not a linkage. It also supplies the museum's clearest example of **envelope protection** — a system that re-writes the operator's commands in real time — a concept that reappears in every later fly-by-wire airliner, the Airbus side-stick family (1988 onward), and the stabilization systems in consumer joysticks.
+
+### Media
+
+![The cockpit of a General Dynamics F-16 Fighting Falcon, with the side-stick controller on the right console](../assets/wiki/f16-side-stick-1.jpg)
+*The cockpit of an F-16, showing the short side-stick on the right-hand console. Photograph by Edvard Majakari, CC BY 3.0, Wikimedia Commons.*
+
+![The glass cockpit of an Airbus A320 on display at the Smithsonian](../assets/wiki/f16-side-stick-2.jpg)
+*The Airbus A320's cockpit (1988), the first airliner flown by side-stick — the direct descendant of the F-16 arrangement. Photograph, CC BY-SA 2.0, Wikimedia Commons.*
+
+### Sources
+
+1. Wikimedia Commons — "F16 ohjaamo.jpg" (cockpit of an F-16; categories include *Side-sticks* and *F-16 Fighting Falcon cockpits*), Edvard Majakari, CC BY 3.0 — https://commons.wikimedia.org/wiki/File:F16_ohjaamo.jpg
+2. Wikimedia Commons — "Airbus A320 glass cockpit - Smithsonian Air and Space Museum" (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Airbus_A320_glass_cockpit_-_Smithsonian_Air_and_Space_Museum_-_2012-05-15_(7276905282).jpg
+3. Wikipedia — "General Dynamics F-16 Fighting Falcon" (introduced 1978; side-stick; first relaxed-stability fly-by-wire) — https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon
+4. Wikipedia — "Side-stick" (fly-by-wire origin; one-handed; A320 as first airliner) — https://en.wikipedia.org/wiki/Side-stick
