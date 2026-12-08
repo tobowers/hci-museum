@@ -4244,6 +4244,20 @@ const exhibitData: Exhibit[] = [
     tags: ["Videotex", "Prestel", "Home Banking", "Infrared", "Remote Control", "Television", "Telecommunications"],
     image: img("tandata-td1400.jpg"),
   },
+  {
+    id: "f16-side-stick",
+    slug: "f16-side-stick",
+    wikiTitle: "F-16 Side-Stick Controller",
+    year: "1978",
+    sortYear: 1978,
+    title: "General Dynamics F-16 Side-Stick Controller (1978)",
+    subtitle:
+      "The first production aircraft you flew with one forearm resting on an armrest — a computer, not a cable, carried your hand's motion to the wings",
+    blurb:
+      "When the General Dynamics F-16 entered service in 1978 it was the first production aircraft to be flown with a side-stick: a short, stiff, self-centering lever mounted on the right console, under a resting forearm, instead of a long control column rising from the floor between the pilot's knees. The stick was also the first to command a digital fly-by-wire system — a 'relaxed static stability' design that was deliberately unstable in pitch and could only be flown by a computer reading the stick's deflection many times a second and translating it into surface commands under envelope protection. The pilot's hand no longer moved a surface through a rod; it stated an intention to a computer that decided how much surface motion the intention was allowed. Every Airbus side-stick, every fighter HOTAS grip, and the whole modern 'the computer is between you and the machine' model of control descends from this one lever.",
+    tags: ["Input", "Fly-by-Wire", "Side-Stick", "Aviation", "Continuous Control", "Force Feedback", "Flight Control"],
+    image: img("f16-side-stick-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
