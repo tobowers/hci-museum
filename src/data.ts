@@ -4258,6 +4258,32 @@ const exhibitData: Exhibit[] = [
     tags: ["Input", "Fly-by-Wire", "Side-Stick", "Aviation", "Continuous Control", "Force Feedback", "Flight Control"],
     image: img("f16-side-stick-1.jpg"),
   },
+  {
+    id: "ibm-office-system-6",
+    slug: "ibm-office-system-6",
+    wikiTitle: "IBM Office System/6",
+    year: "1977",
+    sortYear: 1977,
+    title: "IBM Office System/6",
+    subtitle: "A typing-pool workstation that kept the old magnetic-stripe card ritual alive — same card, new machine, format codes printed right into the text",
+    blurb:
+      "Before PCs, IBM imagined the office as a 'word-processing center' staffed by clerical typists, and the Office System/6 (1977) was the dedicated machine at its heart: an 8-line 9-inch character display, a keyboard, arrow-key navigation, and a pre-WYSIWYG screen on which formatting showed up as special symbols embedded right in the text the operator could edit. What makes it a museum piece is the deliberate continuity of ritual: documents lived on 8-inch floppies but also on magnetic-stripe cards interchangeable with IBM's previous-generation Mag Card Selectric typewriters, so an office could slide its existing card deck into the new machine. Its twin-drawer ink-jet printer was loaded with letterhead in one drawer and second sheets in the other, literally labeled for the two kinds of paper a business letter needs. The whole interaction — centered on a typing pool, a card you carry between generations of machine, and printer drawers named after stationery — is a distinct, physical, organizational interface that vanished when the word processor moved onto the desktop.",
+    tags: ["Word Processor", "Office Computing", "Text Entry", "Magnetic Card", "Typing Pool", "Pre-WYSIWYG"],
+    image: img("ibm-os6-1.jpg"),
+  },
+  {
+    id: "philips-videowriter-450",
+    slug: "philips-videowriter-450",
+    wikiTitle: "Philips / Magnavox VideoWriter 450",
+    year: "1988",
+    sortYear: 1988,
+    title: "Philips / Magnavox VideoWriter 450",
+    subtitle: "A typewriter that folds shut with a computer inside — and an editing keyboard with a STYLE key and a DO key, not just an undo",
+    blurb:
+      "The Philips/Magnavox VideoWriter is an electronic typewriter and dedicated word processor wrapped in the body of a typewriter: a wide 10-inch amber CRT, a thermal printer, and a 3.5-inch floppy drive all folded into one lift-and-carry case whose separate keyboard drops in place when you open the lid. It was a deliberately non-programmable appliance — a replacement for the typewriter, not a computer — and it sold in the mid-hundreds of thousands to people who wanted to type, see their words on a screen, correct them, and only then print. Its most distinctive interface detail is on the keyboard: beyond the usual UNDO it carries named keys such as STYLE and a DO key, so formatting and commitment are single physical presses with their own dedicated buttons rather than menu commands. The VideoWriter is the edit-before-print ritual of the late-1980s home office given a hinged, portable, typewriter-shaped body — the appliance side of the word-processor story, next to the machine that made the office a typing pool.",
+    tags: ["Word Processor", "Text Entry", "Office Computing", "Electronic Typewriter", "Portable", "Dedicated Keys"],
+    image: img("philips-videowriter-450-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
