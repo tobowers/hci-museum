@@ -4284,6 +4284,19 @@ const exhibitData: Exhibit[] = [
     tags: ["Word Processor", "Text Entry", "Office Computing", "Electronic Typewriter", "Portable", "Dedicated Keys"],
     image: img("philips-videowriter-450-1.jpg"),
   },
+  {
+    id: "stereographics-crystaleyes",
+    slug: "stereographics-crystaleyes",
+    wikiTitle: "StereoGraphics CrystalEyes",
+    year: "1988",
+    sortYear: 1988,
+    title: "StereoGraphics CrystalEyes",
+    subtitle: "The first successful active stereo glasses: the on-switch was unfolding the temple arms, and your shutters blinked in time with an infrared beam",
+    blurb:
+      "StereoGraphics, the San Rafael company Lenny Lipton founded in 1980 to chase stereoscopic display, had already made a 120 Hz field-sequential CRT setup work and a polarising 'ZScreen' sheet that covered the monitor; CrystalEyes was the product that made three-dimensional viewing wearable. Each eyepiece is a liquid-crystal shutter synchronised by an infrared beam emitted from a little box sitting just behind the top edge of the monitor and plugged into the stereo graphics card, so the left and right lenses open and close in time with the alternating left/right video fields at well over thirty times a second — fast enough that the brain fuses the two streams into depth instead of flicker. It was the active eyewear of choice for Silicon Graphics workstations and the Evans & Sutherland and CAVE virtual-reality rigs, and it set the template that every active-shutter 3D TV would later borrow. What makes it a museum piece is how much of the interaction lived on the operator's body: turning the glasses on was the act of unfolding them, the batteries hid in a swing-out holder at the left-temple hinge, and a small LED above the right lens blinked to report battery status. Your eyes were the display machinery, and the interface was a ritual of worn, hinged, battery-fed hardware that had to be aligned to a beam.",
+    tags: ["Stereoscopic Display", "Wearable Display", "Virtual Reality", "Liquid Crystal Shutter", "Infrared Sync", "Worn Interface"],
+    image: img("stereographics-crystaleyes-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));

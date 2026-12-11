@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-one projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -350,6 +350,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 341. [Tandata TD1400 / Homelink Keypad (1983)](#tandata-td1400--homelink-keypad-1983)
 342. [IBM Office System/6 (1977)](#ibm-office-system6-1977)
 343. [Philips / Magnavox VideoWriter 450 (1988)](#philips--magnavox-videowriter-450-1988)
+344. [StereoGraphics CrystalEyes (1988)](#stereographics-crystaleyes-1988)
     
 ---
 
@@ -14762,3 +14763,39 @@ First released around 1985 and sold for several years with worldwide sales in th
 
 1. Wikipedia — "VideoWriter" (Philips/Magnavox VideoWriter; 1985; wide amber CRT, thermal printer, 3.5-inch floppy, STYLE/DO/UNDO keys; sales and notable users) — https://en.wikipedia.org/wiki/VideoWriter
 2. Wikimedia Commons — "Philips VideoWriter 450.jpg" (Marcin Wichary, CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Philips_VideoWriter_450.jpg
+
+## StereoGraphics CrystalEyes (1988)
+
+**By:** StereoGraphics Corporation (Lenny Lipton, Lhary Meyer, Art Berman; pi-cell liquid crystal by Jim Fergason)  
+**Tags:** `Stereoscopic Display` `Wearable Display` `Virtual Reality` `Liquid Crystal Shutter` `Infrared Sync` `Worn Interface`
+
+### Overview
+
+StereoGraphics, the San Rafael company Lenny Lipton founded in 1980 specifically to pursue stereoscopic display, first made a 120 Hz field-sequential CRT setup work in the early 1980s and then a polarising "ZScreen" sheet that covered the monitor (1986–87); CrystalEyes, shipped around 1988, was its first successful *active* eyewear product and the one that moved stereoscopic viewing from a polarised screen onto the wearer's face. Each eyepiece is a liquid-crystal shutter — a fast "pi-cell" invented by Jim Fergason — synchronised by an infrared beam sent from a small emitter box just behind the top edge of the monitor and plugged into the stereo-capable graphics card. The shutters open and close in time with the alternating left/right video fields at well over thirty times a second, fast enough that the brain fuses the two eye-views into depth instead of flicker.
+
+The glasses were used by Silicon Graphics workstations as well as the Evans & Sutherland and CAVE virtual-reality rigs, and they set the template that every active-shutter 3D television decades later would borrow.
+
+### Deep dive
+
+* **Your eyes are the display machinery.** CrystalEyes completes the display loop on the body. The graphics card alternates a left-eye and a right-eye image faster than the eye can see, and the glasses blank the unrelated eye on each field, so depth is reconstructed by binocular fusion across time rather than by any single screen. The operator does not look *at* a 3D surface; the operator *becomes* half of the stereoscopic apparatus.
+* **The on-switch is the wearing gesture.** Turning CrystalEyes on was literally the act of unfolding the temple arms; folding them shut powered them off. Two coin cells hid in a holder at the left-temple hinge that swung out for replacement. A small LED above the right lens blinked for a couple of seconds on power-up to report battery status — feedback lived on the glasses, not on the screen.
+* **An infrared tether you cannot see.** The glasses and the emitter were physically separate but logically coupled by an infrared pulse train line-of-sight from the top of the monitor to a sensor on the eyewear. Turning your head out of the beam, or something blocking the emitter, could drop the sync — an invisible wireless handshake carried on the wearer's head.
+
+### Team
+
+* **Lenny Lipton** — Founder of StereoGraphics (1980); primary inventor of CrystalEyes; earlier demonstrated 120 Hz field-sequential stereo in 1980.
+* **Lhary Meyer** — First employee and long-time inventing partner; designed the high-field-rate monitor modifications.
+* **Art Berman** — StereoGraphics, co-developer of the ZScreen and CrystalEyes line.
+* **Jim Fergason** — Inventor of the pi-cell liquid crystal, the shutter technology underneath.
+
+### Media
+
+![StereoGraphics CrystalEyes liquid-crystal shutter glasses](../assets/wiki/stereographics-crystaleyes-1.jpg)
+*A pair of StereoGraphics CrystalEyes active-shutter glasses, on display at the Musée Bolo. Photograph by Rama & Musée Bolo, CC BY-SA 2.0 FR, via Wikimedia Commons.*
+
+### Sources
+
+1. Lenny Lipton, "Inventing CrystalEyes, Part 1" (founding of StereoGraphics 1980; 120 Hz field-sequential work; pi-cell shutters; ZScreen) — https://lennylipton.wordpress.com/2010/01/27/inventing-crystaleyes-part-1-3/
+2. Jon Peddie, "Remember Stereo 3D on the PC?" ACM SIGGRAPH Blog, 2024 (ZScreen 1986–87; "first successful active eyewear product, CrystalEyes"; used by Evans & Sutherland and Silicon Graphics) — https://blog.siggraph.org/2024/10/stereo-3d-pc-history-decline.html
+3. StereoGraphics CrystalEyes installation/setup brochure (emitter placement, temple-fold on/off, hinge battery holder) — http://old.mfb-geo.com/pic/pdf/brochure_crystal_eyes.pdf
+4. Wikimedia Commons — "Crystal eyes stereographics IMG 4201.jpg" (Rama & Musée Bolo, CC BY-SA 2.0 FR) — https://commons.wikimedia.org/wiki/File:Crystal_eyes_stereographics_IMG_4201.jpg
