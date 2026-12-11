@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and thirty-eight projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -348,6 +348,8 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 339. [Iwata Desktop Force Display (1990)](#iwata-desktop-force-display-1990)
 340. [Optel Optical Phonecard (1977)](#optel-optical-phonecard-1977)
 341. [Tandata TD1400 / Homelink Keypad (1983)](#tandata-td1400--homelink-keypad-1983)
+342. [IBM Office System/6 (1977)](#ibm-office-system6-1977)
+343. [Philips / Magnavox VideoWriter 450 (1988)](#philips--magnavox-videowriter-450-1988)
     
 ---
 
@@ -14691,3 +14693,72 @@ The museum already holds display-side glass-cockpit and EFIS artifacts, and a ca
 2. Wikimedia Commons — "Airbus A320 glass cockpit - Smithsonian Air and Space Museum" (CC BY-SA 2.0) — https://commons.wikimedia.org/wiki/File:Airbus_A320_glass_cockpit_-_Smithsonian_Air_and_Space_Museum_-_2012-05-15_(7276905282).jpg
 3. Wikipedia — "General Dynamics F-16 Fighting Falcon" (introduced 1978; side-stick; first relaxed-stability fly-by-wire) — https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon
 4. Wikipedia — "Side-stick" (fly-by-wire origin; one-handed; A320 as first airliner) — https://en.wikipedia.org/wiki/Side-stick
+
+---
+
+## IBM Office System/6 (1977)
+
+**By:** IBM Office Products Division (Austin, Texas; project "Rio")  
+**Tags:** `Word Processor` `Office Computing` `Text Entry` `Magnetic Card` `Typing Pool` `Pre-WYSIWYG`
+
+### Overview
+
+The IBM Office System/6 (System 6) is a standalone, dedicated word processor introduced by IBM's Office Products Division in January 1977 and superseded by the IBM Displaywriter in 1980. It was built for what IBM then imagined as the office of the future: a centralized "word-processing center" staffed by clerical typists, not a machine on every manager's desk. The console pairs a keyboard with an 8-line, 9-inch CRT character display; navigation is by arrow keys, and the display is pre-WYSIWYG, so formatting information appears on screen as special symbols embedded in the text that the operator can edit directly.
+
+Documents were stored on 8-inch floppy diskettes and, deliberately, on magnetic-stripe cards interchangeable with IBM's previous generation of Mag Card Selectric typewriters — a Mag Card II user could slide an existing card deck into the new machine. The system included mail merge, high-quality printing with many formatting options, and printers whose twin drawers IBM internally called "letterhead" and "second sheet," feeding envelopes or two kinds of stationery. Internally it ran on an IBM proprietary 16-bit single-chip microprocessor, the OPD Mini Processor, with sixteen general-purpose registers implemented as a 32-byte stack window in memory.
+
+### Deep dive
+
+* **Same card, new machine.** The OS/6's most revealing design decision is that its magnetic-stripe cards were exchangeable with the earlier Mag Card Selectric typewriters. Rather than forcing a clean break, IBM carried an entire generation's physical work ritual forward: an office upgraded to a screen-based word processor without abandoning the cards its typists already handled. The interaction model lived as much in the card an operator carried between machines as in the screen — a continuity of physical medium across a generation of hardware.
+* **Formatting symbols written into the text.** With no WYSIWYG preview, formatting did not vanish into menus; it was rendered as special symbols sitting inline in the document itself, editable by the operator with the arrow keys. The typist read and edited the machine's own formatting notation as part of the text, a pre-mouse, pre-window editing grammar that made the screen a working surface rather than a page preview.
+* **Drawers named after stationery.** OS/6 printers fed envelopes and sheets from two drawers IBM called "letterhead" and "second sheet." The organizational logic of a business letter — first sheet on company letterhead, continuation on plain stock — was built into the hardware's paper path and named in the operator's vocabulary. The printer was configured for the social form of correspondence, not merely for paper size.
+* **The typing pool as the unit of interaction.** The OS/6 assumed clerical staff operating the machine on behalf of others; the "user" was an organization. That is a fundamentally different interaction model from the personal computer that followed, and it explains features (centralized storage, mail merge, high-volume letterhead printing) that make little sense for a lone desktop typist.
+
+### Team
+
+* **IBM Office Products Division.** Developed the OS/6 under the "Rio" project at IBM's Austin, Texas facilities
+* **OPD Mini Processor.** IBM's proprietary 16-bit single-chip microprocessor at the OS/6's core
+
+### Media
+
+![The IBM Office System/6 console with its ink-jet printer](../assets/wiki/ibm-os6-1.jpg)
+*An IBM Office System/6 word-processing console with printer. Norwegian Museum of Science and Technology (Norsk Teknisk Museum), CC BY-SA 3.0, via Wikimedia Commons.*
+
+### Sources
+
+1. Wikipedia — "IBM OS/6" (introduction, magnetic-stripe card interchange with Mag Card Selectric, pre-WYSIWYG format symbols, letterhead/second-sheet drawers, OPD Mini Processor) — https://en.wikipedia.org/wiki/IBM_OS/6
+2. Wikimedia Commons — "IBM Office System6 with printer.jpg" (Norsk Teknisk Museum, CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:IBM_Office_System6_with_printer.jpg
+
+---
+
+## Philips / Magnavox VideoWriter 450 (1988)
+
+**By:** Philips Home Interactive Systems (PHIS), the Netherlands  
+**Tags:** `Word Processor` `Text Entry` `Office Computing` `Electronic Typewriter` `Portable` `Dedicated Keys`
+
+### Overview
+
+The Philips/Magnavox VideoWriter (styled VideoWRITER) is a standalone, fixed-application electronic typewriter and dedicated word processor produced by Philips Home Interactive Systems, a division of the Dutch electronics firm Philips. It packs a wide 10-inch amber CRT, a black-and-white thermal-transfer printer, a 3.5-inch floppy drive, and dedicated computing hardware into a single lift-and-carry case, with a separate custom keyboard that drops in place when the lid is opened. It is deliberately not a freely programmable computer — it is a typewriter replacement appliance, transportable in a cloth or hard-plastic carry case rather than a laptop.
+
+First released around 1985 and sold for several years with worldwide sales in the mid-hundreds of thousands, the VideoWriter was notable enough to appear in the films *52 Pick-Up*, *Broadcast News*, and repeatedly in *Licence to Kill*, and was used by the Portuguese Nobel laureate José Saramago and the American poet Lucille Clifton. It competed directly with Coleco, Brother, Smith-Corona, and Canon dedicated word processors, and became the principal product of PHIS after Philips discontinued its console and home-computer development.
+
+### Deep dive
+
+* **A typewriter you fold shut.** The VideoWriter's defining gesture is physical and domestic: open the hinged lid, drop the separate keyboard into place, insert a 3.5-inch disk, and type on an amber screen; close the lid and it is a typewriter-shaped object you carry by its case. The form factor is the interaction — the machine borrows the typewriter's body and carrying ritual while quietly holding a computer, a display, a disk drive, and a printer inside.
+* **STYLE, DO, and UNDO as physical keys.** Beyond its QWERTY block, the custom keyboard carries named function keys — not only an UNDO key but a STYLE key and a DO key (the "do it" / commit key). Formatting and commitment were single physical presses with dedicated buttons rather than commands buried in a menu. Where the OS/6 put formatting into inline symbols and the Brother WP1 put editing on an on-screen buffer, the VideoWriter put the verbs of the writing process onto distinctly labeled keys.
+* **Edit-before-print as a consumer appliance.** The VideoWriter is the edit-before-print interaction — type into a buffer, see it, correct it, then print — packaged for a mass consumer who wanted a typing experience, not a computer. It is the appliance-side counterpart to the office-machine story: the same decoupling of keystroke from ink, sold as a replacement for the family typewriter.
+
+### Team
+
+* **Philips Home Interactive Systems (PHIS).** Developer and manufacturer of the VideoWriter line
+* **Magnavox.** Sister brand under which many units were sold
+
+### Media
+
+![The Philips VideoWriter 450 word processor / electronic typewriter](../assets/wiki/philips-videowriter-450-1.jpg)
+*A Philips VideoWriter 450 with its separate keyboard and amber screen. Photograph by Marcin Wichary, CC BY 2.0, via Wikimedia Commons.*
+
+### Sources
+
+1. Wikipedia — "VideoWriter" (Philips/Magnavox VideoWriter; 1985; wide amber CRT, thermal printer, 3.5-inch floppy, STYLE/DO/UNDO keys; sales and notable users) — https://en.wikipedia.org/wiki/VideoWriter
+2. Wikimedia Commons — "Philips VideoWriter 450.jpg" (Marcin Wichary, CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Philips_VideoWriter_450.jpg
