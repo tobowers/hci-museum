@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-one projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -350,6 +350,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 341. [Tandata TD1400 / Homelink Keypad (1983)](#tandata-td1400--homelink-keypad-1983)
 342. [IBM Office System/6 (1977)](#ibm-office-system6-1977)
 343. [Philips / Magnavox VideoWriter 450 (1988)](#philips--magnavox-videowriter-450-1988)
+344. [Cale Automatic Ticket Machine (1976)](#cale-automatic-ticket-machine-1976)
     
 ---
 
@@ -14762,3 +14763,35 @@ First released around 1985 and sold for several years with worldwide sales in th
 
 1. Wikipedia — "VideoWriter" (Philips/Magnavox VideoWriter; 1985; wide amber CRT, thermal printer, 3.5-inch floppy, STYLE/DO/UNDO keys; sales and notable users) — https://en.wikipedia.org/wiki/VideoWriter
 2. Wikimedia Commons — "Philips VideoWriter 450.jpg" (Marcin Wichary, CC BY 2.0) — https://commons.wikimedia.org/wiki/File:Philips_VideoWriter_450.jpg
+
+## Cale Automatic Ticket Machine (1976)
+
+**By:** Cale Industri AB (Sweden)
+**Tags:** `Kiosk` `Public` `Physical` `Output` `Machine Logic`
+
+### Overview
+
+The Cale automatic ticket machine is a Swedish parking pay-station from the mid-1970s, designed to be placed once in the middle of a parking area so that drivers pay at a single cabinet instead of feeding an individual meter bolted to every space. Its patent (US 3,952,850, priority 21 January 1974, granted 27 April 1976; inventors Carl-Axel Andersson and Bela Farkas) lays out the interface as completely as it lays out the circuit. You walk up to a cabinet with a coin slot, two pushbuttons, a display window, and an opening for the ticket. Insert coins, and the machine converts each denomination into minutes of parking; press the receipt button, and a printer cuts and stamps a ticket you tape inside the windshield. It is one of the earliest documented public terminals in which the transaction is *time sold by machine*, not a dial you twist by hand.
+
+The striking part is how much interface is done with almost no screen. The display is a bank of seven-segment tubes showing hour and minute, beside lamps that light engraved day-of-week names. At rest it shows the current time in a steady glow. Once coins are accepted, the same tubes *flash*, and the flashing minute is the time your parking will expire — the machine reuses one display for two different meanings and tells them apart with blink. The rest of the interaction is physical: a "reconsidering" button returns your coins from a mechanical escrow, provided you press it before printing; the printing drum then produces a *duplicate* ticket, one half for the car and one to keep.
+
+### Deep dive
+
+* **One display, two meanings, told apart by blink.** The machine continuously shows the current time and day. Feed it coins and it begins to flash the expiry minute instead, so a still display means "the clock" and a flashing one means "your deadline." This is a deliberately cheap piece of interaction design: rather than add a second display, it overloads the first and makes the *temporal behaviour* of the light carry the new meaning — closer in spirit to a traffic signal than to a GUI.
+* **The cancel that actually cancels.** A "reconsidering" pushbutton issues a real refund: coins held in an intermediate mechanical collector are returned before the print routine begins. Many self-service machines of the era simply swallowed a coin and moved on; Cale's design treats the coin in the slot as still the customer's until a printed ticket commits the trade. It is an early, explicit *undo* in a public terminal, and its boundary is physical — the point of no return is the drum starting to rotate.
+* **The ticket as the record.** The drum printer carries radially-movable rubber types pushed out by printing magnets, with the drum indexed by a stepper and a pulser reporting each position back to the controller. It prints the expiry time, the day, and the amount paid, then a cutter severs the strip. The printed ticket, not the display, is the durable record of the transaction — the display is transient, the paper persists.
+* **A programmable table instead of hard-wired rates.** What made this more than an electro-mechanical gadget was its central unit: TTL logic, a crystal time generator, and a read-only "data table" that could be programmed per customer to convert each coin denomination into minutes and to apply rate changes and free intervals. The tariff lived in a replaceable memory table, not in the wiring — a small but real step toward the machine being configured rather than rebuilt.
+* **Why it sits here.** The Cale belongs with the museum's physical-token and public-terminal artifacts, but it is a different animal. The Ascom QuickFare folds fare into the *geometry* of a notched card; the IBM 3614 hides a whole screen behind a shutter. The Cale's record is ordinary printed paper, and its cleverness lives in the blink, the refund, and the programmable tariff table — a parking-lot computer small enough to be forgotten, which is exactly why it is worth remembering.
+
+### Media
+
+![Cale parking pay-station](../assets/wiki/cale-parkeringsautomat.jpg)
+*A Cale parking ticket machine with a coin slot for 1- and 5-krona coins, set for a maximum of two hours. This surviving unit is a coin-only production model; the flashing-expiry display and refund button are documented in the patent drawings below. CC BY-SA 4.0, via Wikimedia Commons.*
+
+![Cale ticket machine patent drawing](../assets/wiki/cale-patent-p3.png)
+*A drawing sheet from US Patent 3,952,850 showing the machine's layout. Public domain (US patent).*
+
+### Sources
+
+1. Google Patents — US 3,952,850 A, "Automatic ticket machine" (Cale Industri AB; Andersson & Farkas; priority 1974-01-21, granted 1976-04-27) — https://patents.google.com/patent/US3952850A/en
+2. Wikimedia Commons — "Cale parkeringsautomat.jpg" (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Cale_parkeringsautomat.jpg

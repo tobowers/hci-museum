@@ -4284,6 +4284,19 @@ const exhibitData: Exhibit[] = [
     tags: ["Word Processor", "Text Entry", "Office Computing", "Electronic Typewriter", "Portable", "Dedicated Keys"],
     image: img("philips-videowriter-450-1.jpg"),
   },
+  {
+    id: "cale-automatic-ticket-machine",
+    slug: "cale-automatic-ticket-machine",
+    wikiTitle: "Cale Automatic Ticket Machine",
+    year: "1976",
+    sortYear: 1976,
+    title: "Cale Automatic Ticket Machine",
+    subtitle: "A parking pay-station that flashed the expiry time, let you change your mind for real, and printed a ticket to tape to the windshield",
+    blurb:
+      "Before pay-and-display, a Swedish parking lot could be served by one central cabinet instead of a meter per space — and the Cale machine made the transaction do something a meter could not. Its front display shows the current time and day in steady light; feed coins and it flashes the minute your paid parking expires, so the same digit tubes carry two meanings distinguished only by blink. A 'reconsidering' button returns your coins from a mechanical escrow if you press it before printing, and a drum printer with radially-shifting rubber types then stamps a duplicate ticket — one half for the windshield, one to keep. All of this ran on TTL logic and a factory-programmed read-only 'data table' that converted each coin denomination into parking minutes. It is a public terminal whose whole interaction is time, money, and a piece of paper — no screen to read, only a clock that briefly becomes a receipt.",
+    tags: ["Kiosk", "Public", "Physical", "Output", "Machine Logic"],
+    image: img("cale-parkeringsautomat.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
