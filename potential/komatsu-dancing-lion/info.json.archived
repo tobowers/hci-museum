@@ -1,0 +1,19 @@
+{
+  "id": "komatsu-dancing-lion",
+  "slug": "komatsu-dancing-lion",
+  "wikiTitle": "Komatsu RAL 10 Dancing Lion Robot",
+  "year": "1991",
+  "sortYear": 1991,
+  "title": "Komatsu Dancing Lion (RAL 10 Robot)",
+  "subtitle": "A production welding arm taught to perform a Japanese lion dance and paint sumi-e pictures with a brush held in its mouth",
+  "blurb": "The Komatsu RAL 10 is an ordinary industrial arm — six axes of AC servo, 10 kg payload, +/-0.1 mm repeatability — whose day job is welding, cutting steel, and handling workpieces. At the Science Museum's 1991 Robotics Japan show it was set to a very different task: performing the Shishi-Mai, the traditional Japanese lion dance, and painting pictures of sweetflag, bamboo, Mount Fuji, and the chrysanthemum in sumi (India) ink. An air-operated hand clamped a brush in the lion's mouth while the robot loaded its own paper and drew. The user reads its output as brush painting produced by precise mechanical limb motion, from a machine that welds steel the rest of the week.",
+  "tags": ["Robot", "Embodied", "Output", "Art", "Performance"],
+  "image": "komatsu-dancing-lion.jpg",
+  "sources": [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co8091174/robot-art-mount-fuji-by-the-dancing-lion-komatsu-ral-10-robot-1991",
+    "https://collection.sciencemuseumgroup.org.uk/objects/co67227"
+  ],
+  "imageCredit": "Science Museum Group, object 1991-396/1, CC BY-NC-SA 4.0",
+  "provenance": "Science Museum Group collection; Robotics Japan exhibition, South Kensington, Sept-Oct 1991",
+  "notes": "Distinct from the Panasonic portrait robot: this is a repurposed production welding arm doing a folk dance + sumi-e, not a vision-driven portrait loop. The interaction claim is the physical re-ritualization of a machine-tool arm into a performer."
+}

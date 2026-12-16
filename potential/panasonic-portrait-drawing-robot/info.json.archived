@@ -1,0 +1,19 @@
+{
+  "id": "panasonic-portrait-drawing-robot",
+  "slug": "panasonic-portrait-drawing-robot",
+  "wikiTitle": "Matsushita Portrait Drawing Robot (Panasonic)",
+  "year": "1991",
+  "sortYear": 1991,
+  "title": "Matsushita Portrait Drawing Robot",
+  "subtitle": "A camera-to-brush machine that paints a face stroke by stroke — in the order of brush pressure, not the way a painter would",
+  "blurb": "Shown at the Science Museum's Robotics Japan exhibition in 1991, this Panasonic portrait robot turned the drawing of a face into a closed computer-vision-to-actuation loop. A camera image was processed to measure line thickness and decide whether each line ran straight or curved, and that analysis became motion instructions for an industrial arm holding an ink brush. The strokes build up into a portrait — but the robot lays them down in order of how much pressure the brush needs, a sequence completely unlike the way a human painter works. The visible output is the brush's path across the paper, and the machine could also speak through a voice synthesiser.",
+  "tags": ["Robot", "Output", "Computer Vision", "Art", "Embodied"],
+  "image": "panasonic-portrait-drawing-robot.jpg",
+  "sources": [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co8091179/robot-art-portrait-by-a-portrait-drawing-robot-created-by-matsushita-electric-industrial-company-ltd-panasonic-1991",
+    "https://collection.sciencemuseumgroup.org.uk/objects/co67227"
+  ],
+  "imageCredit": "Science Museum Group, object 1991-396/6, CC BY-NC-SA 4.0",
+  "provenance": "Science Museum Group collection; Robotics Japan exhibition, South Kensington, Sept-Oct 1991",
+  "notes": "Distinct from existing toy-robot exhibits (rb5x, armatron, topo). Interaction model = vision analysis re-expressed as physical brush actuation; the oddity is stroke ORDERING BY PRESSURE not by painterly logic."
+}

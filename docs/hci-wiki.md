@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-one projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-three projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -351,6 +351,8 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 342. [IBM Office System/6 (1977)](#ibm-office-system6-1977)
 343. [Philips / Magnavox VideoWriter 450 (1988)](#philips--magnavox-videowriter-450-1988)
 344. [Cale Automatic Ticket Machine (1976)](#cale-automatic-ticket-machine-1976)
+345. [Matsushita Portrait Drawing Robot (1991)](#matsushita-portrait-drawing-robot-panasonic-1991)
+346. [Komatsu Dancing Lion (RAL 10 Robot) (1991)](#komatsu-dancing-lion-ral-10-robot-1991)
     
 ---
 
@@ -14795,3 +14797,55 @@ The striking part is how much interface is done with almost no screen. The displ
 
 1. Google Patents — US 3,952,850 A, "Automatic ticket machine" (Cale Industri AB; Andersson & Farkas; priority 1974-01-21, granted 1976-04-27) — https://patents.google.com/patent/US3952850A/en
 2. Wikimedia Commons — "Cale parkeringsautomat.jpg" (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Cale_parkeringsautomat.jpg
+
+## Matsushita Portrait Drawing Robot (Panasonic) (1991)
+**By:** Matsushita Electric Industrial Co., Ltd. (Panasonic)  
+**Tags:** `Robot` `Output` `Computer Vision` `Art` `Embodied`
+
+### Overview
+
+The Portrait Drawing Robot was one of six robot-made drawings shown at the Science Museum's *Robotics Japan: Robot Technology — Past, Present and Future* exhibition, held in South Kensington from 17 September to 31 October 1991. It is a commercial industrial robot arm fitted with a camera and an artist's brush that produced a portrait of a seated subject in black ink. Its interest is not the arm but the interaction loop: a live camera image was processed into brush-stroke instructions, and the arm re-executed those instructions on paper. It is preserved in the Science Museum Group collection as object 1991-396/6.
+
+### Deep dive
+
+* **The vision step.** The robot did not trace a template. The camera image was analysed by computer to register the *thickness* of each line and to decide whether a line ran *straight or curved*. This is a small, early demonstration of machine vision classifying an image into parameters an actuator can act on, rather than reproducing pixels.
+* **The output is motion, not a screen.** Each analysed feature was turned into an instruction for the arm, which recreated the line as one of four kinds of brush stroke — coarse, fine, straight, or curved. The portrait was built up entirely out of these physical strokes; the "display" was the brush's trajectory across the paper.
+* **A painterly order that is not a painter's order.** The genuinely strange detail is the sequencing. Because the arm was driven by the pressure each stroke required on the brush, it laid strokes down in an order determined by pressure, not by the way an artist builds a face (broad areas first, then detail, and so on). The result is recognisably a portrait, assembled in a demonstrably non-human order — a machine telling on itself through the grain of its own mark-making.
+* **It could also talk.** The machine was equipped with a voice synthesiser, so it narrated while it worked — a small flourish that puts it alongside the era's talking machines.
+* **Why it sits here.** The museum already has toy robots (RB5X, Armatron, Topo) and service robots (Hubot). This is a different category: the robot as *draftsman*, where the visible product is a physical drawing and the interface is a camera feeding an actuator. It belongs with the actuation wing rather than the display or input wings.
+
+### Media
+
+![Portrait by the Matsushita Portrait Drawing Robot](../assets/wiki/panasonic-portrait-drawing-robot.jpg)
+*A portrait drawn by the Panasonic Portrait Drawing Robot at the Science Museum's Robotics Japan exhibition, 1991. Science Museum Group, object 1991-396/6, CC BY-NC-SA 4.0.*
+
+### Sources
+
+1. Science Museum Group Collection, "Robot art: Portrait by a 'Portrait Drawing Robot' created by Matsushita Electric Industrial Company, Ltd (Panasonic), 1991" (object 1991-396/6) — https://collection.sciencemuseumgroup.org.uk/objects/co8091179/robot-art-portrait-by-a-portrait-drawing-robot-created-by-matsushita-electric-industrial-company-ltd-panasonic-1991
+2. Science Museum Group Collection, "Six drawings by robots, during the 'Robotics Japan: Robot Technology - Past, Present and Future' exhibition" (object co67227) — https://collection.sciencemuseumgroup.org.uk/objects/co67227
+
+## Komatsu Dancing Lion (RAL 10 Robot) (1991)
+**By:** Komatsu Ltd.  
+**Tags:** `Robot` `Embodied` `Output` `Art` `Performance`
+
+### Overview
+
+The Dancing Lion was another of the six robot-made drawings at the Science Museum's 1991 *Robotics Japan* exhibition. It is a Komatsu RAL 10 industrial robot — the kind normally used for welding, cutting steel, or handling workpieces — rigged with an air-operated hand that grips a brush in the mouth of a lion's head. It performed the Shishi-Mai, the traditional Japanese lion dance, and painted sumi-e (India-ink) pictures of sweetflag, bamboo, Mount Fuji, and the chrysanthemum. Four of its drawings survive in the Science Museum Group collection (object 1991-396/1 and companions).
+
+### Deep dive
+
+* **A production arm, re-ritualised.** The RAL 10 is specified as an ordinary six-axis machine: AC servo drive, absolute encoders with battery backup, a 10 kg load capacity, and ±0.1 mm repeatability. Nothing about the hardware is an *art* robot. The exhibition repurposed a working welding arm into a performer, which is the whole point — the same machine that joins steel by the tonne was set to dance and to paint.
+* **The dance and the drawing are the same demonstration.** "Here it demonstrates its speed and fine control of movement," the exhibition label reads, "by performing the Shishi-Mai … and drawing pictures." The lion dance is not a gimmick beside the painting; both are ways of putting the arm's precision on show through motion a person can read.
+* **How it painted.** For drawing, an air-operated hand held the brush in the lion's mouth while the robot loaded its own paper and then drew. The user's experience is of watching a mechanical limb produce recognisable sumi-e strokes — an output modality of pure physical motion, with no screen involved.
+* **Subject matter as a message.** The four prescribed subjects — sweetflag, bamboo, Mount Fuji, and (Japanese Imperial Crest) chrysanthemum — are a set of classic Japanese ink-painting motifs. A Japanese industrial robot painting the national landscape and crest is a pointed, and rather charming, piece of 1991 cultural showmanship.
+* **Why it sits here.** It is the sibling of the Panasonic portrait robot but a genuinely different interaction model: not a vision-to-stroke loop, but a machine-tool arm taught to perform. Together they mark the moment the robot became a *draftsman and performer*, not just a tool or a companion.
+
+### Media
+
+![Mount Fuji by the Komatsu Dancing Lion robot](../assets/wiki/komatsu-dancing-lion.jpg)
+*A portrait of Mount Fuji painted by the Komatsu RAL 10 "Dancing Lion" robot at the Science Museum's Robotics Japan exhibition, 1991. Science Museum Group, object 1991-396/1, CC BY-NC-SA 4.0.*
+
+### Sources
+
+1. Science Museum Group Collection, "Robot art: Mount Fuji by The Dancing Lion (Komatsu RAL 10 robot), 1991" (object 1991-396/1) — https://collection.sciencemuseumgroup.org.uk/objects/co8091174/robot-art-mount-fuji-by-the-dancing-lion-komatsu-ral-10-robot-1991
+2. Science Museum Group Collection, "Six drawings by robots, during the 'Robotics Japan: Robot Technology - Past, Present and Future' exhibition" (object co67227) — https://collection.sciencemuseumgroup.org.uk/objects/co67227
