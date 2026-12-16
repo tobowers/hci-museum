@@ -4297,6 +4297,32 @@ const exhibitData: Exhibit[] = [
     tags: ["Kiosk", "Public", "Physical", "Output", "Machine Logic"],
     image: img("cale-parkeringsautomat.jpg"),
   },
+  {
+    id: "panasonic-portrait-drawing-robot",
+    slug: "panasonic-portrait-drawing-robot",
+    wikiTitle: "Matsushita Portrait Drawing Robot (Panasonic)",
+    year: "1991",
+    sortYear: 1991,
+    title: "Matsushita Portrait Drawing Robot",
+    subtitle: "A camera-to-brush machine that paints a face stroke by stroke — in the order of brush pressure, not the way a painter would",
+    blurb:
+      "Shown at the Science Museum's Robotics Japan exhibition in 1991, this Panasonic portrait robot turned the drawing of a face into a closed computer-vision-to-actuation loop. A camera image was processed to measure line thickness and decide whether each line ran straight or curved, and that analysis became motion instructions for an industrial arm holding an ink brush. The strokes build up into a portrait — but the robot lays them down in order of how much pressure the brush needs, a sequence completely unlike the way a human painter works. The visible output is the brush's path across the paper, and the machine could also speak through a voice synthesiser.",
+    tags: ["Robot", "Output", "Computer Vision", "Art", "Embodied"],
+    image: img("panasonic-portrait-drawing-robot.jpg"),
+  },
+  {
+    id: "komatsu-dancing-lion",
+    slug: "komatsu-dancing-lion",
+    wikiTitle: "Komatsu Dancing Lion (RAL 10 Robot)",
+    year: "1991",
+    sortYear: 1991,
+    title: "Komatsu Dancing Lion (RAL 10 Robot)",
+    subtitle: "A production welding arm taught to perform a Japanese lion dance and paint sumi-e pictures with a brush held in its mouth",
+    blurb:
+      "The Komatsu RAL 10 is an ordinary industrial arm — six axes of AC servo, 10 kg payload, ±0.1 mm repeatability — whose day job is welding, cutting steel, and handling workpieces. At the Science Museum's 1991 Robotics Japan show it was set to a very different task: performing the Shishi-Mai, the traditional Japanese lion dance, and painting pictures of sweetflag, bamboo, Mount Fuji, and the chrysanthemum in sumi (India) ink. An air-operated hand clamped a brush in the lion's mouth while the robot loaded its own paper and drew. The user reads its output as brush painting produced by precise mechanical limb motion, from a machine that welds steel the rest of the week.",
+    tags: ["Robot", "Embodied", "Output", "Art", "Performance"],
+    image: img("komatsu-dancing-lion.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
