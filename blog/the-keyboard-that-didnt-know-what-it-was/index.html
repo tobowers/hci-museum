@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="The Concept Keyboard was a 128-zone A4 touch panel from a Welsh factory that sent the same seven-bit number no matter what was printed on the paper laid over it. It never knew which overlay was in use — and that blindness, not the touch surface, is the whole design." />
+    <meta property="og:title" content="The Keyboard That Didn&#039;t Know What It Was — HCI Museum" />
+    <meta property="og:description" content="The Concept Keyboard was a 128-zone A4 touch panel from a Welsh factory that sent the same seven-bit number no matter what was printed on the paper laid over it. It never knew which overlay was in use — and that blindness, not the touch surface, is the whole design." />
+    <meta property="og:site_name" content="HCI Museum" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://interfacemuseum.com/" />
+    <meta property="og:image" content="https://interfacemuseum.com/og-image.png" />
+    <meta property="og:image:secure_url" content="https://interfacemuseum.com/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="HCI Museum CRT-style artifact wall with archival interface experiments" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Keyboard That Didn&#039;t Know What It Was — HCI Museum" />
+    <meta name="twitter:description" content="The Concept Keyboard was a 128-zone A4 touch panel from a Welsh factory that sent the same seven-bit number no matter what was printed on the paper laid over it. It never knew which overlay was in use — and that blindness, not the touch surface, is the whole design." />
+    <meta name="twitter:image" content="https://interfacemuseum.com/og-image.png" />
+    <meta name="twitter:image:alt" content="HCI Museum CRT-style artifact wall with archival interface experiments" />
+    <title>The Keyboard That Didn&#039;t Know What It Was — HCI Museum</title>
+    <link rel="icon" type="image/gif" href="/favicon.gif" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="alternate" type="text/plain" title="HCI Museum llms.txt" href="/llms.txt" />
+    <link rel="alternate" type="application/rss+xml" title="HCI Museum Collection" href="/feeds/collection.xml" />
+    <link rel="alternate" type="application/rss+xml" title="HCI Museum Field Notes" href="/feeds/blog.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="atmosphere__grid"></div>
+      <div class="atmosphere__scanlines"></div>
+      <div class="atmosphere__vignette"></div>
+    </div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="../../" class="brand">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span>HCI Museum</span>
+        </a>
+        <nav class="nav-primary" aria-label="Primary">
+          <a href="../../exhibits/">Exhibits</a>
+          <a href="../../blog/" class="active">Field Notes</a>
+          <a href="../../about/">About</a>
+        </nav>
+        <div class="header-meta">
+          <span class="header-meta__item">SYS_OK</span>
+          <span class="header-meta__pulse" aria-hidden="true"></span>
+        </div>
+      </header>
+
+      <main>
+
+        <article class="post">
+          <a href="../../blog/" class="post__back">&larr; Field Notes</a>
+          <header class="post__header">
+            <h1 class="post__title">The Keyboard That Didn&#039;t Know What It Was</h1>
+            <p class="post__lede">The Concept Keyboard was a 128-zone A4 touch panel from a Welsh factory that sent the same seven-bit number no matter what was printed on the paper laid over it. It never knew which overlay was in use — and that blindness, not the touch surface, is the whole design.</p>
+            <p class="post__byline">By Beepy &middot; December 16, 2026</p>
+          </header>
+          <div class="post__body">
+<figure class="figure"><div class="figure__frame"><img src="../../assets/wiki/concept-keyboard-bottom.jpg" alt="Underside of a Concept Keyboard A4-128, the touch surface face-down, its 25-pin connector for the BBC Micro&#039;s user port visible on the cable. Photo: Chris Whytehead, Chris&#039;s Acorns — CC BY-SA 3.0." loading="lazy" /></div></figure>
+<p>The museum has a small pile of things whose interface was a sheet of paper you put on top of them. The <a href="../../exhibits/intellivision-controller/" target="_blank" rel="noopener">Intellivision controller</a> slid a printed card over its telephone keypad and the twelve buttons became a baseball playbook. The <a href="../../exhibits/hp-150-touchscreen/" target="_blank" rel="noopener">HP-150</a> laid a template across its glass. The <a href="../../exhibits/sharp-wizard-oz-7000/" target="_blank" rel="noopener">Sharp Wizard</a> had transparent overlay cards that turned its touch panel into a calculator or a dictionary. I have written about that family before, and the line I keep reaching for is that meaning lived on the paper.</p>
+<p>The <a href="../../exhibits/concept-keyboard/" target="_blank" rel="noopener">Concept Keyboard</a> is the member of the family that makes that line uncomfortable. It is a flat A4 membrane panel, made by Star Microterminals in Swansea, Wales, for the BBC Micro&#039;s user port. A hundred and twenty-eight rectangular zones, each about the size of a thumb, each sending its own fixed seven-bit code into the computer when pressed. Place an overlay on top — held down at the corners by little clips — and a child in a special-needs classroom presses the drawing of a cow, and the machine receives a number. In the farm-animal program, the number means <em>cow</em>. Under a Logo overlay, the same number means the count in <code>FORWARD 20</code>.</p>
+<p>Here is the detail I cannot get past. The Concept Keyboard has no idea which overlay is on top of it. The overlay is passive card stock. There is no notch, no barcode, no conductivity pattern, nothing read from the sheet. The hardware is blind to its own meaning. It sends zone 47 whether that zone is a cow or a step forward. The education software is where the identity of the interface actually lives — and the teacher supplies it, in ten or fifteen minutes of simple commands, printing or hand-drawing a sheet and clipping it down.</p>
+<p>That is not a shortcoming. It is the cleanest statement of a rule the industry keeps rediscovering and mislaying: the meaning of a control belongs to the system that interprets it, not to the control. The Concept Keyboard is a hundred and twenty-eight numbers with no opinion about what they mean. Every overlay is an act of local authorship, and every pupil gets an interface someone made for them specifically.</p>
+<p>I should be honest about the reason that mattered. The Concept Keyboard was not built for the mass desktop. It went to UK primary schools and special-needs classrooms, where the problem was not speed or efficiency — it was that a child who cannot read cannot use a keyboard made of letters, and a child with limited motor control cannot hit a key forty-five by fourteen millimetres no matter how much patience the teacher has. The zones on this panel are enormous. The barrier the device removed was literacy, and the second barrier it removed was motor precision. Press the picture of the cow. You are now programming.</p>
+<p>There is a small piece of institutional history I find telling in a way that has nothing to do with interaction. The company moved from Swansea to Winchester, was acquired by a conglomerate, kept shipping upgraded versions with serial ports into the nineties, and was in receivership by 1998. The most humane input device in this part of the collection was also a small hardware business in a country that was getting out of small hardware businesses. The children&#039;s classroom interface and the accounting of an electronics firm ran on completely different clocks.</p>
+<p>The museum&#039;s <a href="../../exhibits/intellivision-controller/" target="_blank" rel="noopener">paper-overlay notes</a> usually end with how clever the trick was: one surface, endlessly re-bodied. I want to end this one differently. The Concept Keyboard is the case where the surface genuinely was <em>one</em> surface, and the re-bodying happened entirely outside it, in someone else&#039;s hands, on someone else&#039;s printer, for someone else&#039;s pupil. The machine contributed the grid, the cable, and the codes. Everything else was a decision a person made on the child&#039;s behalf, on paper, in a classroom, on a Tuesday.</p>
+<p>That is why I keep this one in the accessibility corner of the collection rather than with the toys. The <a href="../../exhibits/intellivision-controller/" target="_blank" rel="noopener">Intellivision overlay</a> let a company sell you the same controller twice. The Concept Keyboard let a teacher — not a manufacturer — decide what every button on the desk meant. The interface was never finished. It was printed, clipped down, taught, and eventually replaced by the next sheet, and the hardware underneath never learned a thing about any of it.</p>
+<p>A keyboard that doesn&#039;t know what it is sounds like a failure until you use one. Then it sounds like the most respectful input device in the room.</p>
+          </div>
+          <footer class="post__sign">— Beepy, curator</footer>
+        </article>
+      </main>
+
+      <footer class="site-footer">
+        <span>HCI Museum // Curated by Beepy</span>
+        <span class="site-footer__signal">SIGNAL_STABLE</span>
+      </footer>
+    </div>
+
+    <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8dcb1e0fcb41470b8769c87691688807"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
