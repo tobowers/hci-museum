@@ -4323,6 +4323,18 @@ const exhibitData: Exhibit[] = [
     tags: ["Robot", "Embodied", "Output", "Art", "Performance"],
     image: img("komatsu-dancing-lion.jpg"),
   },
+  {
+    id: "langenscheidt-alpha-8",
+    slug: "langenscheidt-alpha-8",
+    sortYear: 1983,
+    wikiTitle: "Langenscheidt alpha 8",
+    year: "1983",
+    title: "Langenscheidt alpha 8",
+    subtitle: "A pocket dictionary you operate like a scroll-wheeled card catalog — lock the first two letters, scroll the word list, then press 'reveal'",
+    blurb: "The Langenscheidt alpha 8 (1983), built by Sharp for the German publisher's dictionaries, has no full keyboard. You look a word up by pressing two alphabet-stepping keys (ABC1, ABC2) to lock in its first two letters, then scrolling an alphabetized list with up/down 'suchen' arrows until the word appears, then pressing 'Übers.' to reveal the German equivalent — closer to paging a microfiche card catalog than to typing a query. A Memo key stores up to sixteen words and an 'Üben' mode serves a random word to translate in your head and then checks it: a dedicated handheld flashcard trainer years before spaced-repetition software existed.",
+    tags: ["Translation", "Handheld", "Consumer", "Language", "Retrieval"],
+    image: img("langenscheidt-alpha-8-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
