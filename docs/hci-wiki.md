@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-three projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-four projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -353,6 +353,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 344. [Cale Automatic Ticket Machine (1976)](#cale-automatic-ticket-machine-1976)
 345. [Matsushita Portrait Drawing Robot (1991)](#matsushita-portrait-drawing-robot-panasonic-1991)
 346. [Komatsu Dancing Lion (RAL 10 Robot) (1991)](#komatsu-dancing-lion-ral-10-robot-1991)
+347. [Langenscheidt alpha 8 (1983)](#langenscheidt-alpha-8-1983)
     
 ---
 
@@ -14849,3 +14850,40 @@ The Dancing Lion was another of the six robot-made drawings at the Science Museu
 
 1. Science Museum Group Collection, "Robot art: Mount Fuji by The Dancing Lion (Komatsu RAL 10 robot), 1991" (object 1991-396/1) — https://collection.sciencemuseumgroup.org.uk/objects/co8091174/robot-art-mount-fuji-by-the-dancing-lion-komatsu-ral-10-robot-1991
 2. Science Museum Group Collection, "Six drawings by robots, during the 'Robotics Japan: Robot Technology - Past, Present and Future' exhibition" (object co67227) — https://collection.sciencemuseumgroup.org.uk/objects/co67227
+
+## Langenscheidt alpha 8 (1983)
+
+**By:** Langenscheidt publishing house; manufactured by Sharp Corporation (Japan)  
+**Tags:** `Translation` `Handheld` `Consumer` `Language` `Retrieval`
+
+### Overview
+
+The Langenscheidt alpha 8, launched in 1983, was a combined pocket calculator and bilingual electronic dictionary manufactured by Sharp Corporation for the German Langenscheidt publishing house. It held 8,000 words total — 4,000 per language — pairing German with one of English, French, Italian, Spanish, or Latin; the Latin edition was marketed as an 'Elektronischer Vokabel-Trainer Latein.' A mode switch selected calculator, foreign-language-to-German (E→D), or German-to-foreign (D→E). The display was a 5×7 dot-matrix LCD, eight digits with a decimal point for the calculator; inside were four surface-mount chips and three LR44 button cells.
+
+The defining feature is its non-QWERTY entry method. There is no full keyboard. To look up a word the user presses two alphabet-stepping keys, ABC1 and ABC2, to lock in the word's first two letters (for example 'BI' for 'BICYCLE'); then uses the up/down 'suchen' arrows to scroll forwards and backwards through the alphabetized word list until the target appears; then presses 'Übers.' (Uebersetzen, 'translate') to reveal the German equivalent. Words longer than the display are paged through with a ▶ key. It also carried a Memo list of up to sixteen words and an 'Üben' ('practice') quiz mode.
+
+### Deep dive
+
+* **The scroll-first query model.** The alpha 8 is not a typed-query device. Its retrieval ritual — lock the first two letters, then scroll an alphabetized list, then reveal — is physical list-paging, closer to a scroll-wheeled card catalog or a microfiche reader than to keyboard search. It is a distinct interaction from the museum's other pocket translators: the Craig M100 typed a word letter by letter and flagged homograph ambiguity with question marks, while the Lexicon LK-3000 swapped whole CPU-and-ROM cartridges to change function. The alpha 8 instead makes the *list itself* the interface, and scrolling the means of navigation.
+* **Memorization as a first-class feature.** The device was a self-contained vocabulary trainer, not only a look-up gadget. 'Memo' saved the displayed word into a 16-entry list (dropping the oldest when full), and 'Üben' served a random word for the user to translate mentally before pressing 'Übers.' to check. This was a dedicated electronic flashcard system years before spaced-repetition became a desktop or web software category.
+* **Sharp build, Langenscheidt content.** The split between publisher and manufacturer is the point: Langenscheidt supplied the lexicographic content and owned the product; Sharp produced the hardware. The alpha 8 was the first mainstream German handheld electronic dictionary, followed a few years later by the alpha 40.
+* **Documented mainly by collectors.** The alpha 8 survives primarily through collector technology-museum documentation — notably Arno Welzel's disassembly and interaction notes and a Wikimedia Commons photograph — rather than corporate archives, making it a small monument to how everyday retrieval interfaces are preserved outside institutions.
+
+### Team
+
+* **Langenscheidt.** German dictionary publisher; owned the product and supplied the lexicographic content.
+* **Sharp Corporation.** Japanese manufacturer that produced the hardware (four SMD chips, 5×7 dot-matrix LCD).
+* **Arno Welzel.** Collector whose technology-museum documentation photographs and describes the device's disassembly and interaction in detail.
+
+### Media
+
+![Langenscheidt alpha 8](../assets/wiki/langenscheidt-alpha-8-1.jpg)
+*The Langenscheidt alpha 8 electronic dictionary (1983), viewed at its screen. Photo: 'GrößterZwergDerWelt' via Wikimedia Commons, CC BY-SA 3.0 de.*
+
+### Sources
+
+1. Arno Welzel — Technology museum: Langenscheidt alpha 8 (detailed interaction and disassembly photos) — https://arnowelzel.de/en/projects/technology-museum/calculators/langenscheidt-alpha-8
+2. Wikimedia Commons — File:Langenscheidt Alpha8.jpg (CC BY-SA 3.0 de) — https://commons.wikimedia.org/wiki/File:Langenscheidt_Alpha8.jpg
+3. Arno Welzel — Technology museum: Langenscheidt alpha 40 (successor) — https://arnowelzel.de/en/projects/technology-museum/calculators/langenscheidt-alpha-40
+
+---
