@@ -4335,6 +4335,45 @@ const exhibitData: Exhibit[] = [
     tags: ["Translation", "Handheld", "Consumer", "Language", "Retrieval"],
     image: img("langenscheidt-alpha-8-1.jpg"),
   },
+  {
+    id: "flute-playing-machine",
+    slug: "flute-playing-machine",
+    wikiTitle: "Flute Playing Machine",
+    year: "1979–1982",
+    sortYear: 1980,
+    title: "Flute Playing Machine",
+    subtitle: "Draw a score with felt-tip pens on a transparent roll; fifteen photocells read it and a solenoid-keyed alto flute plays it",
+    blurb:
+      "Martin Riches's Flute Playing Machine makes composition a drawing act. A transparent scroll is marked up by hand with felt-tip pens, then fed over fifteen photocells; the twelve lowest tracks open the twelve electromagnetic keys of a specially built alto flute and the thirteenth a compressed-air valve. Nothing is coded and no notation is parsed — the ink decides the melody. The scroll is transparent, so the audience watches the marks that are about to be heard, and in the Paris touring version visitors drew their own rolls on the spot. It is the museum's drawing-to-acoustic path: where Xenakis's UPIC turned a tablet stroke into synthesis, this turns a pen line into a real reed-less flute breathing through a blower.",
+    tags: ["Music", "Drawing", "Tangible", "Photocell", "Robot", "Installation"],
+    image: img("flute-playing-machine-fpmc.jpg"),
+  },
+  {
+    id: "midi-dance-floor",
+    slug: "midi-dance-floor",
+    wikiTitle: "MIDI Dance Floor",
+    year: "1989–1990",
+    sortYear: 1989,
+    title: "MIDI Dance Floor",
+    subtitle: "A 32×16-foot Marley stage over 128 force-sensing resistors, where how hard a dancer presses becomes music and video",
+    blurb:
+      "Built at the University of Texas at Austin department of music, the MIDI Dance Floor looks like an ordinary black Marley stage and is in fact a continuous instrument: 128 force-sensing resistors under the surface form an 8×8 grid of two-foot-square regions, each feeding a Motorola MC68HC11 box that converts analogue pressure into MIDI. Unlike the museum's binary pressure mats — the NES Power Pad's rubber switches, Stompin's 3×3 membrane grid — this one reads gradations, so weight transfer, speed and pressure gradient become expressive parameters, and the MAX software can flip between moment-to-moment control and free movement while a movement runs. First used in performance with dancers from the Merce Cunningham studio, it is the invisible whole-body input: the audience sees dancing, and the machine hears the floor.",
+    tags: ["Music", "Dance", "Pressure", "Continuous Input", "Embodied", "Whole-body"],
+    image: img("midi-dance-floor-1.gif"),
+  },
+  {
+    id: "sony-mavica-1981",
+    slug: "sony-mavica-1981",
+    wikiTitle: "Sony Mavica (1981 prototype)",
+    year: "1981",
+    sortYear: 1981,
+    title: "Sony Mavica (1981 prototype)",
+    subtitle: "An SLR body that wrote each shutter press as an analogue TV field onto a 2-inch floppy, and showed nothing until you carried the disk to a television",
+    blurb:
+      "Unveiled by Akio Morita on 25 August 1981, Sony's prototype Mavica — Magnetic Video Camera — was no digital camera. A CCD made an NTSC video field and the shutter recorded it as FM tracks on a 2-inch Mavipak disk, fifty stills to a disk. The strange part is the feedback loop: the prototype had no screen, so seeing a photograph meant ejecting the disk, walking it to a separate playback viewer wired to a television, and looking at a broadcast picture of what you had just captured. Capture and review were two machines joined only by the disk you carried between them. The medium became the Video Floppy standard adopted across the brief still-video industry, and the Mavica fixed the museum's hinge between film and file — the Dycam's digital image is its opposite pole.",
+    tags: ["Camera", "Input", "Magnetic Media", "Analog", "Prototype", "Feedback Delay"],
+    image: img("mavica-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));

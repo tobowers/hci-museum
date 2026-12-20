@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-four projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-seven projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -354,7 +354,10 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 345. [Matsushita Portrait Drawing Robot (1991)](#matsushita-portrait-drawing-robot-panasonic-1991)
 346. [Komatsu Dancing Lion (RAL 10 Robot) (1991)](#komatsu-dancing-lion-ral-10-robot-1991)
 347. [Langenscheidt alpha 8 (1983)](#langenscheidt-alpha-8-1983)
-    
+348. [Flute Playing Machine (1979–1982)](#flute-playing-machine-1979-1982)
+349. [MIDI Dance Floor (1989–1990)](#midi-dance-floor-1989-1990)
+350. [Sony Mavica (1981 prototype)](#sony-mavica-1981-prototype)
+
 ---
 
 ## Hubot (c. 1983)
@@ -5852,6 +5855,8 @@ The MIDI Dance Floor is a 32-foot by 16-foot professional Marley dance surface i
 
 Developed at the University of Texas at Austin Department of Music, the floor was used in live performances including 'Song for the Living / Dance for the Dead' at Columbia University's 1999 Music Festival, featuring dancers from the Merce Cunningham Dance Studio. The academic paper was published in the Journal of the Acoustical Society of America in 1990.
 
+What makes it a distinct museum artefact is that it senses continuously. The NES Power Pad's sensors are rubber switches that are on or off; Stompin's arcade grid is a 3×3 membrane switch; the Amiga Joyboard senses lean, not weight. The MIDI floor reads a graded analogue value in each of 64 regions, so a heel strike, a slow shifting of weight and a dancer's total body mass all become different numbers, and the choreography can be written as pressure rather than position. The floor itself is invisible: the audience sees dancing, while the machine hears the stage.
+
 ### Deep dive
 
 * **How It Works.** The dance floor surface consists of 128 individual Force Sensing Resistors fastened to four 4-foot by 16-foot strips of material, placed beneath a standard Marley Dance Floor. The FSRs form a grid with 8 rows (front to back) and 8 columns (left to right), creating 64 two-foot-square pressure-sensitive regions. Each region is assigned a separate input channel on a custom Voltage/MIDI Interface Box co-designed by Jim Kerkhoff and Mark McQuilken.
@@ -5874,11 +5879,11 @@ The performance 'Song for the Living / Dance for the Dead' was inspired by a Min
 
 ### Media
 
-![MIDI Dance Floor — grid diagram or performance photo](https://sites.music.columbia.edu/fest99/events/images/midifloor1.gif)
-*The MIDI Dance Floor, designed and built at the University of Texas at Austin Department of Music. Source: Columbia University Computer Music Center.*
+![The MIDI Dance Floor and its sensing method](../assets/wiki/midi-dance-floor-1.gif)
+*The MIDI Dance Floor, designed and built at the University of Texas at Austin Department of Music. The image is reproduced from the Columbia University Computer Music Center's performance documentation (web source, not a free licence); the museum's descriptive text is original.*
 
-![MIDI Dance Floor — performance or sensor detail](https://sites.music.columbia.edu/fest99/events/images/midifloor2.gif)
-*The 32′ × 16′ floor with 128 Force Sensing Resistors hidden beneath a Marley dance surface. Source: Columbia University Computer Music Center.*
+![The 32′ × 16′ floor with 128 Force Sensing Resistors hidden beneath a Marley dance surface](../assets/wiki/midi-dance-floor-2.gif)
+*The 32′ × 16′ floor with 128 Force Sensing Resistors hidden beneath a Marley dance surface, from the Columbia University Computer Music Center's documentation. Web source, not a free licence.*
 
 ### Sources
 
