@@ -4348,6 +4348,58 @@ const exhibitData: Exhibit[] = [
     tags: ["Medical", "Surgical", "Input", "Tracking", "Physical"],
     image: img("isg-viewing-wand-patent-fig1.png"),
   },
+  {
+    id: "dectalk-dct01",
+    slug: "dectalk-dct01",
+    wikiTitle: "DECtalk DCT01",
+    year: "1984",
+    sortYear: 1984,
+    title: "DECtalk DCT01",
+    subtitle: "The first speech synthesizer you could buy off the shelf — a beige box that turned serial text into the voice Stephen Hawking kept for thirty years",
+    blurb:
+      "The DECtalk DCT01 (Digital Equipment Corporation, 1984) was the first broadly affordable, real-time text-to-speech box, built on Dennis Klatt's MIT cascade/parallel formant-synthesis model ('KlattTalk'). It had no screen and no keyboard of its own: text arrived over an RS-232 serial line and the DCT01 spoke it aloud through a built-in speaker, with front-panel controls to pick a voice ('Perfect Paul', 'Beautiful Betty', and others) and adjust rate and pitch — at up to roughly 300 words per minute. Crucially it was not an audio player: it modelled the resonances of the human vocal tract and synthesized each phoneme on the fly, so the same text could be re-voiced by changing parameters. Its 'Perfect Paul' voice became Stephen Hawking's from 1986 until his death in 2018 — he kept it after it was impossible to repair, because he had come to identify with it. For a decade the DECtalk was the reference standard for computer speech, and the way a whole generation first heard a machine talk.",
+    tags: ["HCI", "Speech Synthesis", "Text-to-Speech", "Accessibility", "Assistive Technology", "Output"],
+    image: img("dectalk-dct01-1.jpg"),
+  },
+  {
+    id: "entex-select-a-game",
+    slug: "entex-select-a-game",
+    wikiTitle: "Entex Select-A-Game",
+    year: "1981",
+    sortYear: 1981,
+    title: "Entex Select-A-Game",
+    subtitle: "A cartridge handheld whose console is just a screen and buttons — every game cartridge carries its own microprocessor, so swapping a cart swaps the computer",
+    blurb:
+      "The Entex Select-a-Game (1981, Model #6030) inverts the usual console architecture: its base unit has no processor of its own — it is, in the Handheld Museum's words, 'nothing more than the generic VFD display and its power circuits' — and each game cartridge contains a complete microprocessor (the Space Invader 2 cartridge uses a Hitachi HD38800-A31). Inserting a cartridge literally installs a different computer; the base unit is only a 7×16 two-colour vacuum-fluorescent dot-matrix display, a control pad, and a battery box. Because a bare grid of dots is meaningless, each cartridge shipped with a thin printed overlay laid over the screen to draw the playfield, while the VFD renders the moving elements on top — an early hybrid of dynamic pixels and static printed artwork. Only six cartridges shipped; Pac-Man 2 was pulled almost at once after Coleco sued over the handheld Pac-Man licence. It is the VFD sibling of Milton Bradley's cartridge-as-CPU Microvision, and the immediate predecessor of Entex's rotating-mirror Adventure Vision.",
+    tags: ["HCI", "Handheld", "Cartridge as Computer", "VFD Display", "Overlay", "Game Console", "Input"],
+    image: img("entex-select-a-game-1.jpg"),
+  },
+  {
+    id: "flute-playing-machine",
+    slug: "flute-playing-machine",
+    wikiTitle: "Flute Playing Machine",
+    year: "1979–1982",
+    sortYear: 1979,
+    title: "Flute Playing Machine",
+    subtitle: "Draw music with felt-tip pens on a transparent scroll; fifteen photocells read the marks and a robot blows a real alto flute",
+    blurb:
+      "Martin Riches's Flute Playing Machine (1979–1982) is an electro-mechanical instrument that lets a user compose by drawing. Felt-tip marks on a transparent music roll pass over fifteen photocells; the amplified signals open twelve electromagnetic keys on a specially-made alto flute (its bore scaled to Theobald Boehm's own formulas) and an air valve fed from a soundproofed blower. Because the scroll is transparent, the audience sees the hand-drawn marks before they are heard — drawing-as-composition followed by visual-then-acoustic anticipation. First shown at Künstlerhaus Bethanien, Berlin (1980) for the Boehm centenary, and at the Musée d'Art Moderne de la Ville de Paris in 'Écoutez par les Yeux' (1980), where visitors drew their own rolls and heard the result. Tom Johnson wrote 'Reversibles' (1983) for it. Unlike Xenakis's UPIC (1977), which turns drawing into electronic synthesis, Riches's machine converts a drawn gesture into acoustic flute performance — drawing transduced into physical sound.",
+    tags: ["HCI", "Input", "Music", "Drawing", "Tangible", "Robot", "Installation"],
+    image: img("flute-playing-machine-1.jpg"),
+  },
+  {
+    id: "midi-dance-floor",
+    slug: "midi-dance-floor",
+    wikiTitle: "MIDI Dance Floor",
+    year: "1989–1990",
+    sortYear: 1989,
+    title: "MIDI Dance Floor",
+    subtitle: "A 32-foot dance floor with 128 force-sensing resistors: how hard and where you step becomes continuous MIDI music and video, and the floor is invisible",
+    blurb:
+      "The MIDI Dance Floor (Russell Pinkston, Jim Kerkhoff and Mark McQuilken, University of Texas at Austin Department of Music, 1989–1990) is a 32 × 16 foot Marley dance surface hiding 128 Force Sensing Resistors in an 8×8 grid, yielding 64 two-foot-square pressure regions. Each sends continuous analog pressure — not a binary switch — to a custom MC68HC11-based voltage/MIDI interface box that turns it into MIDI controlling synthesis and video via MAX software. The floor is invisible to the audience: the dancer appears to make music simply by dancing. Software switched between modes — sometimes every movement mapped moment-to-moment to sound, giving the dancer full expressive control of timing and weight; sometimes movements only triggered longer pre-composed passages, freeing the dancer to move without controlling playback. It was used for 'Song for the Living / Dance for the Dead' at Columbia University (1999) with dancers from the Merce Cunningham studio. It is qualitatively different from binary step mats (NES Power Pad) and arcade switch grids (Stompin'): weight, speed and pressure gradient became musical parameters. Published in the Journal of the Acoustical Society of America (1990, 1994).",
+    tags: ["HCI", "Input", "Music", "Dance", "Pressure", "Embodied", "Whole-body"],
+    image: img("midi-dance-floor-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
