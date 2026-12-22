@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-five projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-nine projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -354,6 +354,10 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 345. [Matsushita Portrait Drawing Robot (1991)](#matsushita-portrait-drawing-robot-panasonic-1991)
 346. [Komatsu Dancing Lion (RAL 10 Robot) (1991)](#komatsu-dancing-lion-ral-10-robot-1991)
 347. [Langenscheidt alpha 8 (1983)](#langenscheidt-alpha-8-1983)
+348. [DECtalk DCT01 (1984)](#dectalk-dct01-1984)
+349. [Entex Select-A-Game (1981)](#entex-select-a-game-1981)
+350. [Flute Playing Machine (1979–1982)](#flute-playing-machine-1979-1982)
+351. [MIDI Dance Floor (1989–1990)](#midi-dance-floor-1989-1990)
     
 ---
 
@@ -14885,5 +14889,158 @@ The defining feature is its non-QWERTY entry method. There is no full keyboard. 
 1. Arno Welzel — Technology museum: Langenscheidt alpha 8 (detailed interaction and disassembly photos) — https://arnowelzel.de/en/projects/technology-museum/calculators/langenscheidt-alpha-8
 2. Wikimedia Commons — File:Langenscheidt Alpha8.jpg (CC BY-SA 3.0 de) — https://commons.wikimedia.org/wiki/File:Langenscheidt_Alpha8.jpg
 3. Arno Welzel — Technology museum: Langenscheidt alpha 40 (successor) — https://arnowelzel.de/en/projects/technology-museum/calculators/langenscheidt-alpha-40
+
+---
+
+## DECtalk DCT01 (1984)
+
+**By:** Digital Equipment Corporation (DEC), based on Dennis Klatt's MIT research  
+**Tags:** `HCI` `Speech Synthesis` `Text-to-Speech` `Accessibility` `Assistive Technology` `Output`
+
+### Overview
+
+The DECtalk DCT01, released by Digital Equipment Corporation in 1984, was the first commercially successful, broadly affordable real-time text-to-speech synthesizer. It grew out of speech research at MIT by Dennis Klatt, whose cascade/parallel formant-synthesis model (often called KlattTalk) generated intelligible speech by modelling the resonant filters of the human vocal tract in software and dedicated DSP hardware. The DCT01 was a standalone beige desktop unit the size of a small printer: text sent over an RS-232 serial link was converted on-board to synthesized speech and played out of a built-in speaker. It supported multiple voice "personalities" — most famously "Perfect Paul," a male voice that became internationally recognized as Stephen Hawking's voice from 1986 onward, and "Beautiful Betty," a female voice. The DECtalk family later appeared as plug-in boards for PCs and as the embedded voice in countless telephone and accessibility applications. It was, for well over a decade, the reference standard for machine speech.
+
+### Deep dive
+
+* **Not a player, a model.** The DCT01 was not an audio playback device. It ran a cascade/parallel formant synthesizer — the "Klatt synthesizer" — that modelled the frequencies and bandwidths of a small set of vocal-tract resonances plus a voicing source, so the same text could be re-voiced by changing parameters. Text was first converted to phonemes, then realized as formant contours. This is why its voice was so distinctive: it was synthesizing the vocal tract, not stitching samples.
+* **A voice with no keyboard.** The unit had no screen and no keyboard of its own; it was an output peripheral for a host computer or terminal. Text arrived over serial (RS-232), and a small front-panel control let the user choose among voice presets and adjust speaking rate — up to a configurable maximum often cited above 300 words per minute — and pitch. For accessibility users this made DECtalk a lifeline: a way to read arbitrary text aloud, browsed or typed, at whatever speed the listener chose.
+* **Hawking's voice.** In 1985 Stephen Hawking, losing his speech to ALS, received a speech-generating system built around a DECtalk-derived synthesizer. When his unit aged beyond repair, he kept the original voice rather than switch to a more natural-sounding one, so his famously mechanical voice persisted from the mid-1980s until his death in 2018. That single long relationship — one user, one synthesized voice, decades — made the DECtalk the most culturally visible speech synthesizer in history.
+* **Klatt's legacy.** Dennis H. Klatt (1938–1988) joined DEC's Speech Technology Group on sabbatical in 1979, and by 1982 had moved his work into product form. He died of cancer in 1988; the DECtalk was among his lasting legacies, and his published formant model remains a standard reference in speech science.
+
+### Team
+
+* **Dennis H. Klatt.** MIT speech scientist (1938–1988) whose cascade/parallel formant model is the foundation of DECtalk; joined DEC's Speech Technology Group in 1979.
+* **Digital Equipment Corporation.** Minicomputer maker that developed, manufactured, and marketed the DECtalk DCT01 (1984) and the DECtalk product family.
+
+### Media
+
+![DECtalk DCT01 with a cat on top for scale](../assets/wiki/dectalk-dct01-1.jpg)
+*A DECtalk DCT01, the 1984 hardware speech synthesizer, with a cat for scale. The box turned serial text into real-time formant-synthesized speech; its "Perfect Paul" voice became Stephen Hawking's. Photo CC BY 3.0 via Wikimedia Commons.*
+
+### Sources
+
+1. Wikipedia: DECtalk — https://en.wikipedia.org/wiki/DECtalk
+2. Wikipedia: Klatt synthesizer / Dennis Klatt — https://en.wikipedia.org/wiki/Klatt_synthesizer
+3. Wikipedia: Stephen Hawking (voice technology section) — https://en.wikipedia.org/wiki/Stephen_Hawking
+4. Klatt, Dennis H. (1980). "Software for a cascade/parallel formant synthesizer," J. Acoust. Soc. Am. 67(3): 971–995 — https://asa.scitation.org/doi/10.1121/1.383940
+5. Wikimedia Commons: File:DECtalk DCT01 and Tink.jpg (CC BY 3.0) — https://commons.wikimedia.org/wiki/File:DECtalk_DCT01_and_Tink.jpg
+
+## Entex Select-A-Game (1981)
+
+**By:** Entex Industries, Inc. (Compton, California)  
+**Tags:** `HCI` `Handheld` `Cartridge as Computer` `VFD Display` `Overlay` `Game Console` `Input`
+
+### Overview
+
+The Entex Select-a-Game (1981, Model #6030) is a cartridge-based handheld/tabletop game system by Entex Industries of Compton, California — the company's first cartridge-based system. Its defining architectural oddity is that the console has no processor of its own: "The system is basically a display and controller for the games with no built-in processor power. Each game cartridge contains a microprocessor programmed with the appropriate game code in it." The base unit is, in the Handheld Museum's words, "nothing more than the generic VFD display and its power circuits." The main display is a 7×16 vacuum-fluorescent dot-matrix array, made two-colour by alternating rows in the tube. A thin static overlay, shipped in each cartridge box, sits over the screen to delineate the playfield. The system runs on four C batteries or a mail-order AC adapter.
+
+### Deep dive
+
+* **The cartridge is the computer.** The Select-a-Game's defining feature is that the console is a "dumb" shell. Each cartridge is a complete self-contained computer whose only job is to drive the shared display and read the shared controls; the Space Invader 2 cartridge uses a Hitachi HD38800-A31 microprocessor. This is the inverse of the model that would win the era — the smart console reading dumb ROM carts (Atari 2600, NES) — and it is a direct VFD sibling of the Milton Bradley Microvision (1979), which used the same cartridge-as-CPU trick with a monochrome LCD. The consequence for the user is that every game swap is a hardware swap.
+* **VFD grid plus printed overlay.** The 7×16 VFD dot matrix alternates colours row by row (top row red, next white, and so on; some sources describe red and blue). Because a bare grid is meaningless, each cartridge shipped with a static overlay to draw the tennis court, football field, or pinball table, with the VFD rendering the moving elements on top — an early hybrid of dynamic pixels and printed artwork. The control pad, by contrast, got no overlay; its keys were "self-explanatory after a little trial and error."
+* **Six cartridges, one lawsuit.** Only six shipped: Baseball 4, Basketball 3, Football 4, Pac-Man 2, Pinball, and the pack-in Space Invader 2. Battleship and Turtles were listed but never released. Pac-Man 2 is the rarest — in late 1981 Coleco, holder of the handheld Pac-Man licence, sued Entex for copyright infringement, and the cartridge was pulled almost immediately as part of the settlement. The cartridges largely re-skinned Entex's existing single-game handhelds, keeping tooling costs low.
+* **A short lineage.** Entex discontinued the Select-a-Game in 1982 in favour of the technically ambitious Entex Adventure Vision, its rotating-mirror LED-scan successor, and folded in the early 1980s under competition from home computers and cheaper LCD portables. The Select-a-Game is the VFD answer to the Microvision already in the collection: both put the CPU in the cartridge and both lean on static overlays, but they use fundamentally different display technologies.
+
+### Team
+
+* **Tony Clowes.** Entex co-founder (the "T" in NTX); conceived the Select-a-Game.
+* **Ortega Orr and Ron Chesley.** Case design.
+* **Entex Tokyo.** Electronics design and programming.
+* **Entex Industries, Inc.** Manufacturer, 303 West Artesia Blvd, Compton, California. Founded 1970; folded in the early 1980s.
+
+### Media
+
+![Entex Select-A-Game console with a game cartridge](../assets/wiki/entex-select-a-game-1.jpg)
+*The Entex Select-a-Game console and a cartridge. Each cartridge is its own self-contained computer; swapping cartridges installs a different processor and a static playfield overlay. Public domain via Wikimedia Commons.*
+
+![Entex Select-A-Game base unit and controls](../assets/wiki/entex-select-a-game-2.jpg)
+*The base unit is only a two-colour 7×16 vacuum-fluorescent dot-matrix display plus controls and power. Public domain via Wikimedia Commons.*
+
+### Sources
+
+1. Wikipedia: Entex Select-A-Game — https://en.wikipedia.org/wiki/Entex_Select-A-Game
+2. Handheld Museum: Entex Select-a-Game (Model #6030; Hitachi HD38800-A31 CPU) — https://www.handheldmuseum.com/Entex/SAG.htm
+3. IT History Society: Entex Select-A-Game (1981) — https://www.ithistory.org/node/295268
+4. Wikimedia Commons: Category:Entex Select-A-Game — https://commons.wikimedia.org/wiki/Category:Entex_Select-A-Game
+
+## Flute Playing Machine (1979–1982)
+
+**By:** Martin Riches (electronics by Roland Pfrengle)  
+**Tags:** `HCI` `Input` `Music` `Drawing` `Tangible` `Robot` `Installation`
+
+### Overview
+
+The Flute Playing Machine is an electro-mechanical instrument that lets users compose music by drawing with felt-tip pens on a transparent music roll. A row of fifteen photocells reads the hand-drawn markings as the roll advances through the machine. The amplified signals operate twelve electromagnetic keys on a specially-made alto flute (range g to g′) and control an air valve from a soundproofed blower. The markings on the music roll are fully visible to the audience before they are played, creating visual anticipation of the sound. First exhibited at Künstlerhaus Bethanien, Berlin, in 1980 for the Theobald Boehm exhibition, it was shown at the Musée d'Art Moderne de la Ville de Paris in the "Écoutez par les Yeux" exhibition the same year, where visitors could draw their own music rolls and immediately hear the results. After touring internationally for five years, it was acquired by the Berlinische Galerie.
+
+### Deep dive
+
+* **Drawing as composition.** The core paradigm is direct visual-to-acoustic translation. The user draws with felt-tip pens — not writing code or notation — and the machine optically reads and performs the marks. The transparency of the scroll means the audience sees the marks before hearing them, a unique mode of visual-musical anticipation. Unlike Xenakis's UPIC (1977), which converts drawing into electronic synthesis, the Flute Playing Machine converts drawing into acoustic flute performance — mechanical transduction of human gesture into physical sound.
+* **How it reads a roll.** The machine stands 150 cm high. On the left, a diagonal slide guides the transparent roll over fifteen photocells; the lowest twelve tracks operate the flute keys, the next controls the air supply, and two upper tracks are spare (in duets they cue live performers via LEDs). Small extensions at mark boundaries ensure clean note transitions — the equivalent of what a live flutist does intuitively. On the right, a soundproofed blower feeds the flute through an air valve.
+* **A flute to Boehm's formulas.** The twelve electromagnetic keys, each normally held closed by a spring, open on command; the horizontal brass alto flute's dimensions follow Theobald Boehm's own recommendations. The control circuitry, featuring Schmitt triggers, was designed by composer Roland Pfrengle and built by Riches.
+* **Works written for it.** Tom Johnson, during a DAAD residency in Berlin (1983), created his "Reversibles" — each strip is played forward and backward, then turned over and again played forward and backward, yielding four unique melodies. Other works include Schaun Tozer's "All Change" (1982), Suguru Goto's "Zure Study" (1995), and Phillip Corner's flute duet (1983), where twenty-second strips fed in an Alberti bass while Eberhard Blum improvised a treble line.
+
+### Team
+
+* **Martin Riches.** Berlin-based British artist who built the machine, the flute, the photocell reader, and the speed controller.
+* **Roland Pfrengle.** Composer and electronics designer; designed the Schmitt-trigger control circuitry.
+* **Tom Johnson.** Composer; created "Reversibles" (1983) and other works for the machine.
+* **Eberhard Blum.** Flutist; organized the original 1980 Boehm exhibition and performed with the machine.
+
+### Media
+
+![The Flute Playing Machine](../assets/wiki/flute-playing-machine-1.jpg)
+*The Flute Playing Machine (1979–1982), 150 cm high. Right: soundproofed blower. Center: specially-made alto flute with 12 electromagnetic keys. Left: diagonal slide feeding a transparent music roll over 15 photocells. Photo: Hermann Kiesling.*
+
+![A visitor drawing a music roll in Paris, 1980](../assets/wiki/flute-playing-machine-2.jpg)
+*A visitor drawing a new music roll at "Écoutez par les Yeux," Musée d'Art Moderne de la Ville de Paris (1980). The machine plays whatever you draw. Photo: Hermann Kiesling.*
+
+![Detail of the alto flute's electromagnetic keys](../assets/wiki/flute-playing-machine-3.jpg)
+*Detail of the alto flute's 12 electromagnetic keys, arranged according to Theobald Boehm's formulas. Photo: Hermann Kiesling.*
+
+### Sources
+
+1. Martin Riches — Flute Playing Machine (artist's own site) — https://martinriches.de/fpmcmore.html
+2. Martin Riches — Home Page (portfolio, exhibition history) — https://martinriches.de/main1.html
+3. Berlinische Galerie — Collection (current institutional home) — https://berlinischegalerie.de/en/
+4. Tom Johnson — Reversibles (1983) — https://www.tomjohnson.org/
+
+## MIDI Dance Floor (1989–1990)
+
+**By:** Russell Pinkston, Jim Kerkhoff and Mark McQuilken — University of Texas at Austin, Department of Music  
+**Tags:** `HCI` `Input` `Music` `Dance` `Pressure` `Embodied` `Whole-body`
+
+### Overview
+
+The MIDI Dance Floor is a 32-foot by 16-foot professional Marley dance surface instrumented with 128 Force Sensing Resistors (FSRs) hidden beneath the floor. The FSRs are arranged in an 8×8 grid, yielding 64 two-foot-square pressure-sensitive regions. Each region transmits continuous analog pressure data — not binary on/off switches — to a custom Voltage/MIDI Interface Box built around a Motorola MC68HC11 microprocessor. The interface converts analog signals to standard MIDI messages that control music synthesis and video processing in real time. Developed at the University of Texas at Austin Department of Music, the floor was used in live performances including "Song for the Living / Dance for the Dead" at Columbia University's 1999 Music Festival, featuring dancers from the Merce Cunningham Dance Studio. The core research was published in the Journal of the Acoustical Society of America in 1990.
+
+### Deep dive
+
+* **Invisible, continuous, whole-body.** The floor surface consists of 128 individual FSRs fastened to four 4-foot by 16-foot strips placed beneath a standard Marley Dance Floor. The grid of 8 rows by 8 columns creates 64 two-foot-square pressure regions, each assigned a channel on the interface box. Because sensing is continuous analog rather than binary, the weight, speed, and pressure gradient of each movement become nuanced musical parameters — qualitatively different from step mats (NES Power Pad) and arcade switch grids (Stompin').
+* **Dual-mode performance.** In performance the floor is invisible to the audience: the dancer appears to control music and video simply by dancing. Software interprets the signals in multiple modes. At times specific movements produce individual sounds or passages, giving the dancer complete control over timing and expression; at other times movements trigger extended pre-composed sections, after which the dancer can move freely with no responsibility for controlling playback. This treats dance as both instrument and performance at once.
+* **The interface box.** Co-designed by Jim Kerkhoff and Mark McQuilken, the Voltage/MIDI Interface Box used a Motorola MC68HC11 and could be programmed to convert analog inputs to any desired MIDI messages on multiple channels. Used with an external MIDI processing system (MAX software), it let one or more dancers control music and lighting by the nature of their movements and their positions on the surface.
+* **Academic and performance context.** The system was built in the UT Austin Department of Music, with the core paper in JASA 88, S190 (1990) and a fuller paper in JASA 96(5), 3302 (1994). "Song for the Living / Dance for the Dead" was inspired by a Ming Dynasty poem by Ni Chia-Ch'ing and texts from A.S. Byatt; the music mixed pre-composed and algorithmically generated material controlled by MAX, with original choreography by Mata Sakka, video by Anita Pantin, and eight dancers from the Merce Cunningham Dance Studio.
+
+### Team
+
+* **Russell Pinkston.** Composer and lead researcher; designed the overall system and wrote the MAX performance software.
+* **Jim Kerkhoff.** Co-designer of the Voltage/MIDI Interface Box (MC68HC11 analog-to-MIDI hardware).
+* **Mark McQuilken.** Co-designer of the Voltage/MIDI Interface Box.
+* **Mata Sakka.** Original choreographer for "Song for the Living / Dance for the Dead."
+* **Merce Cunningham Dance Studio.** Eight dancers performed with the floor at Columbia University.
+
+### Media
+
+![MIDI Dance Floor diagram or performance](../assets/wiki/midi-dance-floor-1.jpg)
+*The MIDI Dance Floor, designed and built at the University of Texas at Austin Department of Music. Source: Columbia University Computer Music Center.*
+
+![MIDI Dance Floor sensor detail](../assets/wiki/midi-dance-floor-2.jpg)
+*The 32′ × 16′ floor with 128 Force Sensing Resistors hidden beneath a Marley dance surface. Source: Columbia University Computer Music Center.*
+
+### Sources
+
+1. Columbia University — "Song for the Living / Dance for the Dead" performance documentation — https://sites.music.columbia.edu/fest99/events/all_round.html
+2. Pinkston, Kerkhoff & McQuilken, "A touch sensitive dance floor/MIDI controller," J. Acoust. Soc. Am. 88, S190 (1990) — https://doi.org/10.1121/1.410820
+3. Pinkston, "A touch sensitive dance floor/MIDI controller," J. Acoust. Soc. Am. 96(5), 3302 (1994) — https://doi.org/10.1121/1.410820
 
 ---
