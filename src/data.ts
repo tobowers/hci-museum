@@ -4400,6 +4400,19 @@ const exhibitData: Exhibit[] = [
     tags: ["HCI", "Input", "Music", "Dance", "Pressure", "Embodied", "Whole-body"],
     image: img("midi-dance-floor-1.jpg"),
   },
+  {
+    id: "becca-hall-mimic-board",
+    slug: "becca-hall-mimic-board",
+    wikiTitle: "Becca Hall Mimic Board (National Grid)",
+    year: "1983–1997",
+    sortYear: 1983,
+    title: "Becca Hall Mimic Board",
+    subtitle: "A three-metre wall whose lit tiles were the live state of a national power grid — the plant's condition printed in metal and lamps",
+    blurb:
+      "The mimic board at the National Grid's regional control centre at Becca Hall, Leeds (made c.1980 in Aberdeen, in service 1983–1997) was a 3 × 3 metre, 238 kg mosaic of over 140 aluminium and plastic tiles printed as a schematic map of the 275/400 kV transmission network of the north of England and Wales. Embedded lamps showed each circuit breaker's live open/closed state, so an operator could read the working condition of the entire grid at a single glance across the wall. It was not a screen in the computing sense — there was no pixel, no cursor, no scrolling — yet it performed the core job of a graphical interface: it made an invisible, continent-scale system visible as a diagram whose parts lit up in place. Intervention happened at adjacent telemetry desks, but the wall was the model the desk referred to, a one-to-one physical correspondence between the layout of the country's circuits and the layout of the board. It is the control-room ancestor of every SCADA schematic and single-line diagram that followed, and one of the collection's purest examples of a display where the map and the machine are the same object.",
+    tags: ["HCI", "Output", "Display", "Control Room", "Embodied", "Physical"],
+    image: img("becca-hall-mimic-board.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));

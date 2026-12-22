@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and forty-nine projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -358,6 +358,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 349. [Entex Select-A-Game (1981)](#entex-select-a-game-1981)
 350. [Flute Playing Machine (1979–1982)](#flute-playing-machine-1979-1982)
 351. [MIDI Dance Floor (1989–1990)](#midi-dance-floor-1989-1990)
+352. [Becca Hall Mimic Board (National Grid) (1983–1997)](#becca-hall-mimic-board-national-grid-19831997)
     
 ---
 
@@ -15042,5 +15043,30 @@ The MIDI Dance Floor is a 32-foot by 16-foot professional Marley dance surface i
 1. Columbia University — "Song for the Living / Dance for the Dead" performance documentation — https://sites.music.columbia.edu/fest99/events/all_round.html
 2. Pinkston, Kerkhoff & McQuilken, "A touch sensitive dance floor/MIDI controller," J. Acoust. Soc. Am. 88, S190 (1990) — https://doi.org/10.1121/1.410820
 3. Pinkston, "A touch sensitive dance floor/MIDI controller," J. Acoust. Soc. Am. 96(5), 3302 (1994) — https://doi.org/10.1121/1.410820
+
+## Becca Hall Mimic Board (National Grid) (1983–1997)
+**By:** National Grid / Yorkshire Electricity Board (made c.1980 in Aberdeen)  
+**Tags:** `HCI` `Output` `Display` `Control Room` `Embodied` `Physical`
+
+### Overview
+
+A *mimic board* is a physical, wall-sized schematic of a system, with lamps that light to show what is currently switched on or off. This one hung in the regional control centre of the National Grid at Becca Hall, Leeds, and was in use from 1983 to 1997. It is roughly 3 × 3 metres and weighs 238 kg, built from more than 140 aluminium and plastic tiles screen-printed with a map of the high-voltage (275/400 kV) transmission network of the north of England and Wales. Embedded lamps indicated the live open/closed state of each circuit breaker. It is held by the Science Museum Group as object Y2011.68, a gift of James Fawcett.
+
+### Deep dive
+
+* **The map and the machine were the same object.** Before the programmable display, a control room represented a system by *drawing it to scale in metal* and dropping a lamp at every point of interest. Reading the board meant reading the grid: a glance took in the whole network, the way a driver takes in a dashboard. The correspondence was one-to-one and deliberate — the geography on the wall matched the geography of the network, so a fault on a northern interconnector lit a tile in the northern part of the board.
+* **No pixels, no cursor, still an interface.** A mimic board has none of the mechanisms we associate with an interface — no screen, no pointer, no scroll, no window. Yet it did the fundamental job a graphical user interface does: it turned an invisible, continent-scale electrical system into a spatial diagram whose state changed in place. This is the display ancestor of the single-line diagram and the SCADA schematic that every modern control room now renders on monitors.
+* **Status in place; intervention at the desk.** Operators did not usually throw breakers on the wall itself — the switching was done at the adjacent telemetry desks that this generation of control centres paired with the board. The board's job was to keep the operators' shared mental model current in real time, so that several people standing in front of it were all looking at the same live picture. It is a *shared-state* display in the most literal sense.
+* **The end of a visual language.** The board was retired in 1997 as control moved to computer-driven SCADA screens. That is the pattern for this whole class of object: the mimic panel was the last great physical UI, the point where the representation of a system was built out of the same solid materials as the system itself, before it all dissolved into pixels.
+* **Why it sits here.** The collection has many screens and many physical controllers, but almost nothing about *large-system process control* — the rooms where the era's invisible infrastructure (power, water, telemetry) was actually operated. This board is the clearest example of a display whose whole value was the at-a-glance legibility of a system too large to see, and of a style of interface — the mimic diagram — that the computer screen later inherited and abstracted.
+
+### Media
+
+![The Becca Hall mimic board, a 3 × 3 m wall of printed tiles and lamps](../assets/wiki/becca-hall-mimic-board.jpg)
+*The National Grid mimic board from the Becca Hall regional control centre, Leeds, used 1983–1997: a tile-map of the north of England and Wales' transmission network whose lamps showed each breaker's live state. Science Museum Group, object Y2011.68, CC BY-NC-SA 4.0.*
+
+### Sources
+
+1. Science Museum Group Collection, "National Grid mimic board from Becca Hall, Leeds" (object Y2011.68) — https://collection.sciencemuseumgroup.org.uk/objects/co8415462/national-grid-mimic-board-from-becca-hall-leeds
 
 ---
