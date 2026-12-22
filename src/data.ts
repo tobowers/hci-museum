@@ -4335,6 +4335,19 @@ const exhibitData: Exhibit[] = [
     tags: ["Translation", "Handheld", "Consumer", "Language", "Retrieval"],
     image: img("langenscheidt-alpha-8-1.jpg"),
   },
+  {
+    id: "aided-surgery-arm",
+    slug: "aided-surgery-arm",
+    wikiTitle: "ISG Viewing Wand Computer-Aided Surgery Arm",
+    year: "1988–1993",
+    sortYear: 1990,
+    title: "ISG Viewing Wand Computer-Aided Surgery Arm",
+    subtitle: "A surgical pointer that was a counterweighted passive robot arm: the surgeon's hand became the cursor and a patient's head became a scrolling 3D model",
+    blurb:
+      "The ISG Viewing Wand (ISG Technologies of Toronto, in neurosurgical use by 1990–1992) is the museum's operating-theatre interface, and its pointing device is not a mouse or a light pen but a passive, counterbalanced six-axis articulated arm — an electrogoniometer — pushed up beside the operating table. The surgeon grips a probe at the arm's free end and touches fiducial markers on the patient's scalp to register CT/MRI image space onto the real head; thereafter every sweep of the hand walks a cursor through reformatted axial, coronal and sagittal slices and a 3D surface model, so wherever the physical tip sits in space a crosshair sits in the images. Nothing is actuated and there is no force feedback — the arm pushes back against nothing; the only channel back to the surgeon is the picture. Enclosed in a sterile sleeve, it was the rare input device you reached into a plastic bag to move. In a 17-patient series it localized lesions to about 1.8 mm, and a 325-case review reported useful registration in 310 cases. Put plainly, it is a pointing device whose 'screen' is a human head seen through a 3D scan.",
+    tags: ["Medical", "Surgical", "Input", "Tracking", "Physical"],
+    image: img("isg-viewing-wand-patent-fig1.png"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
