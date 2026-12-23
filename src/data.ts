@@ -4413,6 +4413,19 @@ const exhibitData: Exhibit[] = [
     tags: ["HCI", "Output", "Display", "Control Room", "Embodied", "Physical"],
     image: img("becca-hall-mimic-board.jpg"),
   },
+  {
+    id: "berthold-diatronic",
+    slug: "berthold-diatronic",
+    wikiTitle: "Berthold Diatronic",
+    year: "1973–1977",
+    sortYear: 1973,
+    title: "Berthold Diatronic",
+    subtitle: "A combination input-and-exposure typesetter: the operator keys chords on multi-legend keys, mounts a glass plate of each typefont, and flashes light through it onto photo paper",
+    blurb:
+      "The Berthold Diatronic (H. Berthold AG, Berlin, developed from 1967 and in production through the 1970s; the combination input-and-exposure machine catalogued by the Science Museum is dated 1973–1977) was a phototypesetter that fused three things in one cabinet: a chorded keyboard, a small computer, and an opto-mechanical imaging engine. It was not an ordinary typewriter with a camera attached. Each key carried several legends and was pressed in combination with others — a chorded command language, not a row of single characters — to set spacing, size, kerning and tabular layouts. Above the keyboard a single-line 'marching' display showed only the line currently being composed, so the operator edited live at the head of the line and watched the last-typed characters slide past. The type itself was not digital: the machine held glass grid masters, each plate carrying up to 126 characters of a typeface (up to eight typefaces in the machine), and a rotating 'prism box' selected one character at a time by flashing light through the plate onto photographic paper or film. Operators physically swapped glass font plates to change typeface. It produced 6- to 20-point type, was the first such machine able to output ruled horizontal and vertical lines, and sold to quality advertising houses for a six-figure price (one operator reports a Diatronic S costing over $150,000 in 1979). It is the museum's clearest example of an interface whose software is a physical ritual — chording keys, mounting a glass master, and light as the act of writing.",
+    tags: ["HCI", "Input", "Typesetting", "Opto-mechanical", "Chorded Keyboard", "Printing", "Physical"],
+    image: img("berthold-diatronic-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
