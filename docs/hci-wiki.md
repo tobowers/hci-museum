@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-one projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-two projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -360,6 +360,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 351. [Flute Playing Machine (1979–1982)](#flute-playing-machine-1979-1982)
 352. [MIDI Dance Floor (1989–1990)](#midi-dance-floor-1989-1990)
 353. [Becca Hall Mimic Board (National Grid) (1983–1997)](#becca-hall-mimic-board-national-grid-19831997)
+354. [Mattel Children's Discovery System (1981)](#mattel-childrens-discovery-system-1981)
     
 ---
 
@@ -15107,5 +15108,33 @@ A *mimic board* is a physical, wall-sized schematic of a system, with lamps that
 ### Sources
 
 1. Science Museum Group Collection, "National Grid mimic board from Becca Hall, Leeds" (object Y2011.68) — https://collection.sciencemuseumgroup.org.uk/objects/co8415462/national-grid-mimic-board-from-becca-hall-leeds
+
+## Mattel Children's Discovery System (1981)
+
+**By:** Mattel Electronics (Hawthorne, California / Mattel Toys)  
+**Tags:** `Educational` `Children` `Membrane Keyboard` `Overlay` `Cartridge` `Tangible` `USA`
+
+### Overview
+
+The Children's Discovery System (also sold as the Children's Discovery System Computer) is an 8-bit electronic learning toy for children aged six to eleven, launched by Mattel in 1981 at US$125. The console is built around a flexible membrane keyboard overlaid with a textured printed "mylar" sheet, and programs load from cartridges. Its defining interaction is that each of its roughly thirteen cartridges ships with its own printed mylar overlay: the child lays the overlay across the flat membrane keyboard, and the printed geometry re-labels the hidden keys for that one program. Switching cartridges means switching the physical key-legends. The system also doubles as a four-function handheld calculator via a slide switch, and a 1983 TV-hookup accessory let it drive a television set.
+
+Industrial design (including the "friendly kid-sized keyboard") was begun in late 1979 by industrial designer Dave Bradford; engineering was led by Bill Bane, Bob Hereford, Clive Kabay, Ivar (Yvar) Raszl, Marcus Young, and Steve Gabaly of Mattel Electronics, with Robert Goldstein of Mattel Toys on packaging/design/communication and Gidget Bothell of Mattel Toys on marketing. John J. Anderson profiled the system in *Creative Computing* (February 1982). Mattel discontinued it in 1984 after selling roughly a million units.
+
+### Deep dive
+
+* **The overlay is the interface.** The console has a flat membrane keyboard and no printed key legends of its own. Instead, every cartridge carries a textured mylar overlay that the child lays across the membrane; the printed shapes on the overlay mark where each hidden key sits and what it does for that program. This is a context-sensitive keyboard achieved in paper, not silicon — the ancestor of the modern idea that "changing the program changes what the buttons mean," but realized as a laminated sheet you physically swap.
+* **A learning computer, not a game console.** Mattel framed it as a "learning computer" for ages six to eleven, sold at a mass-market toy-store price. Eight titles launched in 1981 with plans for dozens more in 1982 (the system ultimately saw about thirteen titles plus a calculator mode). It was the educational counterpart to Mattel's contemporaneous Intellivision, aimed at a younger child and emphasizing arithmetic, language, and quizzes on a membrane surface sized for small hands.
+* **Calculator mode and decline.** A feature let the system double as a four-function handheld calculator, converted by a slide switch that frequently malfunctioned in the field. The 1983 TV-hookup accessory allowed output on a television. Mattel discontinued the line in 1984 as the toy-computer market shifted; the system is now remembered alongside Texas Instruments' and VTech's learning computers of the era — and specifically for solving input relabeling with a sheet of printed plastic rather than with a screen.
+
+### Media
+
+![The Mattel Children's Discovery System console, circa 1981](../assets/wiki/childrens-discovery-system.jpg)
+*Mattel Children's Discovery System (1981). Photo by Morack91, CC BY-SA 4.0, via Wikimedia Commons.*
+
+### Sources
+
+1. Wikipedia — Children's Discovery System — https://en.wikipedia.org/wiki/Children%27s_Discovery_System
+2. Wikimedia Commons — File:Childrens Discovery System - Image - 1981.jpg (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Childrens_Discovery_System_-_Image_-_1981.jpg
+3. John J. Anderson, "Mattel: A Wunderkind's Wonderland," *Creative Computing*, Vol. 8 No. 2, Feb 1982
 
 ---

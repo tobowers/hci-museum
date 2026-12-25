@@ -1,0 +1,68 @@
+{
+  "slug": "telxon-ptc710",
+  "title": "Telxon PTC-710 Handheld Data Terminal",
+  "year": 1990,
+  "subtitle": "A 16-bit hand-held route/field data-capture terminal with a clip-on 42-column microprinter — the ticket-selling brick railway conductors carried",
+  "why_scout_cares": "Before the word 'wearable' existed, blue-collar workers hauled these battery bricks around: wand or scanner data capture, a numeric keypad, a two-line display, a bolted-on thermal printer and a dock/cradle upload at shift's end. The Telxon PTC-710 is an unusually photogenic survivor (used as a Czech Railways hand-held ticket machine) that makes visible the embodied 'capture, print, dock' ritual of 1980s–90s route delivery and field service.",
+  "search_terms": [
+    "Telxon PTC-710",
+    "Telxon PTC-700 series handheld terminal",
+    "Telxon MP 830-42 microprinter",
+    "handheld data collection terminal 1990",
+    "route accounting handheld",
+    "portable ticket machine Czech Railways",
+    "barcode data capture terminal",
+    "warehouse handheld terminal"
+  ],
+  "research": {
+    "title": "Telxon PTC-710 Handheld Data Terminal",
+    "year": 1990,
+    "by": "Telxon Corporation (Akron, Ohio)",
+    "tags": [
+      "handheld computer",
+      "data collection terminal",
+      "barcode",
+      "route delivery",
+      "field service",
+      "warehouse",
+      "mobile printer",
+      "docking cradle"
+    ],
+    "overview": "The Telxon PTC-710 was a 16-bit battery-powered hand-held data-collection computer from Telxon's PTC-700 series, produced by Telxon Corporation from the late 1980s into the early 1990s. Intended for route accounting, warehouse picking, field service and mobile ticketing, it paired a rugged pistol/lunchbox-shaped body and alphanumeric keypad with a small LCD, wand or scanner input, and — in the pictured MP 830-42 configuration — a clip-on 42-column thermal microprinter. The example photographed on Wikimedia Commons was used as a portable ticket machine by Czech Railways (České dráhy) in the 1990s, a concrete survival of the industrial hand-held-computer genre that predated consumer PDAs.",
+    "deepDive": [
+      {
+        "heading": "What the worker did",
+        "text": "A driver, picker or conductor stood at a customer, shelf or passenger and keyed quantities on the numeric/alphanumeric keypad while registering barcodes with a hand-held wand or integrated scanner; the tiny LCD confirmed each line. The transaction was stored on-board, printed on the clip-on MP 830-42 microprinter (so a receipt or ticket could be handed over on the spot), and reconciled later by seating the terminal in a cradle/dock that charged the battery and pushed the day's data back to the host system."
+      },
+      {
+        "heading": "Why the physical form is strange",
+        "text": "This is a computer shaped for a gloved hand and a belt hook rather than a desk: a chunky palm-sized housing, a dedicated keypad, a two-line display, a battery pack doubling as a grip, and a bolt-on printer that turns the device into a small mobile cash register. The capture-print-dock loop makes data entry a bodily, place-bound ritual — you dock the device only at the end of the route, not continuously."
+      },
+      {
+        "heading": "Dating and identity",
+        "text": "The Wikimedia Commons record (Michal Maňas, photographed 2009) identifies the object explicitly as a 'Telxon 16-bit mobile computer PTC-710 with microprinter 42-column version', manufactured by Telxon from the early 1990s and used as a Czech Railways portable ticket machine. Telxon's PTC-700 series was on the market by roughly 1989–1990, placing the artifact within the 1976–1992 window."
+      }
+    ],
+    "media": [
+      {
+        "src": "images/telxon-ptc710-1.jpg",
+        "alt": "Telxon PTC-710 handheld data terminal with a clip-on 42-column microprinter",
+        "caption": "Telxon PTC-710 16-bit mobile computer with MP 830-42 42-column microprinter, used as a Czech Railways portable ticket machine.",
+        "attribution": "Photo by Michal Maňas, 2009, CC BY 4.0, via Wikimedia Commons"
+      }
+    ],
+    "sources": [
+      {
+        "text": "Wikimedia Commons — File:Telxon PTC-710 with MP 830-42.jpg (CC BY 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Telxon_PTC-710_with_MP_830-42.jpg"
+      },
+      {
+        "text": "Cybarcode — Norand/Telxon data collection terminal references (handheld terminal form factors)",
+        "url": "https://cybarcode.com/norand/data_collection_terminals"
+      }
+    ]
+  },
+  "savedImages": [
+    "images/telxon-ptc710-1.jpg"
+  ]
+}
