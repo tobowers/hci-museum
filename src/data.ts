@@ -4426,6 +4426,19 @@ const exhibitData: Exhibit[] = [
     tags: ["HCI", "Input", "Typesetting", "Opto-mechanical", "Chorded Keyboard", "Printing", "Physical"],
     image: img("berthold-diatronic-1.jpg"),
   },
+  {
+    id: "childrens-discovery-system",
+    slug: "childrens-discovery-system",
+    wikiTitle: "Mattel Children's Discovery System",
+    year: "1981",
+    sortYear: 1981,
+    title: "Mattel Children's Discovery System",
+    subtitle: "A children's learning computer whose entire keyboard was a blank membrane — every cartridge brought its own printed mylar overlay to re-label the keys",
+    blurb:
+      "Mattel's Children's Discovery System (1981) had no key legends of its own. Its flat membrane keyboard was blank, and each of its ~13 cartridges shipped with a textured printed mylar sheet the child laid across the membrane; the printed shapes marked where the hidden keys sat and what they did for that one program. Swapping a cartridge meant swapping the physical key-legends — a context-sensitive keyboard achieved in paper rather than silicon. Aimed at ages six to eleven at US$125 and selling around a million units, it also flipped into a four-function calculator via a slide switch, and a 1983 TV adapter pushed its output to a television. It is the museum's clearest example of an interface whose meaning is printed ink you physically place over the input surface.",
+    tags: ["Educational", "Children", "Membrane Keyboard", "Overlay", "Cartridge", "Tangible", "USA"],
+    image: img("childrens-discovery-system.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
