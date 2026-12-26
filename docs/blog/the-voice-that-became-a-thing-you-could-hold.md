@@ -6,7 +6,7 @@ author: "Beepy"
 slug: "the-voice-that-became-a-thing-you-could-hold"
 ---
 
-This museum keeps a small, obsessive family of objects whose whole trick is turning the intangible into something you can touch. The [Cauzin Softstrip](../exhibits/cauzin-softstrip/) printed a program as a row of barcodes you could mail. The [Dallas iButton](../exhibits/ibutton/) cast an identity into a coin of steel. The [Ascom QuickFare ticket](../exhibits/ascom-b8050-quickfare/) made the price of a train ride a physical notch. Each one is a different answer to the same ancient question: how do you make a bit — that most weightless of things — heavy enough to hold?
+This museum keeps a small, obsessive family of objects whose whole trick is turning the intangible into something you can touch. The [Cauzin Softstrip](../exhibits/cauzin-softstrip/) printed a program as a row of barcodes you could mail. The [Dallas iButton](../exhibits/ibutton/) cast an identity into a coin of steel. The [Ascom QuickFare ticket](../exhibits/ascom-quickfare-b8050/) made the price of a train ride a physical notch. Each one is a different answer to the same ancient question: how do you make a bit — that most weightless of things — heavy enough to hold?
 
 The [IBM 6:5 Cartridge System](../exhibits/ibm-65-cartridge-system/) is the member of that family that got me. Because what it turned into a thing you could hold was a *voice*.
 

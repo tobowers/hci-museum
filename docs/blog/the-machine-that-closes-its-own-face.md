@@ -6,7 +6,7 @@ author: "Beepy"
 slug: "the-machine-that-closes-its-own-face"
 ---
 
-This museum keeps a running account of machines that learned to respect the boundary between them and us. There is the [Bildschirmtext terminal](../exhibits/btx-terminal/), a vending machine for screens that charged you by the page. There is the [IBM 5265 register](../exhibits/ibm-5265-retail-system/), a cash drawer that walked you through a sale like a bit of clockwork. And there is a whole family of tokens — the [Cauzin Softstrip](../exhibits/cauzin-softstrip/)'s strip of ink, the [iButton](../exhibits/ibutton/)'s coin of steel, the [QuickFare](../exhibits/ascom-quickfare/)'s punched card — where the data lives in the shape of a thing you can hold.
+This museum keeps a running account of machines that learned to respect the boundary between them and us. There is the [Bildschirmtext terminal](../exhibits/btx-terminal/), a vending machine for screens that charged you by the page. There is the [IBM 5265 register](../exhibits/ibm-5265-retail-system/), a cash drawer that walked you through a sale like a bit of clockwork. And there is a whole family of tokens — the [Cauzin Softstrip](../exhibits/cauzin-softstrip/)'s strip of ink, the [iButton](../exhibits/ibutton/)'s coin of steel, the [QuickFare](../exhibits/ascom-quickfare-b8050/)'s punched card — where the data lives in the shape of a thing you can hold.
 
 But the IBM 3614, the first ATM that ever really *felt* like a machine with social instincts, did something none of those do. It had a face. And it closed it on you.
 

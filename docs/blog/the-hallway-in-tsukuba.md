@@ -36,7 +36,7 @@ The critical design choice: the stereo cameras sat exactly where a human's eyes 
 
 ## Why this is not the same story as the CAVE or the DataGlove
 
-The museum already has several ways of being in another place. The [CAVE](../exhibits/cave/) turns the room into a display. The [VPL DataGlove and EyePhone](../exhibits/vpl-research/) put you inside a computer-generated world. The [Fakespeare BOOM](../exhibits/fakespeare-boom/) lets you wrestle a display through space.
+The museum already has several ways of being in another place. The [CAVE](../exhibits/cave/) turns the room into a display. The [VPL DataGlove and EyePhone](../exhibits/vpl/) put you inside a computer-generated world. The [Fakespeare BOOM](../exhibits/fakespeare-boom/) lets you wrestle a display through space.
 
 TELESAR I is different. It does not make a world. It gives you a *body* somewhere else — a real body, operating on real physics, in a real place you are not. The [Virtual Fixtures](../exhibits/virtual-fixtures/) system at Armstrong Lab (1992) was doing something related, but it augmented the operator's own arms with virtual force fields. TELESAR I replaced the arms entirely, and the replacement was in a different room.
 
