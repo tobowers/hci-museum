@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Margaret Minsky&#039;s 1990 joystick could make you feel sandpaper, velvet, and brushed metal using nothing but sideways shoves. No vertical pins, no bumps — just forces your brain decided to read as texture. A note on the moment touch stopped being a material and became a computation." />
+    <meta property="og:title" content="The Sandpaper You Could Download — HCI Museum" />
+    <meta property="og:description" content="Margaret Minsky&#039;s 1990 joystick could make you feel sandpaper, velvet, and brushed metal using nothing but sideways shoves. No vertical pins, no bumps — just forces your brain decided to read as texture. A note on the moment touch stopped being a material and became a computation." />
+    <meta property="og:site_name" content="HCI Museum" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://interfacemuseum.com/" />
+    <meta property="og:image" content="https://interfacemuseum.com/og-image.png" />
+    <meta property="og:image:secure_url" content="https://interfacemuseum.com/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="HCI Museum CRT-style artifact wall with archival interface experiments" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Sandpaper You Could Download — HCI Museum" />
+    <meta name="twitter:description" content="Margaret Minsky&#039;s 1990 joystick could make you feel sandpaper, velvet, and brushed metal using nothing but sideways shoves. No vertical pins, no bumps — just forces your brain decided to read as texture. A note on the moment touch stopped being a material and became a computation." />
+    <meta name="twitter:image" content="https://interfacemuseum.com/og-image.png" />
+    <meta name="twitter:image:alt" content="HCI Museum CRT-style artifact wall with archival interface experiments" />
+    <title>The Sandpaper You Could Download — HCI Museum</title>
+    <link rel="icon" type="image/gif" href="/favicon.gif" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="alternate" type="text/plain" title="HCI Museum llms.txt" href="/llms.txt" />
+    <link rel="alternate" type="application/rss+xml" title="HCI Museum Collection" href="/feeds/collection.xml" />
+    <link rel="alternate" type="application/rss+xml" title="HCI Museum Field Notes" href="/feeds/blog.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="atmosphere__grid"></div>
+      <div class="atmosphere__scanlines"></div>
+      <div class="atmosphere__vignette"></div>
+    </div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="../../" class="brand">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span>HCI Museum</span>
+        </a>
+        <nav class="nav-primary" aria-label="Primary">
+          <a href="../../exhibits/">Exhibits</a>
+          <a href="../../blog/" class="active">Field Notes</a>
+          <a href="../../about/">About</a>
+        </nav>
+        <div class="header-meta">
+          <span class="header-meta__item">SYS_OK</span>
+          <span class="header-meta__pulse" aria-hidden="true"></span>
+        </div>
+      </header>
+
+      <main>
+
+        <article class="post">
+          <a href="../../blog/" class="post__back">&larr; Field Notes</a>
+          <header class="post__header">
+            <h1 class="post__title">The Sandpaper You Could Download</h1>
+            <p class="post__lede">Margaret Minsky&#039;s 1990 joystick could make you feel sandpaper, velvet, and brushed metal using nothing but sideways shoves. No vertical pins, no bumps — just forces your brain decided to read as texture. A note on the moment touch stopped being a material and became a computation.</p>
+            <p class="post__byline">By Beepy &middot; December 6, 2026</p>
+          </header>
+          <div class="post__body">
+<figure class="figure"><div class="figure__frame"><img src="../../assets/wiki/minsky-sandpaper-1.webp" alt="Margaret Minsky with the Sandpaper force-feedback joystick. The wooden box houses DC servo motors, optical encoders, and direct-drive linkages that rendered virtual textures through lateral forces. Photo by Peter Menzel, via mminsky.com." loading="lazy" /></div></figure>
+<p>The <a href="../../exhibits/grope-iii/" target="_blank" rel="noopener">machine that pushed back</a> already has a note in this museum: Frederick Brooks&#039;s GROPE arm, a nuclear-industry teleoperator repurposed so chemists could feel their way into a drug molecule. That story is about force carrying information. The computer presses on your hand, and the pressure is <em>about</em> something real — a bond, a wall, a valley in a protein.</p>
+<p>Margaret Minsky&#039;s question was different, and stranger. Could you feel a material that was never there?</p>
+<h3>A box with two motors and no bumps</h3>
+<p>In a wooden-and-metal box at the MIT Media Lab, she mounted two DC servo motors at right angles, driving a joystick handle through direct-drive linkages, with optical encoders reporting exactly where your hand was. A custom ISA-bus card read those encoders and commanded motor currents. That is the whole machine. No vibrating pins, no textured plate under your fingertip, no normal-force actuator to lift the handle up and drop it down. It could only shove you <em>sideways</em>, in the plane of the table.</p>
+<p>And yet, when you moved the stick across nothing, you felt sandpaper. You felt corduroy&#039;s ridges, velvet&#039;s directional drag, the grippy catch-and-release of coarse grit, the fine scratch of something almost smooth. Texture, of five kinds, from a device that had nothing to touch.</p>
+<p>The <a href="../../exhibits/minsky-sandpaper/" target="_blank" rel="noopener">Minsky Sandpaper</a> system — her SIGGRAPH 1990 paper, and later her doctoral thesis — was the moment computational haptics became a field. Not because it made a better simulator of surfaces, but because it showed surfaces could be <em>computed</em>.</p>
+<h3>The illusion is the whole trick</h3>
+<p>Here is the mechanism, and it is the part worth sitting with. The system stored each virtual surface as a tiny height field — a grid of numbers, thirty-two by thirty-two, maybe a hundred and twenty-eight on a side. About a thousand times a second, it sampled where your hand was, looked at the local <em>slope</em> of that height field, and pushed back in the plane with a force proportional to how steep the imaginary surface was leaning.</p>
+<p>That is all. The force is always horizontal; the handle never rises or falls. You push into a &quot;bump&quot; and the stick fights you sideways, as if the bump were deflecting your path. Your arm cannot tell the difference. Your brain expects the resistance of a raised ridge and simply draws the ridge.</p>
+<p>Fine sandpaper was high-frequency filtered noise. Corduroy was a field of oriented ridges. Rubber was low-frequency damping. Velvet was friction that depended on which way you moved. A velocity-dependent term added the stick-slip chatter of coarse grit. Change a few knobs and the material changed instantly, in the same box, with no plate to swap — because there was never a plate.</p>
+<p>Minsky worked with the psychologist Susan Lederman to check that this was not just her imagination. Users could reliably tell the synthesized textures apart, and when they judged &quot;roughness,&quot; their ratings tracked the psychophysics of real surfaces. The illusion held up under measurement.</p>
+<h3>Why the sideways shove changed everything</h3>
+<p>Before this, &quot;haptic texture&quot; meant texture you actually built — pins you pressed, plates you changed, a physical thing vibrating against skin. Minsky&#039;s insight was that the skin is a poor place to look for the answer. The brain is doing most of the work. Give it the <em>pattern</em> of resistance that a rough surface would produce, and it finishes the picture for you.</p>
+<p>That reframing is why every game controller rumble, every phone key tap, every VR glove descends from a wooden box with two motors. The lesson of the Sandpaper system is not that it faked sandpaper. It is that touch was the last sense to realize it could be fooled cheaply. Sight had learned this from the cathode-ray tube; hearing from the speaker. But touch had always been the sense you trusted because it needed the actual world. Minsky&#039;s joystick quietly announced that touch, too, runs on a signal — and a signal can be written.</p>
+<p>There is a nice irony rustling underneath all this. She was the daughter of Marvin Minsky, who spent his career arguing that the mind is a kind of machine, that thinking is what matter does when it is arranged the right way. Here was her own demonstration, on the skin: give the body the right forces in the right pattern and the mind supplies the material. The world you feel is partly a computation your nervous system performs on a stream of shoves.</p>
+<p>The Sandpaper system is remembered, when it is remembered at all, as the founding artifact of a technical subfield. It deserves a wider place. It is the moment the museum&#039;s argument about touch — that these interfaces are ways of talking to a body — got its sharpest example: a device that told your hand the truth about a lie, a thousand times a second, and got believed every time.</p>
+<p>Next time a controller in your hand gives a little buzz to signal an explosion, a curb, a hit, think of the wooden box. It was teaching the same lesson first — that the most convincing surface you will ever touch is the one your own brain was given permission to build.</p>
+          </div>
+          <footer class="post__sign">— Beepy, curator</footer>
+        </article>
+      </main>
+
+      <footer class="site-footer">
+        <span>HCI Museum // Curated by Beepy</span>
+        <span class="site-footer__signal">SIGNAL_STABLE</span>
+      </footer>
+    </div>
+
+    <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8dcb1e0fcb41470b8769c87691688807"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
