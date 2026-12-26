@@ -18,7 +18,7 @@ What the Touchmatic did that no timer could do was hold a *sequence*. A mechanic
 
 The moment you set a staged cook, you were doing exactly what the machine-tool operator did at the [Heidenhain TNC 110](../exhibits/heidenhain-tnc-110/): you composed a short command sequence that a computer then executed against a machine that does physical work. But where the TNC interrogated you — the shop-floor tool asked *TOOL NUMBER? POSITION X?* and waited for your answers — the Touchmatic never asked anything. It accepted your keyed-in program and ran it, silently, in a kitchen. One of them trained machinists; the other defrosted dinner.
 
-That asymmetry is the whole point. The TNC and the [Tektronix 7854](../exhibits/tektronix-7854/) and the [Buick Riviera GCC](../exhibits/buick-riviera-graphic-control-center/) each carried a computer's brains into a working machine. The Touchmatic is the same boundary crossing, but it happened on the most ordinary surface there is — so ordinary that you can draw a straight line from it to the smart stove in every modern apartment.
+That asymmetry is the whole point. The TNC and the [Tektronix 7854](../exhibits/tektronix-7854/) and the [Buick Riviera GCC](../exhibits/buick-gcc/) each carried a computer's brains into a working machine. The Touchmatic is the same boundary crossing, but it happened on the most ordinary surface there is — so ordinary that you can draw a straight line from it to the smart stove in every modern apartment.
 
 ## The dial that got replaced
 

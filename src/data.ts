@@ -4452,6 +4452,19 @@ const exhibitData: Exhibit[] = [
     tags: ["Kiosk", "Public", "Retail", "Magnetic Stripe", "Stored Value", "Transport", "Japan"],
     image: img("omron-card-ticket-machine-fig1.png"),
   },
+  {
+    id: "lightwriter",
+    slug: "lightwriter",
+    wikiTitle: "Toby Churchill Lightwriter SL1",
+    year: "c. 1985",
+    sortYear: 1985,
+    title: "Toby Churchill Lightwriter SL1",
+    subtitle: "A speech prosthesis with two screens — one for the person typing, one facing the listener — so a conversation can be read while it is being written",
+    blurb:
+      "The Toby Churchill Lightwriter is a portable augmentative and alternative communication device built around a shared screen. Its SL1 (c. 1985) pairs two back-to-back LCDs — one facing the user, one facing the conversation partner — so the listener reads each word appear as it is typed, then hears the message spoken by a built-in synthesizer, with no swiveling of the device or reading aloud. Invented by engineer Toby Churchill, who lost his own speech to encephalitis in 1968 at twenty-one and disliked the POSSUM row/column scanner on offer, the line has been made continuously since 1973 and remains in production as the Abilia Lightwriter today. It is the museum's first artifact designed explicitly for two people to share a screen at once — face-to-face conversation as a co-present interface rather than a one-sided voice substitution.",
+    tags: ["AAC", "Accessibility", "Speech Synthesis", "Dual Display", "Portable", "Medical/Clinical", "UK"],
+    image: img("lightwriter-sl35.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));

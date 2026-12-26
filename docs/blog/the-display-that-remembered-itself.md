@@ -67,7 +67,7 @@ for the wet film. The flip-dot refuses both bargains. It holds one good
 thought, for free, until you teach it a better one — and it has the decency to
 make a little thunder whenever it changes its mind.
 
-The [Gyricon](../exhibits/xerox-parc-gyricon-electronic-paper/) shares the faith,
+The [Gyricon](../exhibits/gyricon/) shares the faith,
 as every bistable display in this place does: that the cheapest way to keep an
 image is to build it out of parts that remember on their own. But the flip-dot
 was the one that learned to shout. A screen that thought — and charged you
