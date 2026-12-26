@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-two projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-three projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -10796,6 +10796,36 @@ This makes it an odd and satisfying counterpoint in the museum's physical-token-
 1. Wikipedia — Ascom B8050 Quickfare — https://en.wikipedia.org/wiki/Ascom_B8050_Quickfare
 2. Wikimedia Commons — File:AHT Quickfare machine.jpg (public domain) — https://commons.wikimedia.org/wiki/File:AHT_Quickfare_machine.jpg
 3. Wikimedia Commons — File:Ascom B8050 Quickfare Machine at Wareham Station (2006).jpg (CC0) — https://commons.wikimedia.org/wiki/File:Ascom_B8050_Quickfare_Machine_at_Wareham_Station_(2006).jpg
+
+---
+
+## Omron Stored-Value Card Ticket Machine (1973–1976)
+
+**By:** Omron Tateisi Electronics Co. (inventors Akira Oka, Noriaki Minami, and colleagues; US Patent 3,958,103, filed 1973, granted 1976)
+**Tags:** `Kiosk` `Public` `Retail` `Magnetic Stripe` `Stored Value` `Transport` `Japan`
+
+### Overview
+
+The Omron card-actuated automatic ticket vending machine is an early stored-value farecard system, patented by Omron Tateisi Electronics in the early 1970s and granted as US Patent 3,958,103 on 18 May 1976. Its purpose was to let a rail passenger pay for a paper ticket using a reusable, value-bearing magnetic card instead of coins — and it was engineered specifically to keep the ticket it produced compatible with the ordinary automatic ticket gates that already read magnetically-recorded tickets.
+
+The interaction is a single, complete magnetic round-trip. The rider inserts a stored-value card into the machine's card inlet. The machine draws the card in on rollers, reads the monetary value recorded on its magnetic stripe, and displays that balance. A push-button fare board lights up only the buttons for tickets the card can currently afford. The rider presses a fare; the machine issues the ticket (magnetically and visibly encoded), subtracts the fare from the card's balance, rewrites the new, lower balance onto the card's magnetic stripe, prints the new value in visible figures on the card as well, and returns both ticket and card to the tray. What goes back into the rider's pocket is the same card, now holding a different number than it held on the way in.
+
+### Deep dive
+
+* **A rewritable value token.** The decisive HCI idea is that the card is *mutable account*, not a ticket. Value is read, spent, and written back in one gesture, and the same card is meant to be topped up and reused for years. This makes it the direct conceptual ancestor of every transit stored-value and contactless farecard. It is the museum's cleanest counterpoint to its *consumed* physical-value devices: the Optel optical phonecard destroys its balance mark by mark as you talk, and the Ascom QuickFare folds fare into the geometry of a freshly punched, single-use slip. The Omron card is the opposite instinct — value that is designed to be *added back*, carried, and held.
+* **Spendable balance as a UI constraint.** Because the machine reads the card before it prices anything, it can gate the interface on the balance: only affordable fare buttons light. This is an early example of the device's stored state shaping which controls are even offered — a small, concrete instance of state-driven input affordance nearly two decades before graphical interfaces made such things routine.
+* **Built to fit the existing world.** The patent is explicit that the machine was designed so its output ticket would work in *conventional* automatic gates that read ordinary and commutation tickets, avoiding a separate gate just for card users. That constraint — a new input medium that must interoperate invisibly with an installed base of readers — is itself a recognisably modern systems problem, solved here with magnetic recording chosen precisely because the gates already understood it.
+
+### Media
+
+![Omron card-actuated ticket vending machine, US Patent 3,958,103, FIG. 1](../assets/wiki/omron-card-ticket-machine-fig1.png)
+*FIG. 1 of US Patent 3,958,103 (Omron Tateisi Electronics, granted 1976): the schematic system perspective view showing the card-actuated vending machine (30) alongside the card issuer (40), the coin machine (50), and the automatic ticket gates (10, 70). US patent drawings are in the public domain.*
+
+### Sources
+
+1. Google Patents — US3958103A, "Automatic ticket vending system" — https://patents.google.com/patent/US3958103A/en
+2. Justia Patents — US3958103 — https://patents.justia.com/patent/3958103
+3. Wikipedia — Stored-value card / automated fare collection — https://en.wikipedia.org/wiki/Stored-value_card
 
 ---
 

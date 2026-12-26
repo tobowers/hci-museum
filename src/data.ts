@@ -4439,6 +4439,19 @@ const exhibitData: Exhibit[] = [
     tags: ["Educational", "Children", "Membrane Keyboard", "Overlay", "Cartridge", "Tangible", "USA"],
     image: img("childrens-discovery-system.jpg"),
   },
+  {
+    id: "omron-card-ticket-machine",
+    slug: "omron-card-ticket-machine",
+    wikiTitle: "Omron Stored-Value Card Ticket Machine",
+    year: "1973–1976",
+    sortYear: 1973,
+    title: "Omron Stored-Value Card Ticket Machine",
+    subtitle: "A railway ticket machine that reads a fare card's magnetic balance, sells a ticket within it, and writes the reduced balance back onto the same card before handing it back",
+    blurb:
+      "The Omron card-actuated automatic ticket vending machine (Omron Tateisi Electronics; filed 1973, US Patent 3,958,103 granted 1976) is an early stored-value farecard system whose whole interaction is a single magnetic round-trip: the rider inserts a value card, the machine reads its recorded balance, lights only the fare buttons it can afford, sells the chosen ticket, then reprograms the card with the subtracted balance and returns it — the card leaves the machine holding a different number than it held when it went in. It is the museum's cleanest example of a *rewritable* value token, and the direct ancestor of every transit stored-value and contactless card. Where the Optel optical phonecard burns its balance away in public and the Ascom QuickFare folds fare into the geometry of a punched slip, the Omron card's value is meant to be added to, carried, and spent again and again — money you can hold, mutate, and keep.",
+    tags: ["Kiosk", "Public", "Retail", "Magnetic Stripe", "Stored Value", "Transport", "Japan"],
+    image: img("omron-card-ticket-machine-fig1.png"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
