@@ -4465,6 +4465,19 @@ const exhibitData: Exhibit[] = [
     tags: ["AAC", "Accessibility", "Speech Synthesis", "Dual Display", "Portable", "Medical/Clinical", "UK"],
     image: img("lightwriter-sl35.jpg"),
   },
+  {
+    id: "telxon-ptc710",
+    slug: "telxon-ptc710",
+    wikiTitle: "Telxon PTC-710 Handheld Data Terminal",
+    year: "1990",
+    sortYear: 1990,
+    title: "Telxon PTC-710 Handheld Data Terminal",
+    subtitle: "A gloved-hand brick that captured barcodes on the route, printed a receipt from a clip-on microprinter, and only reconciled with the host when you docked it at shift's end",
+    blurb:
+      "The Telxon PTC-710 (Telxon Corporation, Akron, Ohio; the PTC-700 series was on the market around 1989–1990) is the blue-collar handheld computer — a rugged 16-bit, battery-powered terminal for route drivers, warehouse pickers, field-service crews and conductors. A driver, picker or ticket inspector keyed quantities and swept barcodes with a wand or integrated scanner while a two-line LCD confirmed each line; a bolt-on MP 830-42 thermal unit printed a 42-column receipt or ticket on the spot; and the device reconciled with the host only when it was seated in a charging cradle at the end of the route. The pictured unit, a 16-bit PTC-710, was used by Czech Railways as a portable ticket machine in the 1990s — a concrete survivor of the capture, print, dock ritual that preceded consumer PDAs.",
+    tags: ["HCI", "Input", "Output", "Handheld", "Barcode", "Data Capture", "Docking", "Portable"],
+    image: img("telxon-ptc710-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));

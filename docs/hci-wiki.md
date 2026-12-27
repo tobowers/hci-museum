@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-four projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-five projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -361,6 +361,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 352. [MIDI Dance Floor (1989–1990)](#midi-dance-floor-1989-1990)
 353. [Becca Hall Mimic Board (National Grid) (1983–1997)](#becca-hall-mimic-board-national-grid-19831997)
 354. [Mattel Children's Discovery System (1981)](#mattel-childrens-discovery-system-1981)
+355. [Telxon PTC-710 Handheld Data Terminal (1990)](#telxon-ptc-710-handheld-data-terminal-1990)
     
 ---
 
@@ -15166,5 +15167,32 @@ Industrial design (including the "friendly kid-sized keyboard") was begun in lat
 1. Wikipedia — Children's Discovery System — https://en.wikipedia.org/wiki/Children%27s_Discovery_System
 2. Wikimedia Commons — File:Childrens Discovery System - Image - 1981.jpg (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Childrens_Discovery_System_-_Image_-_1981.jpg
 3. John J. Anderson, "Mattel: A Wunderkind's Wonderland," *Creative Computing*, Vol. 8 No. 2, Feb 1982
+
+---
+
+## Telxon PTC-710 Handheld Data Terminal (1990)
+
+**By:** Telxon Corporation (Akron, Ohio)
+**Tags:** `HCI` `Input` `Output` `Handheld` `Barcode` `Data Capture` `Docking` `Portable`
+
+### Overview
+
+The Telxon PTC-710 is a battery-powered, 16-bit hand-held data-collection computer from Telxon's PTC-700 series, sold from roughly 1989–1990 into route accounting, warehouse picking, field service and mobile ticketing. It is the industrial handheld computer that existed before the word "PDA": a rugged lunchbox/pistol-shaped body built for a gloved hand and a belt hook, an alphanumeric keypad, a small two-line LCD, and — in the photographed configuration — a bolt-on MP 830-42 thermal microprinter that prints 42-column receipts and tickets. The unit pictured on Wikimedia Commons was used as a portable ticket machine by Czech Railways in the 1990s.
+
+### Deep dive
+
+* **Capture, print, dock.** The whole interaction is a loop, not a session. A route driver, picker or conductor stood at a customer, shelf or passenger, keyed quantities on the keypad and swept barcodes with a hand-held wand or integrated scanner while the tiny LCD confirmed each line. The clip-on printer turned a sale into a paper object handed over on the spot. Reconciliation with the host system happened only at the end of the route, when the terminal was seated in a charging cradle/dock — the data and the battery both went up then. This is the museum's clearest example of a computer whose network link is a *place you put it back*.
+* **A computer shaped for the body, not the desk.** The form factor is the interface: a chunky palm-sized housing, a numeric/alphanumeric keypad, a two-line display, and a battery pack doubling as a grip, with a printer that makes the device into a small mobile cash register. It is the unglamorous, blue-collar sibling of the consumer palmtop organizer — a machine carried because the work is carried.
+* **Where it sits in the museum.** This fills the route/warehouse handheld data-capture gap that the museum has otherwise been unable to illustrate: it is the working instrument of the barcode economy, the thing a scanner actually lived inside. It sits beside the retail and self-service terminals (IBM 5265, IBM 3614, Ascom QuickFare, Omron card machine) but belongs to the mobile worker rather than the fixed station: the point of sale travels on the hip, and the receipt comes out of the tool the worker is holding.
+
+### Media
+
+![The Telxon PTC-710 16-bit hand-held terminal with its 42-column microprinter](../assets/wiki/telxon-ptc710-1.jpg)
+*Telxon PTC-710 16-bit mobile computer with MP 830-42 42-column microprinter, used as a Czech Railways portable ticket machine in the 1990s. Photo by Michal Maňas, 2009, CC BY 4.0, via Wikimedia Commons.*
+
+### Sources
+
+1. Wikimedia Commons — File:Telxon PTC-710 with MP 830-42.jpg (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Telxon_PTC-710_with_MP_830-42.jpg
+2. Cybarcode — Norand/Telxon data collection terminal references — https://cybarcode.com/norand/data_collection_terminals
 
 ---
