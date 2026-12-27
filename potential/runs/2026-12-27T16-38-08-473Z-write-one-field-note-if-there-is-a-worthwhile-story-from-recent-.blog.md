@@ -1,0 +1,13 @@
+# Blog Agent Trace
+
+Topic: write one Field Note if there is a worthwhile story from recent collection activity
+
+- **State re-check:** `src/data.ts` now has **354** exhibits (12-26 blog run recorded 353). git is a single squashed commit (#574), so `git log -- src/data.ts` cannot show the +1; the 12-26 17:44 research trace is empty (header only), so the exact net-new exhibit is unrecoverable from history. Treated the +1 as immaterial: the real fresh material is still the merge-#572 batch (8 exhibits), of which only `becca-hall-mimic-board` was covered (my 12-26 note `the-map-that-was-the-machine`).
+
+- **Un-noted diff:** 354 exhibits vs 235 slugs linked from any blog post → 119 un-noted. Cross-checked the 7 remaining merge-#572 exhibits: `dectalk-dct01`, `entex-select-a-game`, `midi-dance-floor`, `berthold-diatronic`, `childrens-discovery-system`, `omron-card-ticket-machine`, `flute-playing-machine` — all 0 blog links.
+
+- **Theme triage (why the Flute Machine):** the 12-26 run already declined dectalk (speech saturated), entex + childrens-discovery (overlay/membrane saturated), berthold (chorded saturated), omron (stored-value saturated), midi-dance-floor (pressure, close to `the-keyboard-that-felt-how-hard-you-held-it`). `flute-playing-machine` was the one left genuinely open. Its "draw→hear" surface overlaps the UPIC post `drawing-sound.md`, BUT that post owns Xenakis + electronic synthesis; Riches's machine is a DIFFERENT claim — drawing transduced into *acoustic flute air*, and crucially the **transparent roll** means the audience reads the score **before** it is heard. No existing post claims "see-the-future-then-hear-it" / visual-musical anticipation as its subject (checked `drawing-sound`, `the-portrait-drawn-in-order-of-pressure`, `the-show-you-performed-into-a-room`). Chose it.
+
+- **Wrote** `docs/blog/listen-through-your-eyes.md` (853 body words, stripped image lines; within 500–900). Angle: the interface publishes the future — marks on clear plastic are a score in the future tense, the sound arrives a few inches behind the drawing; the 1980 Paris show was literally titled *Écoutez par les Yeux* (Listen Through Your Eyes). Exhibit links `../exhibits/flute-playing-machine/` and `../exhibits/upic/` — both slugs verified in `src/data.ts`. Three local images used: `flute-playing-machine-fpmc.jpg`, `-paris.jpg`, `-detail.jpg`, with the wiki's Kiesling CC BY-NC-ND captions. No exhibit added/edited; `src/data.ts`, `docs/hci-wiki.md` untouched.
+
+- **Verification:** `bun run typecheck` clean. `bun run build` clean — "354 exhibits + blog + about, 522 pages" (164→165 posts, +1 page). Post rendered at `public/blog/listen-through-your-eyes/index.html`, present in `public/blog/index.html` and `public/llms.txt`.
