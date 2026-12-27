@@ -361,6 +361,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 352. [MIDI Dance Floor (1989–1990)](#midi-dance-floor-1989-1990)
 353. [Becca Hall Mimic Board (National Grid) (1983–1997)](#becca-hall-mimic-board-national-grid-19831997)
 354. [Mattel Children's Discovery System (1981)](#mattel-childrens-discovery-system-1981)
+355. [Telxon PTC-710 Handheld Data Terminal (1990)](#telxon-ptc-710-handheld-data-terminal-1990)
     
 ---
 

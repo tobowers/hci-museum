@@ -4465,6 +4465,19 @@ const exhibitData: Exhibit[] = [
     tags: ["AAC", "Accessibility", "Speech Synthesis", "Dual Display", "Portable", "Medical/Clinical", "UK"],
     image: img("lightwriter-sl35.jpg"),
   },
+  {
+    id: "telxon-ptc710",
+    slug: "telxon-ptc710",
+    wikiTitle: "Telxon PTC-710 Handheld Data Terminal",
+    year: "1990",
+    sortYear: 1990,
+    title: "Telxon PTC-710 Handheld Data Terminal",
+    subtitle: "A 16-bit hand-held route/field data-capture terminal with a clip-on 42-column microprinter — the ticket-selling brick railway conductors and delivery drivers carried",
+    blurb:
+      "The Telxon PTC-710 is a battery-powered, palm-and-pistol-grip data-collection computer from the late 1980s into the 1990s, its keypad and small LCD trained on a wand or integrated scanner and, in the pictured MP 830-42 configuration, a clip-on 42-column thermal microprinter. Its whole interaction is a day-long cycle carried on a belt hook: a driver, picker, or railway conductor keyed quantities and swiped barcodes standing at a customer, shelf, or passenger, the terminal confirmed each line on a two-line display, and it printed the receipt or ticket on the spot for handing over. Only at the end of the route was it seated in a cradle that charged the battery and pushed the day's captured data back to the host — so the computer's clock of truth was a shift, not a save. The example photographed was used as a portable ticket machine by Czech Railways in the 1990s. It is the museum's clearest artifact of the *industrial* hand-held computer — a computer shaped for a gloved hand and a place of work rather than a desk, and the ancestor of every route-accounting terminal and on-board ticket machine.",
+    tags: ["Handheld", "Data Collection", "Barcode", "Route Accounting", "Field Service", "Mobile Printer", "Docking", "Industrial", "Czech"],
+    image: img("telxon-ptc710-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
