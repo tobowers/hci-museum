@@ -4465,6 +4465,18 @@ const exhibitData: Exhibit[] = [
     tags: ["AAC", "Accessibility", "Speech Synthesis", "Dual Display", "Portable", "Medical/Clinical", "UK"],
     image: img("lightwriter-sl35.jpg"),
   },
+  {
+    id: "telxon-ptc710",
+    slug: "telxon-ptc710",
+    wikiTitle: "Telxon PTC-710 Handheld Data Terminal",
+    year: "1990",
+    sortYear: 1990,
+    title: "Telxon PTC-710 Handheld Data Terminal",
+    subtitle: "A 16-bit field computer with a clip-on microprinter — the capture, print, dock ritual of route drivers, pickers and ticket-selling conductors",
+    blurb: "The Telxon PTC-710 is a battery-powered 16-bit handheld data-collection terminal from Telxon's PTC-700 series, built by Telxon Corporation of Akron, Ohio, from the late 1980s into the early 1990s. Wrapped in a rugged, gloved-hand housing with a numeric keypad and a two-line LCD, it captured wand or scanner barcodes on a route, printed a receipt or ticket on the spot through an add-on MP 830-42 42-column thermal microprinter — the pictured unit served as a Czech Railways portable ticket machine — and was reconciled only at shift's end by seating it in a cradle that charged the battery and uploaded the day's data. It is a computer shaped for a belt hook rather than a desk, and a reminder that the first mass wearable computers were strapped to blue-collar workers, not consumers.",
+    tags: ["Handheld Computer", "Data Collection", "Barcode", "Field Service", "Mobile Printer", "Docking Cradle", "USA"],
+    image: img("telxon-ptc710-1.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));
