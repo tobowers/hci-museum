@@ -4477,6 +4477,19 @@ const exhibitData: Exhibit[] = [
     tags: ["Handheld Computer", "Data Collection", "Barcode", "Field Service", "Mobile Printer", "Docking Cradle", "USA"],
     image: img("telxon-ptc710-1.jpg"),
   },
+  {
+    id: "von-kempelen-speaking-machine",
+    slug: "von-kempelen-speaking-machine",
+    wikiTitle: "Wolfgang von Kempelen's Speaking Machine",
+    year: "1791",
+    sortYear: 1791,
+    title: "Von Kempelen's Speaking Machine",
+    subtitle: "A wooden and rubber cabinet that said 'Papa' and 'Mama' — the first machine built to speak human language, played with two hands: one for the breath, one for the mouth",
+    blurb:
+      "Wolfgang von Kempelen's Acoustic-Mechanical Speech Machine (described in his 1791 book *Mechanismus der menschlichen Sprache*) is the first device known to produce recognizable human speech by purely mechanical means. A bellows stands in for the lungs, a vibrating reed for the larynx, and a hand-squeezable leather-and-rubber chamber for the mouth and vocal tract; the operator pumps and kneads at once to shape vowels, adding whistles and reeds for sibilants. It could say 'Papa,' 'Mama,' and short phrases, and it is the articulation-based ancestor of every synthesizer in this museum — including the DECtalk that gave Stephen Hawking his voice. A pre-electronic origin point, outside the museum's core years but impossible to omit from the lineage of machines that speak.",
+    tags: ["HCI", "Speech Synthesis", "Mechanical", "Precursor", "Embodied", "1791"],
+    image: img("von-kempelen-speaking-machine-2.jpg"),
+  },
 ];
 
 export const exhibits: Exhibit[] = exhibitData.toSorted((a, b) => b.sortYear - a.sortYear || a.title.localeCompare(b.title));

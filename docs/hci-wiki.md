@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-five projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-six projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion. One of them, von Kempelen's speaking machine, is an earlier ancestor let in on purpose: it is where machines that speak begin.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -362,6 +362,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 353. [Becca Hall Mimic Board (National Grid) (1983–1997)](#becca-hall-mimic-board-national-grid-19831997)
 354. [Mattel Children's Discovery System (1981)](#mattel-childrens-discovery-system-1981)
 355. [Telxon PTC-710 Handheld Data Terminal (1990)](#telxon-ptc-710-handheld-data-terminal-1990)
+356. [Wolfgang von Kempelen's Speaking Machine (1791)](#wolfgang-von-kempelens-speaking-machine-1791)
     
 ---
 
@@ -15195,5 +15196,42 @@ The Telxon PTC-710 is a battery-powered 16-bit handheld data-collection terminal
 
 1. Wikimedia Commons — File:Telxon PTC-710 with MP 830-42.jpg (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Telxon_PTC-710_with_MP_830-42.jpg
 2. Cybarcode — Norand/Telxon data collection terminal references — https://cybarcode.com/norand/data_collection_terminals
+
+---
+## Wolfgang von Kempelen's Speaking Machine (1791)
+
+**By:** Wolfgang von Kempelen (Pressburg / Vienna, Habsburg Monarchy)  
+**Tags:** `HCI` `Speech Synthesis` `Mechanical` `Precursor` `Embodied` `18th Century`
+
+### Overview
+
+Wolfgang von Kempelen (1734–1804), a Hungarian-born inventor in the service of the Habsburg court, built the first functioning speech synthesizer: a hand-operated machine that produced recognizable human speech by purely mechanical, acoustic means. Described in his 1791 book *Mechanismus der menschlichen Sprache nebst der Beschreibung seiner sprechenden Maschine* ("The Mechanism of Human Speech, together with the Description of his Speaking Machine"), the device was a wooden cabinet combining a hand- or foot-operated bellows, a vibrating reed, a leather-and-rubber "mouth" chamber that the operator's hand could squeeze and deform, and auxiliary whistles and resonators for sibilants and fricatives. By pumping and kneading at the same time — one hand for the breath, the other puppeteering the mouth — the operator could form vowels and a limited set of consonants and string them into words: most famously "Papa," "Mama," and short phrases in French and German.
+
+The machine sits *before* this compendium's late-1970s-to-1990s frame, and is included deliberately, as the origin point of the lineage that every speaking machine in the museum belongs to. It predates the electric telephone (1876) by 85 years and the first electronic speech synthesizer (the Voder, 1939) by nearly 150 years.
+
+### Deep dive
+
+* **Built to help someone speak, not to imitate them.** Kempelen conceived the machine around 1769 while studying the physiology of speech in order to help a deaf-mute person learn to speak. He modelled the vocal tract mechanically — lungs, larynx, mouth — over roughly two decades before publishing the full account in 1791, which remains both a landmark of phonetic science and the earliest technical manual for a speech synthesizer. He is better remembered today for "the Turk," the chess automaton operated by a hidden human; the speaking machine, by contrast, was a genuine achievement rather than a deception.
+* **Speech as a two-handed performance.** The bellows supplied air in place of the lungs; a vibrating metal reed generated the buzzing fundamental in place of the larynx; a flexible chamber of leather and rubber, shaped like a mouth and nasal cavity, could be squeezed, stretched, and partly closed by the operator's free hand to change its resonance and so change the vowel. Small whistles and reeds added sibilants and fricatives. Nothing was recorded and nothing was computed: the device was a *direct physical model of the vocal tract*, and a word was a coordinated, continuous act of bodily control. Unlike the phonograph, which replays a waveform, or the vocoder, which generates one electronically, Kempelen's machine had to be *played*.
+* **A sensation, and a template.** The machine was demonstrated to learned societies and courts across Europe, and the 1791 text was read widely by phoneticians — including Alexander Melville Bell, whose son Alexander Graham Bell later built on the same idea of modelling the vocal tract mechanically. The oldest surviving apparatus, a "Kempelen'scher Sprechapparat" believed to date from around 1800, is held by the Deutsches Museum in Munich. Joseph Faber's *Euphonia* in the 1840s continued the line, and speech science has generally treated Kempelen's box as the first speech synthesizer.
+* **Why it sits here.** Speech synthesis is not inherently electronic; it is inherently *articulatory*. To make a machine talk you must build a model of the human mouth, and later engineers mainly replaced leather and rubber with electrical filters and digital formant models. The speaking machine is the museum's cleanest statement of its own thesis — that an interface can be an embodied act of physical construction — and the ancestor, at a distance of two centuries, of the DECtalk and every toy speech chip that speaks back from the rest of the collection.
+
+### Media
+
+![Plate from Kempelen's Mechanismus der menschlichen Sprache (1791)](../assets/wiki/von-kempelen-speaking-machine-1.gif)
+*Plate from Kempelen's Mechanismus der menschlichen Sprache (1791), illustrating the speaking machine — bellows for the lungs, a reed for the larynx, and a hand-shaped chamber for the vocal tract. Public domain, via Wikimedia Commons.*
+
+![The oldest surviving Kempelen speaking apparatus, c. 1800, Deutsches Museum](../assets/wiki/von-kempelen-speaking-machine-3.png)
+*A surviving "Kempelen'scher Sprechapparat," believed to date to around 1800, in the collection of the Deutsches Museum, Munich. CC BY-SA 4.0, via Wikimedia Commons.*
+
+![A 2017 working replica of the speaking machine](../assets/wiki/von-kempelen-speaking-machine-2.jpg)
+*A 2017 working replica of the speaking machine, built to test Kempelen's description by making it speak again. CC BY-SA 4.0, via Wikimedia Commons.*
+
+### Sources
+
+1. Wikipedia — Wolfgang von Kempelen — https://en.wikipedia.org/wiki/Wolfgang_von_Kempelen
+2. Wikipedia — History of speech synthesis — https://en.wikipedia.org/wiki/History_of_speech_synthesis
+3. Wolfgang von Kempelen, *Mechanismus der menschlichen Sprache nebst der Beschreibung seiner sprechenden Maschine*, Vienna: J. V. Degen, 1791 — https://archive.org/details/mechanismusderm00kempgoog
+4. Wikimedia Commons — Kempelen speaking machine images — https://commons.wikimedia.org/wiki/Special:Search?search=Kempelen%20speaking%20machine
 
 ---
