@@ -4478,6 +4478,19 @@ const exhibitData: Exhibit[] = [
     image: img("telxon-ptc710-1.jpg"),
   },
   {
+    id: "mettler-ae163",
+    slug: "mettler-ae163",
+    wikiTitle: "Mettler AE163 Analytical Balance",
+    year: "1983",
+    sortYear: 1983,
+    title: "Mettler AE163 Analytical Balance",
+    subtitle: "A precision laboratory balance with no keypad — one sliding aluminum bar replaces every button, and a bar-graph tells you when the number can be trusted",
+    blurb:
+      "The Mettler AE163 (part of Mettler's AE electronic-balance line, released in 1983) removed the usual bank of membrane keys and rotary knobs from a laboratory balance and replaced them with a single horizontal aluminum control bar running beneath the display. Sliding the bar to different detented positions, or pressing it, calls up tare, calibration, printing and mode changes — the whole command set folded into one continuous physical gesture. Its readout, the DeltaDisplay, adds a segmented bar-graph overlay around the numeric field that tracks real-time drift and stability instead of only flashing a final weight: the instrument shows you how much to trust the reading while you are still handling the sample. The AE series won a 1983 iF Design Award, which is to say its interaction model was singled out as the design. It belongs in the museum as a counter-example: an interface that gets *simpler* as the instrument gets more precise.",
+    tags: ["HCI", "Input", "Scientific Instrument", "Control Bar", "Analog Indicator", "Switzerland"],
+    image: img("mettler-ae163-1.jpg"),
+  },
+  {
     id: "von-kempelen-speaking-machine",
     slug: "von-kempelen-speaking-machine",
     wikiTitle: "Wolfgang von Kempelen's Speaking Machine",
