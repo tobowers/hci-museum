@@ -1,6 +1,6 @@
 # The HCI Golden Age Wiki
 
-A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-six projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion. One of them, von Kempelen's speaking machine, is an earlier ancestor let in on purpose: it is where machines that speak begin.
+A research compendium for a digital museum of cutting-edge Human-Computer Interaction from the late 1970s through the early 1990s. These three hundred and fifty-seven projects mix canonical experiments with weird, forgotten, and beautiful vaporware — brain control, voice control, gesture, wearable computing, VR, robots, and full-body exertion. One of them, von Kempelen's speaking machine, is an earlier ancestor let in on purpose: it is where machines that speak begin.
 
 Each entry includes an overview, a deep dive, a small media gallery, and full source links so the images and facts can always be traced back.
 
@@ -362,6 +362,7 @@ Each entry includes an overview, a deep dive, a small media gallery, and full so
 353. [Becca Hall Mimic Board (National Grid) (1983–1997)](#becca-hall-mimic-board-national-grid-19831997)
 354. [Mattel Children's Discovery System (1981)](#mattel-childrens-discovery-system-1981)
 355. [Telxon PTC-710 Handheld Data Terminal (1990)](#telxon-ptc-710-handheld-data-terminal-1990)
+356. [Mettler AE163 Analytical Balance (1983)](#mettler-ae163-analytical-balance-1983)
 356. [Wolfgang von Kempelen's Speaking Machine (1791)](#wolfgang-von-kempelens-speaking-machine-1791)
     
 ---
@@ -15196,6 +15197,33 @@ The Telxon PTC-710 is a battery-powered 16-bit handheld data-collection terminal
 
 1. Wikimedia Commons — File:Telxon PTC-710 with MP 830-42.jpg (CC BY 4.0) — https://commons.wikimedia.org/wiki/File:Telxon_PTC-710_with_MP_830-42.jpg
 2. Cybarcode — Norand/Telxon data collection terminal references — https://cybarcode.com/norand/data_collection_terminals
+
+---
+## Mettler AE163 Analytical Balance (1983)
+
+**By:** Mettler (Zürich, Switzerland)  
+**Tags:** `HCI` `Input` `Scientific Instrument` `Control Bar` `Analog Indicator` `Switzerland`
+
+### Overview
+
+The Mettler AE163 was a precision analytical balance from Mettler's AE electronic-balance line, introduced around 1983. It is a strange interface object because it has almost no buttons: instead of the membrane keypad and rotary knobs then standard on laboratory instruments, the front carries a single horizontal aluminum *control bar* running the width of the unit beneath the display. Sliding the bar to different detented positions — or pressing it — executes the instrument's whole command set: tare, calibration, print, and mode changes. The reading itself is presented through the **DeltaDisplay**, a segmented bar-graph laid over and around the seven-segment numeric field, which tracks the live drift and stability of the weight rather than only presenting a settled number. The AE design was honoured with a 1983 iF Design Award and Swiss *Die gute Form* recognition, which is to say the interaction — not the chemistry — was the celebrated thing.
+
+### Deep dive
+
+* **One continuous gesture instead of a key matrix.** Where a membrane keyboard makes you learn a map of discrete targets, the control bar makes command selection a matter of *where along a continuous strip you press or slide*. Commands are assigned to detented positions, so the user's hand learns a small vocabulary of places and directions rather than a grid of labeled cells. It is closer to a mixing-console fader or a slide rule groove than to a computer keypad.
+* **The display argues with you about certainty.** The DeltaDisplay does something the collection rarely documents: it visualizes *the reliability of a measurement while it is in progress*. Segments grow and shrink as the balance settles; the operator waits for the bar to stop before trusting the digits. This is an interface for the class of instrument where the number is meaningless until stability is reached — the display teaches the user the physics of the machine they are using.
+* **Dating and identity.** Mettler's AE series of electronic analytical balances (AE160/AE163/AE200/AE260 and relatives) was marketed from the early 1980s; the control bar and DeltaDisplay are the defining interaction of the line. The photographed unit on Wikimedia Commons is an AE260 (a sibling model of the AE163 in the same series, with the same control-bar and bar-graph readout); the file originates from a US DEA laboratory photo series (2007) and is in the public domain. The identically-interfaced AE163 dates the interaction to 1983.
+* **Why it sits here.** This museum is crowded with ways to *press a key* — keyboards, keypads, chord sets, footswitches, sip-and-puff switches. The Mettler AE adds a quieter argument: that precision instruments can and did strip the input down to a single analog-feeling bar and push the ambiguity into the display. It is an interface whose virtue is restraint, and whose bar-graph is an early, wordless answer to "is this number ready?"
+
+### Media
+
+![Mettler AE series analytical balance with sliding control bar and DeltaDisplay](../assets/wiki/mettler-ae163-1.jpg)
+*Mettler AE-series analytical balance (pictured: AE260, same control-bar and DeltaDisplay interface as the AE163). US Drug Enforcement Administration laboratory photograph, 2007, public domain, via Wikimedia Commons.*
+
+### Sources
+
+1. Wikimedia Commons — File:Analytical balance mettler ae-260.jpg (Public domain, US DEA) — https://commons.wikimedia.org/wiki/File:Analytical_balance_mettler_ae-260.jpg
+2. Mettler AE-series vintage brochures/manuals (auction and archive listings) — 1983 iF Design Award and *Die gute Form* records for the AE control-bar/DeltaDisplay design
 
 ---
 ## Wolfgang von Kempelen's Speaking Machine (1791)
